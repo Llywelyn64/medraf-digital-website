@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Christmas Cracker Machine | Christmas Mischief | Medraf Digital</title>
+<meta name="description" content="Part of Christmas Mischief from Medraf Digital. Pull a Christmas cracker with a friend for a paper crown, a terrible joke, a fortune for 2027 and a business extra.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Christmas Cracker Machine">
+<meta property="og:description" content="Part of Christmas Mischief from Medraf Digital. Grab an end each and pull.">
+<meta property="og:url" content="https://medrafdigital.co.uk/mischief/day-1.html">
+<meta property="og:image" content="https://medrafdigital.co.uk/mischief/day-1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Pinyon Script";font-weight:400;font-display:swap;src:url(fonts/pinyon-script-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:700;font-display:swap;src:url(fonts/cormorant-garamond-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-italic.woff2) format("woff2")}
+:root{color-scheme:dark;--md-night:#0E130F;--md-night-2:#151d17;--md-burgundy:#4A1025;--md-gold:#C9A96E;--md-champagne:#E0C46A;--md-cream:#F5F0E8;--md-soft:#cdc6b6;--md-line:rgba(201,169,110,.6);--md-serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--md-hand:"Pinyon Script","Cormorant Garamond",cursive}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(ellipse 90% 70% at 50% 28%,#1f2c21 0%,#121a14 45%,var(--md-night) 75%);background-color:var(--md-night);color:var(--md-cream);font:500 18px/1.55 var(--md-serif);overflow-x:clip;padding:0 max(10px,2.5vw)}
+#md-lights,#md-snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+#md-snow{width:100%;height:100%}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:10}
+.md-light{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(240,214,140,.55) 0%,rgba(224,196,106,.22) 35%,rgba(224,196,106,0) 70%);animation:md-twinkle var(--d,6s) ease-in-out infinite;animation-delay:var(--dl,0s);opacity:.5}
+@keyframes md-twinkle{0%,100%{opacity:.25}50%{opacity:.9}}
+
+.md-frame{position:relative;z-index:2;max-width:1040px;margin:clamp(12px,3vw,36px) auto;padding:clamp(30px,5vw,58px) clamp(16px,4.5vw,52px) 22px;border:1px solid var(--md-line);background:radial-gradient(ellipse 70% 45% at 50% 42%,rgba(74,16,37,.28),transparent 70%),rgba(8,12,9,.62);box-shadow:inset 0 0 0 6px rgba(14,19,15,.92),inset 0 0 0 7px rgba(201,169,110,.32),0 30px 90px rgba(0,0,0,.55)}
+.md-corner{position:absolute;width:clamp(46px,7vw,84px);height:clamp(46px,7vw,84px);pointer-events:none;color:var(--md-gold)}
+.md-corner.tl{top:-1px;left:-1px}.md-corner.tr{top:-1px;right:-1px;transform:scaleX(-1)}.md-corner.bl{bottom:-1px;left:-1px;transform:scaleY(-1)}.md-corner.br{bottom:-1px;right:-1px;transform:scale(-1,-1)}
+
+.md-head{text-align:center}
+.md-collection{font:400 clamp(40px,7vw,68px)/1.05 var(--md-hand);color:var(--md-champagne);margin:0;text-shadow:0 0 24px rgba(224,196,106,.25)}
+.md-rule{display:block;width:min(240px,60%);height:16px;margin:10px auto 12px}
+.md-day{font:600 clamp(20px,2.6vw,26px)/1.2 var(--md-serif);margin:0;letter-spacing:.01em}
+.md-day span{color:var(--md-gold);padding:0 .35em}
+.md-lead{font:italic 500 18px/1.5 var(--md-serif);color:var(--md-soft);margin:10px auto 0;max-width:46ch}
+
+.md-stage{position:relative;max-width:920px;margin:clamp(14px,3vw,30px) auto 6px}
+.md-stage::before{content:"";position:absolute;inset:-8% -4%;background:radial-gradient(ellipse 55% 50% at 50% 52%,rgba(224,196,106,.14),rgba(74,16,37,.12) 45%,transparent 72%);pointer-events:none}
+#crk{position:relative;display:block;width:100%;height:auto;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#crk:active{cursor:grabbing}
+#all,#L,#R{transform-box:fill-box;transform-origin:center}
+#crk.idle #all{animation:md-nudge 7s ease-in-out infinite}
+@keyframes md-nudge{0%,78%,100%{transform:rotate(0) translateY(0)}82%{transform:rotate(-1.1deg) translateY(-2px)}86%{transform:rotate(.9deg) translateY(-1px)}90%{transform:rotate(-.5deg)}94%{transform:rotate(.2deg)}}
+#shine,#seam{opacity:0}
+#crk.idle #seam{opacity:1}
+#crk.idle #shine{opacity:1}
+#shineBar{animation:md-sweep 5.5s ease-in-out infinite}
+@keyframes md-sweep{0%{transform:translateX(-260px)}35%,100%{transform:translateX(1060px)}}
+#bang{transform-box:fill-box;transform-origin:center;opacity:0}
+#bang.on{animation:md-bang .9s ease-out forwards}
+@keyframes md-bang{0%{opacity:0;transform:scale(.3) rotate(0)}22%{opacity:1;transform:scale(1.05) rotate(8deg)}100%{opacity:0;transform:scale(1.5) rotate(20deg)}}
+.md-meter{height:2px;max-width:340px;margin:4px auto 0;background:rgba(201,169,110,.18);overflow:hidden}
+.md-meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--md-gold),#fff1c4);box-shadow:0 0 10px rgba(224,196,106,.8)}
+
+.md-controls{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;align-items:end;max-width:880px;margin:18px auto 0}
+.md-field label{display:block;font:italic 500 16px var(--md-serif);color:var(--md-soft);margin:0 0 4px}
+.md-field input{width:100%;font:500 18px var(--md-serif);color:var(--md-cream);padding:9px 12px;min-height:46px;background:rgba(14,19,15,.75);border:1px solid rgba(201,169,110,.45);border-radius:2px;box-shadow:inset 0 1px 6px rgba(0,0,0,.45)}
+.md-field input::placeholder{color:rgba(245,240,232,.42)}
+.md-field.right{text-align:right}.md-field.right input{text-align:right}
+input:focus-visible,button:focus-visible{outline:2px solid var(--md-champagne);outline-offset:3px}
+
+.md-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;font:700 19px/1 var(--md-serif);letter-spacing:.02em;color:#2b1c07;padding:14px 32px;min-height:50px;border-radius:999px;border:1px solid #f2dfa2;cursor:pointer;background:linear-gradient(180deg,#faecbd 0%,#E0C46A 36%,#C9A96E 64%,#8f6c33 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -3px 0 rgba(90,60,20,.4),0 6px 18px rgba(0,0,0,.5),0 0 0 4px rgba(201,169,110,.12);transition:transform .15s ease,box-shadow .2s ease,filter .2s ease}
+.md-btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);transition:left .7s ease}
+.md-btn:hover{filter:brightness(1.06);transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -3px 0 rgba(90,60,20,.4),0 10px 24px rgba(0,0,0,.55),0 0 26px rgba(224,196,106,.35)}
+.md-btn:hover::after{left:120%}
+.md-btn:active{transform:translateY(2px);box-shadow:inset 0 3px 8px rgba(70,45,10,.55),0 2px 6px rgba(0,0,0,.45)}
+.md-btn:disabled{opacity:.45;cursor:default;transform:none;filter:none}
+.md-btn--ghost{background:rgba(14,19,15,.6);color:var(--md-champagne);border:1px solid var(--md-line);box-shadow:none;font:600 17px/1 var(--md-serif);padding:12px 22px;min-height:46px}
+.md-btn--ghost::after{background:linear-gradient(100deg,transparent,rgba(224,196,106,.25),transparent)}
+.md-btn--ghost:hover{box-shadow:0 0 18px rgba(224,196,106,.18);filter:none}
+.md-btn[hidden]{display:none}
+
+.md-reveals{margin:clamp(30px,5vw,48px) auto 0;max-width:900px}
+.md-reveals[hidden]{display:none}
+.md-script{font:400 clamp(34px,5vw,46px)/1.1 var(--md-hand);color:var(--md-champagne);text-align:center;margin:0}
+.md-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
+.md-card{position:relative;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:22px 22px 26px;background:linear-gradient(180deg,rgba(30,40,32,.94),rgba(13,18,14,.96));border:1px solid rgba(201,169,110,.55);box-shadow:inset 0 0 0 5px rgba(14,19,15,.92),inset 0 0 0 6px rgba(201,169,110,.22),0 14px 34px rgba(0,0,0,.4)}
+.md-card::before{content:"";position:absolute;left:50%;top:-5px;width:9px;height:9px;background:var(--md-gold);transform:translateX(-50%) rotate(45deg);box-shadow:0 0 8px rgba(224,196,106,.6)}
+.md-card__label{font:400 30px/1.1 var(--md-hand);color:var(--md-champagne);margin:0 0 10px}
+.show .md-card{animation:md-rise .8s cubic-bezier(.2,.8,.2,1) both}
+.show .md-card:nth-child(2){animation-delay:.3s}.show .md-card:nth-child(3){animation-delay:.6s}.show .md-card:nth-child(4){animation-delay:.9s}
+.show .md-card:nth-child(5){animation-delay:1.2s}
+.md-card--wide{grid-column:1/-1;background:linear-gradient(180deg,rgba(74,16,37,.55),rgba(20,8,14,.92));border-color:rgba(224,196,106,.7)}
+.biz-title{font:700 24px/1.25 var(--md-serif);margin:0 0 6px;color:var(--md-cream)}
+.biz-body{font:500 19px/1.5 var(--md-serif);margin:0 auto;max-width:56ch;color:var(--md-soft)}
+.biz-copy{font:italic 500 19px/1.5 var(--md-serif);margin:12px auto 0;max-width:56ch;padding:12px 16px;border:1px dashed rgba(201,169,110,.5);color:var(--md-cream);text-align:left}
+.biz-copy[hidden],#bizCopy[hidden]{display:none}
+#bizCopy{margin-top:14px}
+@keyframes md-rise{0%{opacity:0;transform:translateY(18px) scale(.97)}100%{opacity:1;transform:none}}
+.win{font:600 25px/1.3 var(--md-serif);margin:6px 0 0;text-wrap:balance}
+.crown{display:block;width:min(200px,70%);height:auto;margin:0 auto}
+.crown-name{font:italic 500 16px var(--md-serif);color:var(--md-soft);margin:2px 0 12px}
+.note-label{font:italic 500 15px var(--md-serif);color:var(--md-gold);margin:0}
+.note{font:600 20px/1.35 var(--md-serif);margin:2px 0 0;text-wrap:balance}
+.q{font:500 23px/1.35 var(--md-serif);margin:0 0 12px;text-wrap:balance}
+.a{font:italic 600 27px/1.2 var(--md-serif);color:var(--md-champagne);margin:0 0 4px;min-height:32px;opacity:0;transform:translateY(6px);transition:opacity .6s ease,transform .6s ease}
+.a.in{opacity:1;transform:none}
+.fortune{font:italic 500 23px/1.4 var(--md-serif);margin:8px 0 0;text-wrap:balance}
+.md-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin-top:22px}
+.md-status{font:italic 500 16px var(--md-serif);color:var(--md-soft);flex-basis:100%;text-align:center;min-height:1.4em}
+
+.md-sign{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 16px;margin-top:clamp(28px,4vw,42px);padding-top:14px;border-top:1px solid rgba(201,169,110,.2);font:500 14px var(--md-serif);color:rgba(245,240,232,.6)}
+.md-sign a{color:var(--md-gold);text-decoration:none;border-bottom:1px solid rgba(201,169,110,.4)}
+.md-mute{background:none;border:0;color:rgba(245,240,232,.7);font:italic 500 15px var(--md-serif);padding:10px 4px;cursor:pointer}
+.md-mute:hover{color:var(--md-champagne)}
+.md-sign a.md-back{font:600 15px var(--md-serif);letter-spacing:.04em;color:var(--md-champagne);border-bottom:1px solid rgba(201,169,110,.5);padding-bottom:2px}
+.md-sign a.md-back:hover{color:#fff1c4}
+
+@media(max-width:640px){
+body{font-size:17px}
+.md-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.md-controls .mid{grid-column:1/-1;grid-row:2;display:flex;justify-content:center}
+.md-controls .mid .md-btn{width:100%;max-width:340px}
+.md-cards{grid-template-columns:minmax(0,1fr)}
+.md-sign{justify-content:center;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){
+.md-light,#crk.idle #all,#shineBar,.show .md-card{animation:none}
+#bang.on{animation:none;opacity:1}
+.a{transition:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dfaf"/><stop offset=".5" stop-color="#C9A96E"/><stop offset="1" stop-color="#8c6c35"/></linearGradient>
+<symbol id="md-flourish" viewBox="0 0 84 84">
+<path d="M1 83 V24 C1 11 11 1 24 1 H83" fill="none" stroke="url(#gl)" stroke-width="1.6"/>
+<path d="M9 83 V31 C9 19 19 9 31 9 H83" fill="none" stroke="url(#gl)" stroke-width=".8" opacity=".65"/>
+<path d="M20 48 C20 31 31 20 48 20 C37 24 31 30 31 38 C31 44 37 46 40 42 C42 39 39 36 37 38" fill="none" stroke="url(#gl)" stroke-width="1.1"/>
+<path d="M48 20 C54 13 63 13 68 17 C61 20 54 22 48 20Z M20 48 C13 54 13 63 17 68 C20 61 22 54 20 48Z" fill="url(#gl)"/>
+<circle cx="17" cy="17" r="2.4" fill="url(#gl)"/>
+</symbol>
+</defs>
+</svg>
+<div id="md-lights" aria-hidden="true"></div>
+<canvas id="md-snow" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<main class="md-frame">
+<svg class="md-corner tl" aria-hidden="true"><use href="#md-flourish"/></svg>
+<svg class="md-corner tr" aria-hidden="true"><use href="#md-flourish"/></svg>
+<svg class="md-corner bl" aria-hidden="true"><use href="#md-flourish"/></svg>
+<svg class="md-corner br" aria-hidden="true"><use href="#md-flourish"/></svg>
+
+<header class="md-head">
+<h1 class="md-collection">Christmas Mischief</h1>
+<svg class="md-rule" viewBox="0 0 240 16" aria-hidden="true"><defs><linearGradient id="rl" x1="0" x2="1"><stop offset="0" stop-color="#C9A96E" stop-opacity="0"/><stop offset=".5" stop-color="#E0C46A"/><stop offset="1" stop-color="#C9A96E" stop-opacity="0"/></linearGradient></defs><path d="M0 8 H104 M136 8 H240" stroke="url(#rl)" stroke-width="1"/><path d="M120 1 L127 8 L120 15 L113 8Z" fill="#E0C46A"/><circle cx="106" cy="8" r="1.8" fill="#C9A96E"/><circle cx="134" cy="8" r="1.8" fill="#C9A96E"/></svg>
+<p class="md-day">The Christmas Cracker Machine</p>
+<p class="md-lead">Two of you on a phone or tablet? Each put a finger on your own end and pull outwards together. On your own? Drag one end, or press the button.</p>
+</header>
+
+<div class="md-stage">
+<svg id="crk" class="idle" viewBox="0 0 800 260" role="img" aria-label="A burgundy and gold Christmas cracker with satin bows, ready to pull">
+<defs>
+<linearGradient id="burg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22050e"/><stop offset=".1" stop-color="#5e1630"/><stop offset=".27" stop-color="#93304f"/><stop offset=".38" stop-color="#6e1a37"/><stop offset=".7" stop-color="#4A1025"/><stop offset="1" stop-color="#17030a"/></linearGradient>
+<linearGradient id="burgDeep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14020a"/><stop offset=".3" stop-color="#55142e"/><stop offset=".55" stop-color="#360917"/><stop offset="1" stop-color="#0e0206"/></linearGradient>
+<linearGradient id="cyl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".45"/><stop offset=".2" stop-color="#000" stop-opacity="0"/><stop offset=".3" stop-color="#fff2d6" stop-opacity=".16"/><stop offset=".42" stop-color="#000" stop-opacity="0"/><stop offset=".78" stop-color="#000" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity=".65"/></linearGradient>
+<linearGradient id="goldCyl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5e4520"/><stop offset=".14" stop-color="#C9A96E"/><stop offset=".29" stop-color="#fff2c8"/><stop offset=".42" stop-color="#E0C46A"/><stop offset=".72" stop-color="#a5813e"/><stop offset="1" stop-color="#3f2d12"/></linearGradient>
+<linearGradient id="satin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff5d4"/><stop offset=".3" stop-color="#E0C46A"/><stop offset=".55" stop-color="#9c7837"/><stop offset=".8" stop-color="#ecd58e"/><stop offset="1" stop-color="#735420"/></linearGradient>
+<linearGradient id="barEdge" gradientUnits="userSpaceOnUse" x1="204" y1="0" x2="262" y2="0"><stop offset="0" stop-color="#0a0004" stop-opacity=".6"/><stop offset="1" stop-color="#0a0004" stop-opacity="0"/></linearGradient>
+<linearGradient id="endEdge" gradientUnits="userSpaceOnUse" x1="152" y1="0" x2="108" y2="0"><stop offset="0" stop-color="#0a0004" stop-opacity=".55"/><stop offset="1" stop-color="#0a0004" stop-opacity="0"/></linearGradient>
+<radialGradient id="shadowG"><stop offset="0" stop-color="#000" stop-opacity=".6"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<radialGradient id="flashG"><stop offset="0" stop-color="#fffaf0" stop-opacity=".95"/><stop offset=".35" stop-color="#E0C46A" stop-opacity=".55"/><stop offset="1" stop-color="#C9A96E" stop-opacity="0"/></radialGradient>
+<linearGradient id="shineG" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff6dc" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<path id="leaf" d="M0 0 C4 -5 10 -5 15 0 C10 5 4 5 0 0Z"/>
+<pattern id="foil" width="64" height="64" patternUnits="userSpaceOnUse" patternTransform="rotate(-6)">
+<path d="M-4 52 C14 48 22 32 34 27 S56 13 68 8" fill="none" stroke="#d4b46b" stroke-width="1.1" opacity=".85"/>
+<use href="#leaf" fill="#d4b46b" transform="translate(10 49) rotate(-35)"/>
+<use href="#leaf" fill="#f0dc9e" transform="translate(20 40) rotate(-75)"/>
+<use href="#leaf" fill="#c9a96e" transform="translate(24 36) rotate(15)"/>
+<use href="#leaf" fill="#f0dc9e" transform="translate(44 20) rotate(-40)"/>
+<use href="#leaf" fill="#d4b46b" transform="translate(52 15) rotate(25)"/>
+<circle cx="34" cy="24" r="1.7" fill="#f0dc9e"/><circle cx="37.5" cy="27.5" r="1.5" fill="#d4b46b"/><circle cx="31" cy="28" r="1.4" fill="#c9a96e"/>
+<g fill="#d4b46b" transform="translate(12 14)"><circle r="1.3"/><ellipse cx="0" cy="-3.4" rx="1.2" ry="2.2"/><ellipse cx="0" cy="3.4" rx="1.2" ry="2.2"/><ellipse cx="-3.4" cy="0" rx="2.2" ry="1.2"/><ellipse cx="3.4" cy="0" rx="2.2" ry="1.2"/></g>
+<circle cx="56" cy="50" r="1" fill="#f0dc9e"/><circle cx="4" cy="30" r=".9" fill="#d4b46b"/>
+</pattern>
+<pattern id="beads" width="4" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="3.5" r="1.25" fill="#E0C46A"/></pattern>
+<path id="pEnd" d="M40,82 C70,86 118,88 152,90 L152,170 C118,172 70,174 40,178 Z"/>
+<path id="pNeck" d="M146,90 C160,98 168,112 176,113 C186,112 196,92 208,70 L208,190 C196,168 186,148 176,147 C168,148 160,162 146,170 Z"/>
+<path id="pBar" d="M204,70 L400,70 L392,86 L402,102 L390,118 L402,134 L390,150 L402,166 L392,182 L400,190 L204,190 Z"/>
+<path id="silL" d="M32,82 C70,86 118,88 152,90 C162,100 168,112 176,113 C186,112 196,92 204,70 L402,70 L402,190 L204,190 C196,168 186,148 176,147 C168,148 162,160 152,170 C118,172 70,174 32,178 Z"/>
+<clipPath id="clipC"><use href="#silL"/><use href="#silL" transform="translate(800 0) scale(-1 1)"/></clipPath>
+<g id="half">
+<use href="#pEnd" fill="url(#burg)"/>
+<use href="#pEnd" fill="url(#foil)" opacity=".8"/>
+<use href="#pEnd" fill="url(#cyl)"/>
+<use href="#pEnd" fill="url(#endEdge)"/>
+<use href="#pNeck" fill="url(#burgDeep)"/>
+<g fill="none" stroke-linecap="round">
+<g stroke="#0d0205" stroke-opacity=".55" stroke-width="1.3"><path d="M172 115 Q160 104 146 94"/><path d="M172 119 Q158 113 146 108"/><path d="M172 127 Q158 124 146 122"/><path d="M172 132 Q158 135 146 136"/><path d="M172 137 Q158 145 146 150"/><path d="M172 143 Q160 156 146 164"/><path d="M180 115 Q194 96 208 76"/><path d="M180 119 Q195 106 208 92"/><path d="M180 124 Q195 116 208 108"/><path d="M180 128 Q195 126 208 124"/><path d="M180 133 Q195 136 208 140"/><path d="M180 137 Q195 146 208 156"/><path d="M180 142 Q195 156 208 172"/><path d="M180 146 Q194 166 208 186"/></g>
+<g stroke="#d27f96" stroke-opacity=".28" stroke-width=".9"><path d="M172 117 Q158 108 146 101"/><path d="M172 130 Q158 130 146 129"/><path d="M172 140 Q160 150 146 157"/><path d="M180 117 Q195 101 208 84"/><path d="M180 126 Q195 121 208 116"/><path d="M180 135 Q195 141 208 148"/><path d="M180 144 Q195 161 208 179"/></g>
+</g>
+<use href="#pBar" fill="url(#burg)"/>
+<use href="#pBar" fill="url(#foil)" opacity=".85"/>
+<use href="#pBar" fill="url(#cyl)"/>
+<use href="#pBar" fill="url(#barEdge)"/>
+<g stroke-linecap="round" fill="none"><path d="M210 74 Q226 84 236 76" stroke="#0d0205" stroke-opacity=".45" stroke-width="1.2"/><path d="M210 186 Q226 176 238 186" stroke="#0d0205" stroke-opacity=".45" stroke-width="1.2"/><path d="M211 79 Q225 89 236 82" stroke="#d27f96" stroke-opacity=".25" stroke-width=".8"/></g>
+<rect x="216" y="70" width="9" height="120" fill="url(#goldCyl)"/>
+<rect x="228" y="70" width="1.6" height="120" fill="url(#goldCyl)"/>
+<rect x="232" y="72" width="4" height="116" fill="url(#beads)" opacity=".9"/>
+<rect x="379" y="70" width="1.6" height="120" fill="url(#goldCyl)" opacity=".9"/>
+<rect x="112" y="88.5" width="7" height="83" fill="url(#goldCyl)"/>
+<rect x="122" y="88.8" width="1.4" height="82.5" fill="url(#goldCyl)"/>
+<path d="M40,82 L32,88 L40,94 L32,100 L40,106 L32,112 L40,118 L32,124 L40,130 L32,136 L40,142 L32,148 L40,154 L32,160 L40,166 L32,172 L40,178 L46,178 L46,82 Z" fill="url(#goldCyl)"/>
+<rect x="206" y="86" width="190" height="5" rx="2.5" fill="#fff4dc" opacity=".07"/>
+<g transform="translate(176 128)">
+<g fill="#000" opacity=".35" transform="translate(3 6)"><path d="M0,0 C-10,-28 -46,-36 -50,-14 C-53,4 -24,10 0,2 Z"/><path d="M0,0 C10,-28 46,-36 50,-14 C53,4 24,10 0,2 Z"/><path d="M-4,6 C-10,26 -20,44 -30,62 L-18,60 L-12,72 C-6,50 -1,28 3,8 Z"/></g>
+<path d="M-4,6 C-10,26 -20,44 -30,62 L-18,60 L-12,72 C-6,50 -1,28 3,8 Z" fill="url(#satin)"/>
+<path d="M4,6 C10,26 18,44 26,64 L14,61 L8,72 C4,50 1,28 -3,8 Z" fill="url(#satin)"/>
+<path d="M-3,10 C-8,28 -15,42 -22,56" stroke="#fff6da" stroke-opacity=".5" stroke-width="1" fill="none"/>
+<path d="M0,0 C-10,-28 -46,-36 -50,-14 C-53,4 -24,10 0,2 Z" fill="url(#satin)"/>
+<path d="M0,0 C10,-28 46,-36 50,-14 C53,4 24,10 0,2 Z" fill="url(#satin)"/>
+<path d="M-4,-2 C-14,-20 -38,-26 -43,-12 C-40,-18 -20,-15 -4,-2 Z" fill="#3a2608" opacity=".45"/>
+<path d="M4,-2 C14,-20 38,-26 43,-12 C40,-18 20,-15 4,-2 Z" fill="#3a2608" opacity=".45"/>
+<path d="M-8,-12 C-20,-28 -40,-29 -46,-16" stroke="#fff7de" stroke-opacity=".7" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+<path d="M8,-12 C20,-28 40,-29 46,-16" stroke="#fff7de" stroke-opacity=".45" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+<rect x="-8" y="-9" width="16" height="20" rx="6" fill="url(#satin)"/>
+<path d="M-4 -6 Q0 -8 4 -6" stroke="#fff7de" stroke-opacity=".8" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+</g>
+</g>
+</defs>
+<ellipse cx="400" cy="232" rx="340" ry="15" fill="url(#shadowG)"/>
+<g id="all">
+<g id="L"><use href="#half"/></g>
+<g id="R"><g transform="translate(800 0) scale(-1 1)"><use href="#half"/></g></g>
+<g id="seam"><rect x="384" y="70" width="32" height="120" fill="url(#burg)"/><rect x="384" y="70" width="32" height="120" fill="url(#cyl)"/><rect x="384" y="70" width="1.5" height="120" fill="url(#goldCyl)"/><rect x="414.5" y="70" width="1.5" height="120" fill="url(#goldCyl)"/><rect x="397" y="72" width="4" height="116" fill="url(#beads)" opacity=".9"/></g>
+<g id="shine" clip-path="url(#clipC)"><rect id="shineBar" x="0" y="60" width="140" height="140" fill="url(#shineG)" transform="translate(-260 0)"/></g>
+</g>
+<g id="bang">
+<circle cx="400" cy="130" r="110" fill="url(#flashG)"/>
+<g fill="#fff3cf" opacity=".75" transform="translate(400 130)"><path id="ray" d="M-130,0 L0,-3 L130,0 L0,3Z"/><use href="#ray" transform="rotate(30)"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(90)"/><use href="#ray" transform="rotate(120)"/><use href="#ray" transform="rotate(150)"/></g>
+</g>
+</svg>
+<div class="md-meter" aria-hidden="true"><i id="meter"></i></div>
+</div>
+
+<div class="md-controls">
+<div class="md-field"><label for="n1">Left end</label><input id="n1" placeholder="Your name" autocomplete="off" maxlength="30"></div>
+<div class="mid"><button class="md-btn" id="pullBtn" type="button">Pull the cracker</button></div>
+<div class="md-field right"><label for="n2">Right end</label><input id="n2" placeholder="Their name" autocomplete="off" maxlength="30"></div>
+</div>
+
+<section class="md-reveals" id="result" hidden aria-live="polite">
+<h2 class="md-script" id="resHead" tabindex="-1">Inside your cracker</h2>
+<svg class="md-rule" viewBox="0 0 240 16" aria-hidden="true"><path d="M0 8 H104 M136 8 H240" stroke="url(#rl)" stroke-width="1"/><path d="M120 1 L127 8 L120 15 L113 8Z" fill="#E0C46A"/><circle cx="106" cy="8" r="1.8" fill="#C9A96E"/><circle cx="134" cy="8" r="1.8" fill="#C9A96E"/></svg>
+<div class="md-cards">
+<article class="md-card"><p class="md-card__label">The winner</p><p class="win" id="winner"></p></article>
+<article class="md-card"><p class="md-card__label">Your paper crown</p>
+<svg class="crown" viewBox="0 0 220 132" aria-hidden="true">
+<defs><linearGradient id="crownG" x1="0" y1="0" x2="0" y2="1"><stop id="cg1" offset="0" stop-color="#e0525e"/><stop id="cg2" offset="1" stop-color="#7a1220"/></linearGradient>
+<pattern id="tissue" width="6" height="4" patternUnits="userSpaceOnUse"><path d="M0 2 H6" stroke="#fff" stroke-opacity=".07" stroke-width=".6"/></pattern></defs>
+<ellipse cx="110" cy="124" rx="96" ry="6" fill="#000" opacity=".35"/>
+<path d="M14,118 L14,44 L44,74 L70,20 L96,66 L110,12 L124,66 L150,20 L176,74 L206,44 L206,118 Z" fill="url(#crownG)"/>
+<path d="M14,118 L14,44 L44,74 L70,20 L96,66 L110,12 L124,66 L150,20 L176,74 L206,44 L206,118 Z" fill="url(#tissue)"/>
+<g stroke-width="1.2" fill="none"><path d="M70 22 L66 98 M110 14 L110 98 M150 22 L154 98" stroke="#fff" stroke-opacity=".22"/><path d="M73 24 L72 98 M113 16 L114 98 M147 24 L148 98" stroke="#000" stroke-opacity=".18"/></g>
+<path d="M14,96 L206,96 L206,118 L14,118 Z" fill="#000" opacity=".18"/>
+<path d="M14 96 H206" stroke="#fff" stroke-opacity=".25"/>
+<circle cx="70" cy="20" r="3" fill="#F5F0E8" opacity=".8"/><circle cx="110" cy="12" r="3" fill="#F5F0E8" opacity=".8"/><circle cx="150" cy="20" r="3" fill="#F5F0E8" opacity=".8"/>
+</svg>
+<p class="crown-name" id="crownName">Crimson paper crown</p>
+<p class="note-label">A little note inside</p><p class="note" id="gift"></p></article>
+<article class="md-card"><p class="md-card__label">The joke</p><p class="q" id="q"></p><p class="a" id="a"></p><button class="md-btn md-btn--ghost" id="revealBtn" type="button">Reveal the answer</button></article>
+<article class="md-card"><p class="md-card__label">Your fortune for 2027</p><p class="fortune" id="fortune"></p></article>
+<article class="md-card md-card--wide"><p class="md-card__label">Your business extra</p><p class="biz-title" id="bizT"></p><p class="biz-body" id="bizB"></p><p class="biz-copy" id="bizC" hidden></p><button class="md-btn md-btn--ghost" id="bizCopy" type="button" hidden>Copy this wording</button></article>
+</div>
+<div class="md-row"><button class="md-btn" id="againBtn" type="button">Pull another</button><button class="md-btn md-btn--ghost" id="copyBtn" type="button">Copy the joke</button><span class="md-status" id="status" role="status"></span></div>
+</section>
+
+<footer class="md-sign">
+<a class="md-back" href="index.html">&larr; Back to Christmas Mischief</a>
+<span>Christmas Mischief, courtesy of <a href="https://medrafdigital.co.uk">Medraf Digital</a></span>
+<button class="md-mute" id="muteBtn" type="button" aria-pressed="false">Sound on</button>
+</footer>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const jokes=[
+["What do you call Santa's little helpers?","Subordinate clauses."],
+["Why did the turkey join the band?","Because it had the drumsticks."],
+["What do you call an old snowman?","Water."],
+["What do you get if you cross a bell with a skunk?","Jingle smells."],
+["Why was the Christmas tree hopeless at knitting?","It kept dropping its needles."],
+["What do you call a cat on the beach at Christmas?","Sandy Claws."],
+["What does Santa do in his garden?","Hoe, hoe, hoe."],
+["Why did the mince pie go to the dentist?","It needed a filling."],
+["How does a sheep say Merry Christmas?","Fleece Navidad."],
+["What do elves learn at school?","The elf-abet."],
+["Why do Christmas trees look down on everyone?","Because the presents are beneath them."],
+["What do you call a snowman with a six-pack?","An abdominal snowman."],
+["What did the stamp say to the Christmas card?","Stick with me and we'll go places."],
+["Why don't crabs give Christmas presents?","Because they're shellfish."],
+["What's Santa's favourite sandwich?","Peanut butter and jolly."],
+["What do you get if you eat the Christmas decorations?","Tinsel-itis."],
+["How do you know Santa is good at karate?","He has a black belt."],
+["Why did the email go to the Christmas party?","It needed to get out of the inbox."],
+["Who hides in the bakery at Christmas?","A mince spy."],
+["Why couldn't the skeleton go to the Christmas party?","It had no body to go with."],
+["Why is it so cold at Christmas?","Because it's in Decembrrr."],
+["What do grumpy sheep say at Christmas?","Baa humbug."],
+["What do you call a reindeer with no eyes?","No idea."],
+["What did the big cracker say to the little cracker?","My pop's bigger than your pop."],
+["Why did the sprout feel lonely?","Nobody ever asked for seconds."],
+["What's the best thing to put into a Christmas dinner?","Your teeth."],
+["What did Adam say the day before Christmas?","It's Christmas, Eve."],
+["Why did the gingerbread man go to the doctor?","He was feeling crummy."],
+["What do snowmen call their children?","Chill-dren."],
+["What's a polar bear's favourite Christmas food?","Iceberg-ers."]
+];
+const fortunes=[
+"A cup of tea will arrive exactly when you need it.",
+"Someone will finally give back the thing you lent them.",
+"You will find the end of the sticky tape first time. Once.",
+"A good idea is waiting for you on a walk. Take a coat.",
+"Someone is about to say something lovely about you.",
+"The last mince pie is yours. Move quickly.",
+"A small brave step in spring becomes a happy story by summer.",
+"Your houseplants will forgive you.",
+"You will laugh so hard at something silly that tea is in danger.",
+"You will remember every password you need. Well, most of them.",
+"A dog will choose you as its favourite person at a party.",
+"Your next big idea will arrive in the shower. Good luck writing it down.",
+"Somebody will copy your Christmas jumper. Take it as a compliment.",
+"You will find a whole afternoon with nothing in the diary. Guard it.",
+"The weather will be kind on the one day it really matters.",
+"You will say yes to something new, and be glad you did.",
+"An old friend will get in touch at just the right moment.",
+"You will win at least one argument with a self-service till.",
+"A parcel will arrive on the day they said it would.",
+"You will finish a book you started in 2025."
+];
+const gifts=["You are doing better than you think.","You've come through every hard day so far. That's a good record.","Your kindness makes more difference than you know.","You are allowed to rest. It still counts.","Small steps are still steps.","You bring something nobody else can.","You don't have to be perfect to be wonderful.","Someone is glad you're in their life today.","You've grown more this year than you realise.","Your ideas are worth sharing.","You are enough, just as you are.","Being gentle with yourself is a strength.","The world is a little warmer with you in it.","You can begin again any day you like.","Your best looks different each day, and that's fine.","You made someone smile this year, probably more than once.","Trust yourself. You know more than you think.","You deserve the kindness you give everyone else.","Asking for help is brave, not weak.","Good things are on their way to you."];
+const biz=[
+["Your Christmas out-of-office","Set it before you leave, so nobody wonders where you are.","Thank you for your email. We're closed for Christmas from (date) and back on (date). We'll reply as soon as we're back. Wishing you a lovely Christmas."],
+["Put your Christmas hours on Google","Add your Christmas opening hours to your Google Business Profile as special hours, so search shows the right times while you're away.",""],
+["Pin your Christmas hours","Pin a post with your closing and reopening dates at the top of each social page, so it's the first thing people see.",""],
+["Chase invoices before the break","A friendly reminder this week is easier than chasing in January.","Hi (name), a quick reminder that invoice (number) is due on (date). If it's already on its way, thank you, and please ignore this."],
+["Back up before you close","Make sure your important files are saved somewhere safe, and check that any automatic backups are still running.",""],
+["Thank your customers","A short thank-you before Christmas is remembered.","Thank you for choosing us this year. It has meant a great deal. Wishing you a peaceful Christmas, and we look forward to seeing you in the new year."],
+["Update your voicemail","Callers like to know when you'll be back.","Thank you for calling. We're closed for Christmas and back on (date). Please leave a message and we'll call you back when we return."],
+["Offer gift vouchers","Last-minute shoppers love a voucher, and any business can sell one.","Stuck for a present? Our gift vouchers are available until (date). Message us and we'll sort one for you."],
+["Set a last order date","Tell customers your last order or booking date clearly, and tell them early.","Our last day for Christmas orders is (date). After that, we'll be taking orders for the new year."],
+["Write down what worked","Before the break, jot down three things that went well this year. You'll be glad of them in January.",""],
+["Write your first January post now","Draft it today and save it, so you're not starting from a blank page after the break.",""],
+["Answer your top three questions","Put clear answers to your three most-asked questions on your website, so people can find them while you're closed.",""],
+["Change old passwords","Change any old or shared passwords, and remove access for anyone who no longer works with you.",""],
+["Book a quiet hour in January","Put an hour in your diary for the first week back, just to look over the year and plan the next.",""],
+["Tidy your inbox","Archive what you no longer need and flag the five emails you must answer before Christmas.",""],
+["Check your website's first line","Does it say clearly what you do and who it's for? It's the first thing a new visitor reads.",""]
+];
+const crowns=[["#e3606b","#6e0f1c","Crimson"],["#f6e2a6","#9c7835","Gold"],["#5aa577","#163d27","Emerald"],["#a47ccc","#3d2160","Violet"],["#f0a6bd","#97405f","Rose"],["#76a2dc","#1c3a70","Sapphire"],["#eef0f2","#848d96","Silver"],["#f4ae66","#9a4c10","Tangerine"]];
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const dpr=Math.min(window.devicePixelRatio||1,2);
+const L=$("#L"),R=$("#R"),svg=$("#crk"),meter=$("#meter"),bang=$("#bang"),res=$("#result"),pullBtn=$("#pullBtn");
+let pull=0,popped=false,busy=false,muted=false,actx=null,current=null;
+const bags={};
+function pick(name,arr){if(!bags[name]||!bags[name].length){bags[name]=arr.map((_,i)=>i).sort(()=>Math.random()-.5)}return arr[bags[name].pop()]}
+
+/* scenery: fairy lights */
+const lights=$("#md-lights");let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+lights.innerHTML=Array.from({length:18},()=>{const s=30+rnd()*110;return `<span class="md-light" style="left:${(rnd()*100).toFixed(1)}%;top:${(rnd()*100).toFixed(1)}%;width:${s.toFixed(0)}px;height:${s.toFixed(0)}px;--d:${(4+rnd()*6).toFixed(1)}s;--dl:${(-rnd()*8).toFixed(1)}s"></span>`}).join("");
+
+/* scenery: falling snow */
+const sn=$("#md-snow"),sx=sn.getContext("2d");let SW=0,SH=0,flakes=[];
+function sizeSnow(){SW=innerWidth;SH=innerHeight;sn.width=SW*dpr;sn.height=SH*dpr;sx.setTransform(dpr,0,0,dpr,0,0);const n=Math.round(Math.min(90,SW/14));flakes=Array.from({length:n},()=>({x:Math.random()*SW,y:Math.random()*SH,r:.6+Math.random()*1.8,v:.25+Math.random()*.6,p:Math.random()*6,a:.25+Math.random()*.45}))}
+function drawSnow(move){sx.clearRect(0,0,SW,SH);for(const f of flakes){if(move){f.y+=f.v;f.p+=.01;f.x+=Math.sin(f.p)*.3;if(f.y>SH+4){f.y=-4;f.x=Math.random()*SW}}sx.globalAlpha=f.a;sx.fillStyle="#F5F0E8";sx.beginPath();sx.arc(f.x,f.y,f.r,0,6.283);sx.fill()}sx.globalAlpha=1}
+const snowLoop=()=>{if(!document.hidden)drawSnow(true);requestAnimationFrame(snowLoop)};
+sizeSnow();addEventListener("resize",()=>{sizeSnow();if(reduce)drawSnow(false)});
+if(reduce)drawSnow(false);else requestAnimationFrame(snowLoop);
+
+function place(p){
+pull=Math.max(0,Math.min(1,p));
+svg.classList.toggle("idle",pull===0&&!popped);
+const d=pull*30,w=(!reduce&&pull>.12)?Math.sin(performance.now()/35)*pull*3:0;
+L.style.transition=R.style.transition="none";
+L.style.transform=`translate(${-d}px,${w}px) rotate(${-pull*1.5}deg)`;
+R.style.transform=`translate(${d}px,${-w}px) rotate(${pull*1.5}deg)`;
+meter.style.width=(pull*100)+"%";
+}
+function sound(){
+if(muted)return;
+try{
+actx=actx||new (window.AudioContext||window.webkitAudioContext)();
+const t=actx.currentTime,len=Math.floor(actx.sampleRate*.45),buf=actx.createBuffer(1,len,actx.sampleRate),ch=buf.getChannelData(0);
+for(let i=0;i<len;i++)ch[i]=(Math.random()*2-1)*Math.pow(1-i/len,4);
+const n=actx.createBufferSource();n.buffer=buf;
+const f=actx.createBiquadFilter();f.type="highpass";f.frequency.value=600;
+const g=actx.createGain();g.gain.setValueAtTime(.9,t);
+n.connect(f);f.connect(g);g.connect(actx.destination);n.start(t);
+const o=actx.createOscillator(),og=actx.createGain();o.frequency.setValueAtTime(150,t);o.frequency.exponentialRampToValueAtTime(40,t+.25);
+og.gain.setValueAtTime(.8,t);og.gain.exponentialRampToValueAtTime(.001,t+.3);o.connect(og);og.connect(actx.destination);o.start(t);o.stop(t+.32);
+}catch(e){}
+}
+
+/* celebration: golden confetti, sparkling stars, curling ribbons */
+const fx=$("#fx"),cx=fx.getContext("2d");
+function burst(){
+if(reduce)return;
+const W=innerWidth,H=innerHeight;fx.width=W*dpr;fx.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+const r=svg.getBoundingClientRect(),ox=r.left+r.width/2,oy=r.top+r.height/2;
+const golds=["#E0C46A","#C9A96E","#f6e7b8","#F5F0E8","#b8914a"];
+const ps=[];
+for(let i=0;i<130;i++)ps.push({t:"c",x:ox,y:oy,vx:(Math.random()-.5)*15,vy:-Math.random()*12-2,w:5+Math.random()*7,h:3+Math.random()*3,a:Math.random()*6,va:(Math.random()-.5)*.35,fl:Math.random()*6,c:i%9===0?"#7a1d3e":golds[i%golds.length]});
+for(let i=0;i<45;i++)ps.push({t:"s",x:ox+(Math.random()-.5)*60,y:oy+(Math.random()-.5)*30,vx:(Math.random()-.5)*10,vy:-Math.random()*9-1,s:2+Math.random()*4,ph:Math.random()*6});
+for(let i=0;i<16;i++)ps.push({t:"r",x:ox,y:oy,vx:(Math.random()-.5)*11,vy:-Math.random()*10-3,len:34+Math.random()*24,a:Math.random()*6,va:(Math.random()-.5)*.12,ph:Math.random()*6,c:i%4===0?"#8a2346":golds[i%3]});
+const t0=performance.now(),life=3000;
+const step=now=>{
+const t=now-t0,fade=t>life-900?Math.max(0,(life-t)/900):1;
+cx.clearRect(0,0,W,H);
+for(const p of ps){
+const g=p.t==="s"?.13:p.t==="r"?.2:.27;p.vy+=g;p.vx*=.985;p.vy*=.992;p.x+=p.vx;p.y+=p.vy;
+cx.save();cx.translate(p.x,p.y);
+if(p.t==="c"){p.a+=p.va;p.fl+=.18;cx.rotate(p.a);cx.scale(1,Math.cos(p.fl));cx.globalAlpha=fade;cx.fillStyle=p.c;cx.fillRect(-p.w/2,-p.h/2,p.w,p.h)}
+else if(p.t==="s"){p.ph+=.25;const s=p.s*(.55+.45*Math.sin(p.ph));cx.globalCompositeOperation="lighter";cx.globalAlpha=fade;cx.fillStyle="#fff3cf";cx.beginPath();cx.moveTo(0,-s*2.4);cx.quadraticCurveTo(0,0,s*2.4,0);cx.quadraticCurveTo(0,0,0,s*2.4);cx.quadraticCurveTo(0,0,-s*2.4,0);cx.quadraticCurveTo(0,0,0,-s*2.4);cx.fill();cx.globalAlpha=fade*.35;cx.beginPath();cx.arc(0,0,s*1.6,0,6.283);cx.fill()}
+else{p.a+=p.va;p.ph+=.16;cx.rotate(p.a);cx.globalAlpha=fade;cx.strokeStyle=p.c;cx.lineWidth=2.6;cx.lineCap="round";cx.beginPath();for(let k=0;k<=14;k++){const px=k*p.len/14-p.len/2,py=Math.sin(k*.85+p.ph)*6;k?cx.lineTo(px,py):cx.moveTo(px,py)}cx.stroke()}
+cx.restore();
+}
+if(t<life)requestAnimationFrame(step);else cx.clearRect(0,0,W,H);
+};
+requestAnimationFrame(step);
+}
+
+function names(){return[$("#n1").value.trim()||"The left end",$("#n2").value.trim()||"The right end"]}
+function pop(){
+if(popped)return;
+popped=true;busy=false;pullBtn.disabled=true;svg.classList.remove("idle");
+sound();burst();
+const win=Math.random()<.5?0:1;
+L.style.transition=R.style.transition="transform .7s cubic-bezier(.2,1.5,.4,1)";
+L.style.transform=`translate(-70px,${win===0?0:9}px) rotate(${win===0?-4:-10}deg)`;
+R.style.transform=`translate(70px,${win===1?0:9}px) rotate(${win===1?4:10}deg)`;
+meter.style.width="100%";
+bang.classList.remove("on");void bang.getBBox();bang.classList.add("on");
+const j=pick("j",jokes),fo=pick("f",fortunes),gi=pick("g",gifts),cr=pick("c",crowns),nm=names();
+current={q:j[0],a:j[1],f:fo};
+$("#cg1").setAttribute("stop-color",cr[0]);$("#cg2").setAttribute("stop-color",cr[1]);
+$("#crownName").textContent=cr[2]+" paper crown";
+$("#winner").textContent=nm[win]+" gets the bigger end, so the crown goes on "+(nm[win].startsWith("The ")?"that head":nm[win]+"'s head")+".";
+$("#q").textContent=j[0];
+const a=$("#a");a.textContent="";a.classList.remove("in");
+$("#revealBtn").hidden=false;
+$("#gift").textContent=gi;
+$("#fortune").textContent=fo;
+const bz=pick("b",biz);current.biz=bz;
+$("#bizT").textContent=bz[0];$("#bizB").textContent=bz[1];
+$("#bizC").textContent=bz[2];$("#bizC").hidden=!bz[2];$("#bizCopy").hidden=!bz[2];
+$("#status").textContent="";
+res.hidden=false;res.classList.remove("show");void res.offsetWidth;res.classList.add("show");
+svg.setAttribute("aria-label","The cracker has popped open");
+setTimeout(()=>{$("#resHead").focus({preventScroll:true});res.scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})},900);
+}
+function reset(){
+popped=false;busy=false;pullBtn.disabled=false;
+bang.classList.remove("on");
+L.style.transition=R.style.transition="transform .45s ease";
+L.style.transform=R.style.transform="none";
+meter.style.width="0";pull=0;svg.classList.add("idle");
+svg.setAttribute("aria-label","A burgundy and gold Christmas cracker with satin bows, ready to pull");
+}
+pullBtn.addEventListener("click",()=>{
+if(popped||busy)return;busy=true;
+if(actx&&actx.state==="suspended")actx.resume();
+if(!actx&&!muted){try{actx=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}
+const t0=performance.now(),dur=reduce?200:1300;
+const go=now=>{
+if(popped)return;
+const t=(now-t0)/dur;
+const tug=t<1?t*.92+Math.max(0,Math.sin(t*26))*.08*(1-t):1;
+place(Math.max(tug,.01));
+if(t>=1)pop();else requestAnimationFrame(go);
+};
+requestAnimationFrame(go);
+});
+const ptrs=new Map();
+svg.addEventListener("pointerdown",e=>{
+if(popped||busy)return;
+try{svg.setPointerCapture(e.pointerId)}catch(err){}
+const r=svg.getBoundingClientRect();
+ptrs.set(e.pointerId,{x:e.clientX,side:e.clientX-r.left<r.width/2?-1:1});
+if(!actx&&!muted){try{actx=new (window.AudioContext||window.webkitAudioContext)()}catch(err){}}
+});
+svg.addEventListener("pointermove",e=>{
+if(popped||!ptrs.has(e.pointerId))return;
+ptrs.get(e.pointerId).now=e.clientX;
+const r=svg.getBoundingClientRect();let tot=0;
+for(const p of ptrs.values()){if(p.now!=null)tot+=Math.max(0,(p.now-p.x)*p.side)}
+place(tot/Math.max(90,r.width*.26));
+if(pull>=1)pop();
+});
+const release=e=>{
+ptrs.delete(e.pointerId);
+if(!ptrs.size&&!popped&&!busy){
+L.style.transition=R.style.transition="transform .45s cubic-bezier(.2,1.6,.4,1)";
+L.style.transform=R.style.transform="none";meter.style.width="0";pull=0;svg.classList.add("idle");
+}
+};
+svg.addEventListener("pointerup",release);
+svg.addEventListener("pointercancel",release);
+$("#revealBtn").addEventListener("click",()=>{if(!current)return;const a=$("#a");a.textContent=current.a;requestAnimationFrame(()=>a.classList.add("in"));$("#revealBtn").hidden=true});
+$("#againBtn").addEventListener("click",()=>{reset();svg.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"})});
+$("#copyBtn").addEventListener("click",async()=>{
+if(!current)return;
+const txt=current.q+"\n"+current.a+"\n\nMy fortune for 2027: "+current.f+"\n\nFrom The Christmas Cracker Machine, Christmas Mischief by Medraf Digital";
+try{await navigator.clipboard.writeText(txt);$("#status").textContent="Copied, ready to share."}
+catch(e){$("#status").textContent="Copying isn't allowed here, but you can select the joke and copy it."}
+});
+$("#bizCopy").addEventListener("click",async()=>{
+if(!current||!current.biz||!current.biz[2])return;
+try{await navigator.clipboard.writeText(current.biz[2]);$("#status").textContent="Wording copied. Swap in your own details."}
+catch(e){$("#status").textContent="Copying isn't allowed here, but you can select the wording and copy it."}
+});
+$("#muteBtn").addEventListener("click",e=>{muted=!muted;e.target.textContent=muted?"Sound off":"Sound on";e.target.setAttribute("aria-pressed",String(muted))});
+}
+</script>
+</body>
+</html>

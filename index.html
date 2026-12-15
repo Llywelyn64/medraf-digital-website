@@ -914,6 +914,15 @@ footer.site{ view-transition-name: site-footer; }
 .nowrap{white-space:nowrap}
 
 /* ---------- home: digital products signpost ---------- */
+/* Christmas Mischief banner (temporary) */
+.mx-band{max-width:none;padding:38px 24px;background:radial-gradient(ellipse 70% 120% at 50% 50%,rgba(122,29,62,.45),rgba(74,16,37,.35) 45%,rgba(14,19,15,.0) 80%),#120c0f;border-top:1px solid rgba(201,169,110,.45);border-bottom:1px solid rgba(201,169,110,.45)}
+.mx-band-inner{max-width:1040px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;text-align:left}
+.mx-band-holly{width:72px;height:auto;flex:0 0 auto}
+.mx-band-text{flex:1 1 380px;max-width:560px}
+.mx-band h2{margin:0 0 6px;font-size:clamp(28px,3.4vw,36px)}
+.mx-band p{margin:0;color:var(--cream-muted)}
+.mx-band .btn{flex:0 0 auto}
+@media (max-width:700px){.mx-band-inner{text-align:center;flex-direction:column;gap:18px}.mx-band-text{flex:none}}
 .dp-band{background:#a9c29a;padding:18px 24px;max-width:none}
 .dp-band-inner{max-width:1120px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;text-align:center}
 .dp-band p{margin:0;color:#0e130f;font-size:17px;line-height:1.6}
@@ -1124,6 +1133,17 @@ nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:blo
       <a class="btn btn-quiet" href="book.html">Let&rsquo;s talk</a>
     </div>
     <p class="hero-origin">Built and tended from North Wales.</p>
+  </div>
+</section>
+<!-- CHRISTMAS MISCHIEF BANNER (temporary). Remove this section, and the "mx-band" styles, after Christmas. -->
+<section class="mx-band" aria-label="Christmas Mischief">
+  <div class="mx-band-inner">
+    <svg class="mx-band-holly" viewBox="0 0 120 64" aria-hidden="true"><path d="M58 40 C44 18 22 14 6 20 C14 24 12 30 18 32 C14 36 16 42 22 42 C20 48 26 52 32 50 C38 54 46 50 58 40Z" fill="#2f5a3a" stroke="#c9a96e" stroke-width="1"/><path d="M62 40 C76 18 98 14 114 20 C106 24 108 30 102 32 C106 36 104 42 98 42 C100 48 94 52 88 50 C82 54 74 50 62 40Z" fill="#244a30" stroke="#c9a96e" stroke-width="1"/><circle cx="54" cy="44" r="6" fill="#7a1d3e"/><circle cx="66" cy="45" r="6" fill="#8a2346"/><circle cx="60" cy="36" r="6" fill="#6e1835"/></svg>
+    <div class="mx-band-text">
+      <h2>A little <em>Christmas Mischief&hellip;</em></h2>
+      <p>Something festive, something playful and something a little unexpected. Come and discover what I&rsquo;ve been creating behind the scenes.</p>
+    </div>
+    <a class="btn" href="mischief/index.html">Let the mischief begin</a>
   </div>
 </section>
 <section class="tight">
