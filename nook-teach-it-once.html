@@ -930,6 +930,11 @@ nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:blo
   nav.site .sub a{padding:6px 0}
   nav.site .sub a:hover{background:none}
 }
+
+/* subtle text link back to the parent page */
+.back-link{font-family:'Cinzel',serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid var(--divider);padding-bottom:5px;transition:color .2s,border-color .2s}
+.back-link:hover{color:var(--gold-light);border-bottom-color:var(--gold-light)}
+@media (max-width:600px){.post-nav .back-link{align-self:flex-start}}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/nook-teach-it-once.html">
 <meta property="og:type" content="website">
@@ -1018,7 +1023,7 @@ Do not flatter me. If my writing contradicts what I have told you, point it out.
 
 <section class="tight">
   <div class="narrow post-nav">
-    <a class="btn btn-quiet" href="nook.html">Back to The Nook</a>
+    <a class="back-link" href="nook.html">&larr; Back to The Nook</a>
     <a class="next" href="nook-it-needs-to-sound-like-you.html"><span class="post-date">Next post</span><b>It needs to sound like you</b></a>
   </div>
 </section>
