@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Medraf Marketing Studio, coming 14 December | Medraf Digital</title>
-<meta name="description" content="Medraf Marketing Studio opens on Monday 14 December 2026. A practical digital tool that helps small businesses plan their marketing and find the words, while still sounding like themselves.">
+<title>Medraf Marketing Studio | Medraf Digital</title>
+<meta name="description" content="Medraf Marketing Studio, £49 including VAT. A practical digital tool that helps small businesses plan their marketing and find the words, while still sounding like themselves.">
 <link rel="icon" href="images/favicon.png" sizes="any">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Medraf Digital">
-<meta property="og:title" content="Medraf Marketing Studio, coming 14 December">
-<meta property="og:description" content="Know what to post. Find the words. Still sound like you. A practical digital tool for small businesses from Medraf Digital.">
+<meta property="og:title" content="Medraf Marketing Studio | Medraf Digital">
+<meta property="og:description" content="Medraf Marketing Studio, £49 including VAT. A practical digital tool that helps small businesses plan their marketing and find the words, while still sounding like themselves.">
 <meta property="og:url" content="https://medrafdigital.co.uk/digital-products.html">
 <meta property="og:image" content="https://medrafdigital.co.uk/images/studio/share-studio.jpg">
 <meta property="og:image:width" content="1200">
@@ -1289,6 +1289,22 @@ main.studio .s-begin h2{margin-top:4px}
 /* final */
 .s-final h2{margin-top:6px}
 .s-final .label{margin-top:22px}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
 </style>
 </head>
 <body>
@@ -1303,7 +1319,15 @@ main.studio .s-begin h2{margin-top:4px}
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html">Offers</a></li>
+      <li class="has-sub"><a href="offers.html">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html" aria-current="page">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -1324,12 +1348,12 @@ main.studio .s-begin h2{margin-top:4px}
     <p class="lede">Running your business shouldn't mean doing everything the hard way.</p>
     <div class="intro-body">
       <p>At Medraf Digital, I'm creating a growing collection of practical digital tools designed around the real challenges small business owners face every day.</p>
-      <p>From finding the right words for your marketing to navigating difficult customer conversations, each tool is thoughtfully designed to make running your business a little easier.</p>
+      <p>Each tool is thoughtfully designed to help you tackle everyday business tasks, save time and work with greater confidence.</p>
       <p>No complicated technology. No unnecessary jargon. Just practical support when you need it.</p>
     </div>
     <p class="soft-line">Less overwhelm. More confidence. More time for what you do best.</p>
     <span class="gold-rule" aria-hidden="true"></span>
-    <p class="label explore">Explore the Medraf Studio collection below</p>
+    <p class="label explore">Explore the digital tools from Medraf Digital.</p>
   </div>
 </section>
 
@@ -1338,11 +1362,10 @@ main.studio .s-begin h2{margin-top:4px}
     <article class="feature" id="studio">
       <img src="images/studio/studio-card.jpg" alt="A woman in a green cardigan smiling at her laptop at a wooden kitchen table, with a cup of tea and plants around her">
       <div class="body">
-        <p class="label">Coming Monday 14 December 2026</p>
+        <p class="label">Coming soon &middot; &pound;49</p>
         <h2>Medraf Marketing Studio</h2>
         <p class="tag">Know what to post. Find the words. Still sound like you.</p>
         <p>Marketing your small business shouldn't feel like another full-time job.</p>
-        <div class="countdown" data-countdown aria-live="polite"></div>
         <figure class="felix">
           <video controls playsinline preload="metadata" poster="images/studio/felix-welcome-poster.jpg" aria-label="Felix Fox introduces Medraf Marketing Studio">
             <source src="images/studio/felix-welcome.mp4" type="video/mp4">
@@ -1356,12 +1379,12 @@ main.studio .s-begin h2{margin-top:4px}
             <p>To find out more, just click the button below.</p>
           </details>
         </figure>
-        <a class="btn" href="mailto:hello@medrafdigital.co.uk?subject=Register%20my%20interest%3A%20Medraf%20Marketing%20Studio&amp;body=Please%20let%20me%20know%20when%20Medraf%20Marketing%20Studio%20is%20available.">Register my interest</a>
-        <p class="note">Register your interest and I'll personally let you know when the Studio launches. No obligation. Just a friendly message when it's ready.</p>
+        <!-- COMING SOON: Stripe on hold. To launch, replace the span below with: <a class="btn" href="https://buy.stripe.com/7sY5kFgIYd3V7iOdwJ7Zu02">Buy the Studio for &pound;49</a> --><span class="btn" aria-disabled="true" style="cursor:default;filter:none">Coming soon</span>
+        <p class="note">&pound;49 including VAT. One-off payment, for UK buyers. Once available, your Studio will be ready to download as soon as you've paid, and your VAT invoice will come to you by email.</p>
       </div>
     </article>
     <div class="after-card centre">
-      <p>Introducing Medraf Marketing Studio, a thoughtfully designed digital tool that helps you plan your marketing, create personalised content and find the right words for your business.</p>
+      <p>Introducing Medraf Marketing Studio, a thoughtfully designed digital tool that helps you plan your marketing and create personalised instructions for your preferred AI assistant, so you can develop content that reflects your business and sounds like you.</p>
       <p>No complicated technology. No need to become an AI expert. Just straightforward guidance that helps you turn your knowledge of your business into content that feels genuinely yours.</p>
       <p class="soft-line">Your business. Your personality. Your marketing.</p>
     </div>
@@ -1436,7 +1459,7 @@ main.studio .s-begin h2{margin-top:4px}
           <p class="num">02</p>
           <h3>Create My Post</h3>
           <p class="sub">Turn your ideas into content that sounds like you.</p>
-          <p>Create an individual social media post or prepare a collection of 4, 8 or 12 posts in one sitting.</p>
+          <p>Prepare personalised AI instructions for an individual social media post or a collection of 4, 8 or 12 posts in one sitting.</p>
           <p>Choose the types of content you want to create, such as:</p>
           <ul class="ticks small">
             <li>Behind-the-scenes moments.</li>
@@ -1478,7 +1501,7 @@ main.studio .s-begin h2{margin-top:4px}
       <p>It also includes instructions intended to discourage invented customer comments and unsupported claims.</p>
       <p>You're always in control of what you publish.</p>
       <p class="soft-line left">Spend less time thinking about your marketing and more time running your business.</p>
-      <a class="btn" href="mailto:hello@medrafdigital.co.uk?subject=Register%20my%20interest%3A%20Medraf%20Marketing%20Studio&amp;body=Please%20let%20me%20know%20when%20Medraf%20Marketing%20Studio%20is%20available.">Register my interest</a>
+      <!-- COMING SOON: Stripe on hold. To launch, replace the span below with: <a class="btn" href="https://buy.stripe.com/7sY5kFgIYd3V7iOdwJ7Zu02">Buy the Studio for &pound;49</a> --><span class="btn" aria-disabled="true" style="cursor:default;filter:none">Coming soon</span>
     </div>
     <figure class="pic"><img src="images/studio/one-sitting.jpg" alt="A sunlit desk with a laptop, notebook and fern mug. The words read: 12 posts. One sitting. More time for your business. Medraf Marketing Studio." loading="lazy"></figure>
   </div>
@@ -1541,7 +1564,7 @@ main.studio .s-begin h2{margin-top:4px}
       <li><span class="n">3</span><h3>Choose what you want to do</h3><p>Plan your marketing, create new content or polish something you've already written.</p></li>
       <li><span class="n">4</span><h3>Work with your chosen AI</h3><p>Copy the personalised instructions into an AI tool such as ChatGPT, Claude or Microsoft Copilot. Review the results, make them your own and publish when you're ready.</p></li>
     </ol>
-    <p class="centre">A recorded walkthrough is included to help you get started.</p>
+    <p class="centre">A Quick Start Guide is included to help you get started.</p>
     <p class="soft-line centre">Simple questions. Personalised instructions. Content you can make your own.</p>
   </div>
 </section>
@@ -1550,11 +1573,9 @@ main.studio .s-begin h2{margin-top:4px}
   <img class="oak-corner" src="images/studio/oak-gold-leaves.png" alt="">
   <div class="wrap centre narrow">
     <h2>What makes Medraf Marketing Studio different?</h2>
-    <p>It isn't another collection of generic AI prompts.</p>
-    <p>It isn't a social media scheduling platform.</p>
-    <p>It isn't another monthly Studio subscription.</p>
-    <p>It's an interactive digital tool designed to guide you through the process of creating marketing content that reflects your business.</p>
-    <p class="big-line">One payment. No Studio subscription. Yours to keep.</p>
+    <p>Medraf Marketing Studio brings your business information, marketing priorities and preferred writing style together in one interactive digital tool.</p>
+    <p>Instead of starting from scratch each time, you can reuse your business profile and create structured, personalised instructions for your preferred AI assistant.</p>
+    <p class="big-line">One payment of &pound;49 including VAT. Yours to keep.</p>
     <p>Use it whenever you need fresh ideas, a clearer plan or a little help finding the right words.</p>
   </div>
 </section>
@@ -1588,7 +1609,10 @@ main.studio .s-begin h2{margin-top:4px}
       <details><summary>Will my content sound like everyone else's?</summary><p>The Studio uses information about your business, customers and preferred writing style to guide the AI towards more personalised content. You remain in control and can review and refine the results.</p></details>
       <details><summary>Do I need to install anything?</summary><p>No complicated installation is required. The Studio is delivered as a downloadable file that opens in your web browser.</p></details>
       <details><summary>Is there a monthly subscription?</summary><p>No. Medraf Marketing Studio is a one-off purchase. Any optional paid AI service you choose to use is separate.</p></details>
-      <details><summary>Will I know how to use it?</summary><p>A recorded walkthrough is included to guide you through the Studio.</p></details>
+      <details><summary>Will I know how to use it?</summary><p>Yes. A Quick Start Guide is included to guide you through the Studio.</p></details>
+      <details><summary>Where is my business information stored?</summary><p>Your business profile is saved locally in your browser. The Studio does not send your information to Medraf Digital. You choose which information you share with your preferred AI assistant.</p></details>
+      <details><summary>Can I save a backup of my business profile?</summary><p>Yes. The Studio includes backup and restore options, allowing you to save a copy of your business profile and restore it when needed.</p></details>
+      <details><summary>Do I need an internet connection?</summary><p>The Studio itself can be used offline once downloaded. You will need an internet connection to use your chosen online AI assistant.</p></details>
       <details><summary>Does it automatically publish my social media posts?</summary><p>No. You decide what to publish, where to publish it and when. You remain in control of your marketing.</p></details>
     </div>
   </div>
@@ -1598,9 +1622,8 @@ main.studio .s-begin h2{margin-top:4px}
   <div class="wrap centre narrow">
     <p class="label gold-lines">A growing collection</p>
     <h2>This is just the beginning.</h2>
-    <p>Medraf Marketing Studio is the first in a growing collection of practical digital tools designed to make everyday business life a little easier.</p>
-    <p>I'm exploring future tools to help small businesses with customer communications, pricing, administration, planning and more.</p>
-    <p>Each will share the same philosophy: straightforward guidance, practical solutions and technology that works for you.</p>
+    <p>Medraf Marketing Studio is the first in a growing collection of practical digital tools from Medraf Digital.</p>
+    <p>Each tool will share the same philosophy: straightforward guidance, practical solutions and technology that works for you.</p>
     <span class="gold-rule" aria-hidden="true"></span>
     <p class="soft-line">One small step towards a calmer business.</p>
   </div>
@@ -1611,15 +1634,13 @@ main.studio .s-begin h2{margin-top:4px}
   <div class="wrap">
     <figure class="pic wide"><img src="images/studio/more-time-florist.jpg" alt="A florist smiling as she arranges a bouquet, her laptop closed on the table behind her. The words read: More time for the business you love. Medraf Marketing Studio." loading="lazy"></figure>
     <div class="centre narrow">
-      <h2>Give yourself one less thing to worry about in 2027</h2>
-      <p>Imagine starting the new year with a clearer marketing plan, fresh content ideas and more confidence in what you're sharing.</p>
-      <p>Marketing doesn't have to be something you constantly put off, worry about or struggle to fit into your day.</p>
-      <p>Medraf Marketing Studio is designed to help make it a more manageable part of running your business.</p>
-      <p class="label">Launching Monday 14 December 2026</p>
-      <div class="countdown" data-countdown aria-live="off"></div>
-      <p class="soft-line">Be among the first to discover Medraf Marketing Studio.</p>
-      <a class="btn" href="mailto:hello@medrafdigital.co.uk?subject=Register%20my%20interest%3A%20Medraf%20Marketing%20Studio&amp;body=Please%20let%20me%20know%20when%20Medraf%20Marketing%20Studio%20is%20available.">Let me know when it launches</a>
-      <p class="note">Register your interest and I'll personally let you know when the Studio launches. No obligation. Just a friendly message when it's ready.</p>
+      <h2>Give yourself one less thing to worry about.</h2>
+      <p>Imagine having a clearer marketing plan, fresh content ideas and more confidence in what you&rsquo;re sharing.</p>
+      <p>Medraf Marketing Studio helps you make marketing a more manageable part of running your business, leaving you more time to focus on what you do best.</p>
+      <p class="label">Coming soon &middot; &pound;49 including VAT</p>
+      <p class="soft-line">One-off purchase. Yours to keep.</p>
+      <!-- COMING SOON: Stripe on hold. To launch, replace the span below with: <a class="btn" href="https://buy.stripe.com/7sY5kFgIYd3V7iOdwJ7Zu02">Buy the Studio for &pound;49</a> --><span class="btn" aria-disabled="true" style="cursor:default;filter:none">Coming soon</span>
+      <p class="note">&pound;49 including VAT. One-off payment, for UK buyers. Once available, your Studio will be ready to download as soon as you've paid, and your VAT invoice will come to you by email.</p>
       <p class="big-line">Less overwhelm. More confidence. More time for what you do best.</p>
       <p class="label">Medraf Digital</p>
     </div>
@@ -1651,6 +1672,7 @@ main.studio .s-begin h2{margin-top:4px}
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="terms-of-sale.html">Terms of Sale</a></li>
@@ -1663,7 +1685,9 @@ main.studio .s-begin h2{margin-top:4px}
     &copy; 2026 Medraf Digital Limited. All rights reserved.
   </p>
 </footer>
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 <script>
 (function(){
   var target=Date.UTC(2026,11,14,0,0,0);

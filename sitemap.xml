@@ -31,7 +31,6 @@
   <url><loc>https://medrafdigital.co.uk/offers.html</loc></url>
   <url><loc>https://medrafdigital.co.uk/digital-products.html</loc></url>
   <url><loc>https://medrafdigital.co.uk/presence-audit.html</loc></url>
-  <url><loc>https://medrafdigital.co.uk/presence-check.html</loc></url>
   <url><loc>https://medrafdigital.co.uk/confidence-check.html</loc></url>
   <url><loc>https://medrafdigital.co.uk/nook-teach-it-once.html</loc></url>
   <url><loc>https://medrafdigital.co.uk/ambrose-owl.html</loc></url>
@@ -40,4 +39,86 @@
   <url><loc>https://medrafdigital.co.uk/terms-of-sale.html</loc></url>
   <url><loc>https://medrafdigital.co.uk/cookies.html</loc></url>
   <url><loc>https://medrafdigital.co.uk/complaints.html</loc></url>
+  <url>
+    <loc>https://medrafdigital.co.uk/acorn.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/sapling.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/the-wood.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/potting-shed.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/whole-garden.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/the-build.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/design-and-build.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/training.html</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/responsible-ai.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://medrafdigital.co.uk/creatures.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/lead-magnet-examples.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/nook.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/nook-building-with-lovable.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/nook-how-the-smart-creatures-came-about.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/nook-it-needs-to-sound-like-you.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/nook-no-robots-no-neon.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/nook-smart-creatures-images.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/nook-sometimes-you-need-the-connection.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/nook-where-the-oak-came-from.html</loc>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://medrafdigital.co.uk/nook-why-i-built-my-area-guide.html</loc>
+    <priority>0.5</priority>
+  </url>
 </urlset>

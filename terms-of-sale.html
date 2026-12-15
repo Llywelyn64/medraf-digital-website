@@ -913,6 +913,22 @@ footer.site{ view-transition-name: site-footer; }
 .policy address{font-style:normal;font-size:17px;line-height:1.85;margin:0 0 18px}
 .policy .intro{border-bottom:1px solid var(--divider);padding-bottom:30px}
 @media (max-width:600px){.policy{padding:0 20px}.policy h2{margin-top:42px}}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/terms.html">
 <meta property="og:type" content="website">
@@ -921,14 +937,14 @@ footer.site{ view-transition-name: site-footer; }
 <meta property="og:title" content="Website Terms | Medraf Digital">
 <meta property="og:image" content="https://medrafdigital.co.uk/og-image.jpg">
 <meta name="twitter:image" content="https://medrafdigital.co.uk/og-image.jpg">
-<meta property="og:description" content="The terms of use for the Medraf Digital Limited website, including how you may use its content, our responsibility for loss, and how to contact us.">
+<meta property="og:description" content="Terms of sale for digital products from Medraf Digital Limited.">
 <meta property="og:url" content="https://medrafdigital.co.uk/terms.html">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Medraf Digital. Every enquiry answered, day or night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Website Terms | Medraf Digital">
-<meta name="twitter:description" content="The terms of use for the Medraf Digital Limited website, including how you may use its content, our responsibility for loss, and how to contact us.">
+<meta name="twitter:description" content="Terms of sale for digital products from Medraf Digital Limited.">
 </head>
 <body class="about">
 <header class="site">
@@ -942,7 +958,15 @@ footer.site{ view-transition-name: site-footer; }
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html">Offers</a></li>
+      <li class="has-sub"><a href="offers.html">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -960,30 +984,31 @@ footer.site{ view-transition-name: site-footer; }
 
 <section class="tight">
   <div class="policy">
-    <p><em>Last updated: 15 November 2026</em></p>
+    <p><em>Last updated: 15 December 2026</em></p>
 
     <h2>Who we are</h2>
     <p>Our digital products are sold by Medraf Digital Limited (&ldquo;we&rdquo;, &ldquo;us&rdquo;), registered in England and Wales under company number 17281956, with our registered office at Irish Square, Upper Denbigh Road, St Asaph, Denbighshire, LL17 0RN. Our VAT number is <span class="nowrap">523 7259 88</span>.</p>
     <p>You can contact us at <a href="mailto:hello@medrafdigital.co.uk">hello@medrafdigital.co.uk</a>.</p>
 
     <h2>These terms</h2>
-    <p>These terms apply when you buy a digital product, such as the Christmas Marketing Bundle, from medrafdigital.co.uk. At checkout you will be asked to tick a box to confirm you accept them. Please read them before you buy, and keep a copy.</p>
+    <p>These terms apply when you buy a digital product, such as Medraf Marketing Studio, from medrafdigital.co.uk. At checkout you will be asked to tick a box to confirm you accept them. Please read them before you buy, and keep a copy.</p>
     <p>Our Website Terms and Privacy Policy also apply when you use our site.</p>
 
     <h2>Who can buy</h2>
     <p>Our digital products are available to buyers in the UK only, aged 18 or over, paying with a UK billing address. If an order is placed from outside the UK, we will cancel it and refund you in full.</p>
 
     <h2>What you are buying</h2>
-    <p>Each product is a do-it-yourself bundle of written guidance, prompts, captions, templates and planning materials, as described on its product page. You personalise and use everything yourself. It is not a done-for-you service, and nothing is personalised for you automatically.</p>
-    <p>To use some parts, you will need your own accounts with other services, such as ChatGPT, Gemini or Canva, free or paid. Those services are run by other companies, under their own terms. Their features, limits and availability can change at any time and are outside our control. Free accounts, for example, may limit how many images you can create each day.</p>
-    <p>The example businesses and images in our products, such as Bees &amp; Honeysuckle and Madox Grooming Parlour, are invented. They show the kind of content you can create. They are not finished images for you to use as your own.</p>
+    <p>Each product is a do-it-yourself tool or bundle, as described on its product page. A tool, such as Medraf Marketing Studio, is a file that opens in your web browser. A bundle is written guidance, prompts, captions, templates and planning materials. You personalise and use everything yourself. It is not a done-for-you service, and nothing is personalised for you automatically.</p>
+    <p>Medraf Marketing Studio is a one-off purchase with no ongoing subscription, and comes with a Quick Start Guide. You use the instructions it creates with your own preferred AI assistant.</p>
+    <p>To use some parts, you will need your own accounts with other services, such as ChatGPT, Claude, Gemini, Copilot or Canva, free or paid. Those services are run by other companies, under their own terms. Their features, limits and availability can change at any time and are outside our control. Free accounts, for example, may limit how many images you can create each day.</p>
+    <p>The example businesses and images in our products are invented. They show the kind of content you can create. They are not finished images for you to use as your own.</p>
 
     <h2>Price and payment</h2>
     <p>The price is shown on the product page and includes VAT. You pay the full price, including VAT, at checkout. Payments are taken securely by our payment provider, Stripe. After you pay, Stripe emails you a receipt and an invoice showing our VAT number, to the address you give at checkout.</p>
 
     <h2>Delivery</h2>
-    <p>Your product is delivered by email, shortly after you buy, to the email address you give at checkout. The email contains links to your files. If it has not arrived within 24 hours, please check your spam or junk folder, then email us and we will send it again.</p>
-    <p>Where a product includes scheduled emails, such as the Christmas Marketing Bundle&rsquo;s morning emails in December, these are sent to the same address on the dates described on the product page. They are part of what you have bought. You can stop them at any time using the link in each email.</p>
+    <p>Your product is delivered straight after you buy. Once your payment is complete, the confirmation page gives you the link to your files. Your receipt and VAT invoice are sent by email to the address you give at checkout. If you lose the link or cannot open your files, please email us and we will send it again.</p>
+    <p>Where a product includes scheduled emails, these are sent to the same address on the dates described on the product page. They are part of what you have bought. You can stop them at any time using the link in each email.</p>
 
     <h2>Your right to cancel</h2>
     <p>If you are buying as a consumer, the law normally gives you 14 days to change your mind about an online purchase. For digital content, that right ends once delivery begins, if you have agreed to this before buying.</p>
@@ -1011,7 +1036,7 @@ footer.site{ view-transition-name: site-footer; }
     <p>If you are buying for your business, our total liability to you in connection with your purchase is limited to the price you paid.</p>
 
     <h2>Your information</h2>
-    <p>We use the details you give at checkout to deliver your product, send the emails it includes, and keep the records the law requires. Our <a href="privacy.html">Privacy Policy</a> explains how we look after your information. We will only send you other marketing if you have agreed to it.</p>
+    <p>We use the details you give at checkout to deliver your product, send any emails it includes, and keep the records the law requires. Our <a href="privacy.html">Privacy Policy</a> explains how we look after your information. We will only send you other marketing if you have agreed to it.</p>
 
     <h2>Complaints</h2>
     <p>If you are unhappy, please email us at <a href="mailto:hello@medrafdigital.co.uk">hello@medrafdigital.co.uk</a>. We will reply within five working days and do our best to put things right.</p>
@@ -1048,6 +1073,7 @@ footer.site{ view-transition-name: site-footer; }
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html" aria-current="page">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1066,7 +1092,9 @@ footer.site{ view-transition-name: site-footer; }
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */

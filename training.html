@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Training | Medraf Digital</title>
-<meta name="description" content="AI training built around what you actually do at work, for anyone who wants to use it properly and keeps getting stuck.">
+<meta name="description" content="Personalised AI training, one-to-one, in small groups or as practical workshops for teams. Live online, in English or Welsh, built around your work.">
 <link rel="icon" href="images/favicon.png" sizes="any">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
@@ -383,6 +383,8 @@ nav.site a[aria-current="page"]{color:var(--gold-light);border-bottom-color:var(
   margin-bottom:26px;
 }
 .steps li:last-child{margin-bottom:0}
+.steps li b{display:block;color:var(--gold-light);font-weight:600;margin-bottom:4px}
+.closing p + p{margin-top:-18px}
 .steps li::before{
   content:"";
   position:absolute;
@@ -906,13 +908,34 @@ footer.site{ view-transition-name: site-footer; }
 .back-offers{text-align:center;padding:0 24px 60px}
 .back-offers a{font-family:'Cinzel',serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);text-decoration:none;border-bottom:1px solid var(--divider);padding-bottom:5px;transition:color .2s,border-color .2s}
 .back-offers a:hover{color:var(--gold-light);border-bottom-color:var(--gold-light)}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
+.founding{max-width:760px;margin:0 auto 10px;padding:0 24px}
+.founding p{background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:14px 20px;text-align:center;font-size:16px;color:var(--cream)}
+.founding b{font-family:'Cinzel',serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);margin-right:8px}
+.rai-line{max-width:760px;margin:0 auto;padding:0 24px;text-align:center;font-size:16px;line-height:1.7;color:var(--cream-muted)}
+.rai-line a{color:var(--gold-light)}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/training.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Medraf Digital">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="AI Training | Medraf Digital">
-<meta property="og:description" content="AI training built around what you actually do at work, for anyone who wants to use it properly and keeps getting stuck.">
+<meta property="og:description" content="Personalised AI training, one-to-one, in small groups or as practical workshops for teams. Live online, in English or Welsh, built around your work.">
 <meta property="og:url" content="https://medrafdigital.co.uk/training.html">
 <meta property="og:image" content="https://medrafdigital.co.uk/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -920,7 +943,7 @@ footer.site{ view-transition-name: site-footer; }
 <meta property="og:image:alt" content="Medraf Digital. Every enquiry answered, day or night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI Training | Medraf Digital">
-<meta name="twitter:description" content="AI training built around what you actually do at work, for anyone who wants to use it properly and keeps getting stuck.">
+<meta name="twitter:description" content="Personalised AI training, one-to-one, in small groups or as practical workshops for teams. Live online, in English or Welsh, built around your work.">
 <meta name="twitter:image" content="https://medrafdigital.co.uk/og-image.jpg">
 </head>
 <body>
@@ -935,7 +958,15 @@ footer.site{ view-transition-name: site-footer; }
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html" aria-current="page">Offers</a></li>
+      <li class="has-sub"><a href="offers.html" aria-current="page">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -947,16 +978,19 @@ footer.site{ view-transition-name: site-footer; }
 </header>
 <section class="hero">
   <p class="eyebrow">AI Training</p>
-  <h1>Learning to use AI, <em>in your own work</em>.</h1>
+  <h1>Feel confident using AI <em>in your everyday work.</em></h1>
   <div class="rule"></div>
-  <p class="lede">A session built around what you actually do all day, not a general course about what AI is.</p>
+  <p class="lede">Discover how AI can help you and your team save time, develop ideas and work more effectively, with practical training tailored to your business, your everyday tasks and your level of experience.</p>
   <a class="btn" href="book.html">Book a call</a>
 </section>
+
+<div class="founding"><p><b>Founding Client Offer</b> 25% off one core service per client, for my first three clients across Medraf Digital. Optional extras, additional services, software subscriptions and ongoing support are excluded.</p></div>
 
 <section class="tight">
   <div class="narrow">
     <div class="panel">
-      <p>Most AI training explains the tools. You come away knowing what they are and still not knowing what to do with them on Monday morning. This is the other way round. The starting point is your work, and the tools only come into it where they earn their place.</p>
+      <p>My approach starts with you, your work and what you want to achieve.</p>
+      <p>Together, we&rsquo;ll explore how AI can support your everyday tasks, build your confidence and develop practical skills you can continue using independently.</p>
     </div>
   </div>
 </section>
@@ -964,7 +998,8 @@ footer.site{ view-transition-name: site-footer; }
 <section>
   <div class="narrow">
     <h2>Who it is for</h2>
-    <p>Anyone who wants to use AI properly and keeps getting stuck. Individuals, teams and whole organisations. It is not limited to any one industry, and there is no assumption that you have used any of it before.</p>
+    <p>Business owners, individuals and small business teams who want to develop their AI skills and confidence.</p>
+    <p>Whether you&rsquo;re completely new to AI or already using it and want to get more from it, your training is tailored to your needs and experience.</p>
     <p>Not sure where you are starting from? Five quick questions, result on screen, nothing collected.</p>
     <a class="btn btn-quiet" href="confidence-check.html">Take the free AI Confidence Check</a>
   </div>
@@ -972,33 +1007,69 @@ footer.site{ view-transition-name: site-footer; }
 
 <section class="band">
   <div class="narrow">
+    <h2>How I can help</h2>
+    <ul class="steps" style="margin-top:34px">
+      <li>Personalised one-to-one AI training.</li>
+      <li>Small group AI training.</li>
+      <li>Tailored AI training for small business teams.</li>
+    </ul>
+    <p style="margin-top:26px">All training is delivered live online through Google Meet, in English or Welsh, and tailored to your needs, experience and business activities.</p>
+  </div>
+</section>
+<section>
+  <div class="narrow">
+    <h2>What we might cover</h2>
+    <p>These are examples of the kinds of things people ask for. They are not fixed courses. What we cover depends on your work and where you want to start.</p>
+    <ul class="steps" style="margin-top:30px">
+      <li>Writing and replying to emails in your own voice.</li>
+      <li>Turning notes into documents, letters and proposals.</li>
+      <li>Planning content and drafting social posts.</li>
+      <li>Summarising long documents and meeting notes.</li>
+      <li>Researching and comparing options.</li>
+      <li>Building prompts you can reuse for regular tasks.</li>
+      <li>Checking and improving what AI gives you.</li>
+      <li>Using AI responsibly, including what should and should not be shared with it.</li>
+    </ul>
+  </div>
+</section>
+<section class="band">
+  <div class="narrow">
     <h2>How it runs</h2>
     <ul class="steps" style="margin-top:34px">
-      <li>It begins with a short call, to find out what you actually do at work and where the time goes.</li>
-      <li>Then the preparation happens. The session is researched and built around the work you have described. Most of it is done before you ever see it.</li>
-      <li>The session itself is live on Google Meet, for one person, a team or a whole organisation. It runs at whatever pace suits you, with time to stop and ask.</li>
-      <li>You work on your own real tasks as we go, rather than watching me demonstrate. You try things, see what comes back, work out why an instruction landed or did not, improve it, and learn how to judge what you are given.</li>
-      <li>Afterwards you keep the prompts, examples and working material made during the session. More useful than any of it is knowing how to give AI the context it needs, how to improve an instruction when the first answer is weak, how to question what comes back, and where your own judgement has to stay in charge.</li>
-      <li>Whether it runs as a single session or a full day is agreed on the call, once it is clear what you need.</li>
+      <li><b>Understanding your needs</b>We begin with a free 20-minute introductory call to discuss your work, your current experience with AI and what you would like to achieve.</li>
+      <li><b>Preparing your training</b>I research and prepare your training around the tasks, challenges and objectives we have discussed.</li>
+      <li><b>Learning together</b>Your training takes place live online through Google Meet, with time to ask questions, explore examples and practise at a pace that suits you.</li>
+      <li><b>Putting it into practice</b>You&rsquo;ll work on relevant tasks, develop reusable prompts, explore how to improve AI responses and learn how to evaluate the results.</li>
+      <li><b>Taking your learning forward</b>You&rsquo;ll keep the prompts, examples and working materials created during your training, helping you apply what you have learnt independently.</li>
     </ul>
+    <p style="margin-top:26px">The number, duration and scope of your sessions are agreed before you commit to the training.</p>
   </div>
 </section>
 
 <section class="quiet centred">
   <div class="narrow">
     <p class="statement">You do it with me, so you can do it without me.</p>
-    <p>What matters is what you can do afterwards, on your own work, without asking me first.</p>
-    <p>That includes knowing when to push back on what AI gives you. It is something to read, question and improve, not something to accept. Keep the human in the lead, not just in the loop.</p>
+    <p>My aim is to give you the skills and confidence to use AI independently in your everyday work.</p>
+    <p>You&rsquo;ll learn how to provide useful context, improve your instructions, evaluate responses and recognise when your own knowledge and judgement are needed.</p>
+    <p>Keep the human in the lead, not just in the loop.</p>
   </div>
 </section>
 
 <section class="quiet">
   <div class="narrow">
-    <p>Llinos spent more than 25 years in education, combining teaching with operational and leadership responsibilities. Explaining something unfamiliar clearly, breaking it into manageable steps and changing the explanation when it is not making sense is the part she has been doing the longest.</p>
-    <p>That responsibility covered systems, IT, administration and coordination. It is why the training stays practical. Technology has to work inside the reality of an organisation, not simply look impressive in a demonstration.</p>
+    <p>I bring more than 25 years of experience in education, alongside experience in IT, business administration, operational management and leadership.</p>
+    <p>Throughout my career, I have helped people understand unfamiliar concepts, develop new skills and build their confidence through clear explanations and practical activities.</p>
+    <p>I bring that same approach to AI training, helping you develop skills that make a meaningful difference to your everyday work.</p>
   </div>
 </section>
 
+<section class="tight">
+  <div class="narrow">
+    <h2>Before we begin</h2>
+    <p>The training scope, number of sessions, duration, deliverables and price are agreed before you commit. The contract is signed and payment received before preparation and delivery begin.</p>
+    <p>Responsible AI use forms part of your training, including protecting confidential and client information, understanding the risks of sharing sensitive information and maintaining human oversight.</p>
+  </div>
+</section>
 <section class="testimonials" id="testimonials-training">
   <div class="quote">
     <blockquote>
@@ -1008,10 +1079,14 @@ footer.site{ view-transition-name: site-footer; }
     <cite>Alice Readman</cite>
   </div>
 </section>
+<section class="tight">
+  <p class="rai-line">Every Medraf Digital service follows my <a href="responsible-ai.html">Responsible AI Commitment</a>, with privacy, security, transparency and human oversight at the heart of my work.</p>
+</section>
 <section class="closing">
-  <h2>Let's start with a conversation.</h2>
-  <p>A first chat, fifteen minutes. We talk about the work you do, where the time goes, and whether training would genuinely help. If it would, I will tell you what that looks like. Training is priced on application, once we know who it is for and what it needs to cover.</p>
-  <a class="btn" href="book.html">Book a call</a>
+  <h2>Build your skills. <em>Grow your confidence.</em></h2>
+  <p>Tell me what you would like to achieve with AI, and we&rsquo;ll discuss how personalised training could help you develop the skills to make it happen.</p>
+  <p>Training is priced on application, based on your requirements. All training prices exclude VAT.</p>
+  <a class="btn" href="book.html">Book your free 20-minute introductory call</a>
 </section>
 <div class="back-offers">
   <a href="offers.html">&larr; Back to all offers</a>
@@ -1041,6 +1116,7 @@ footer.site{ view-transition-name: site-footer; }
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1059,7 +1135,9 @@ footer.site{ view-transition-name: site-footer; }
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */

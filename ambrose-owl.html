@@ -900,6 +900,22 @@ audio{
 .form-note:empty{display:none}
 .fr-success{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;color:var(--gold-pale,#e8d5b0);line-height:1.35;margin-top:8px}
 .fr-form .btn:disabled{opacity:.55;cursor:default;filter:none}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/ambrose-owl.html">
 <meta property="og:type" content="website">
@@ -926,7 +942,15 @@ audio{
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html">Offers</a></li>
+      <li class="has-sub"><a href="offers.html">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html" aria-current="page">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -949,7 +973,7 @@ audio{
       <div>
         <p class="eyebrow eyebrow-left">Meet Ambrose</p>
         <h2>The first of the Smart Creatures.</h2>
-        <p>Ambrose Owl is a solicitor, and the first of the Smart Creatures. They are characters I made up to look at very human business problems through a story rather than a sales page.</p>
+        <p>Ambrose Owl is a high street solicitor with a longstanding commitment to his clients and his community. He is one of the Smart Creatures, characters I made up to look at very human business problems through a story rather than a sales page.</p>
         <p>I live in the countryside in North Wales, so animals and the landscape find their way into the work without much effort on my part.</p>
         <p>AI can feel technical, complicated and a little intimidating. The characters give me a gentler way in. Each story starts with the person and the problem, not the technology.</p>
         <p class="statement">The technology isn&rsquo;t really the story. The time it gives back is.</p>
@@ -1073,7 +1097,7 @@ audio{
     <h2>The Friday Reset.</h2>
     <div class="panel">
       <p>Twenty minutes on a Friday afternoon to look back at your week and plan the next one.</p>
-      <p>Answer seven short questions about your week, and the Friday Reset turns them into a ready-made prompt for ChatGPT, Claude or Copilot. Paste it in and you get a short briefing: what moved forward, what slowed you down, what is still waiting, and where to start on Monday. There is a printable PDF to keep as well.</p>
+      <p>Answer seven short questions about your week, and the Friday Reset turns them into a ready-made prompt for ChatGPT, Claude or Copilot. Paste it in and you get a short briefing: what moved forward, what slowed you down, what is still waiting, and where to start on Monday. A printable PDF is also included, so you can keep a record of your reflections and priorities.</p>
       <p id="frIntro">Leave your name and email address and I will send you the link.</p>
       <p class="fr-success" id="frSuccess" hidden tabindex="-1">Thank you. The link to the Friday Reset is on its way. Check your inbox in the next few minutes.</p>
       <form class="fr-form" id="frForm" novalidate>
@@ -1107,15 +1131,14 @@ audio{
 <section class="quiet centred">
   <div class="narrow">
     <p style="margin-bottom:30px">Ambrose is a fictional solicitor. The problems he encounters are very real, and they happen in law firms every week of the year.</p>
-    <p class="statement" style="margin-bottom:30px">Sometimes the answer is AI. Sometimes it isn&rsquo;t.</p>
     <a class="btn btn-quiet" href="creatures.html">Back to Smart Creatures</a>
   </div>
 </section>
 
 <section class="closing">
   <h2>Let's start with a conversation.</h2>
-  <p>A first chat, fifteen minutes. We talk about your business, how enquiries reach you, and whether any of this would genuinely help. If it would, I will tell you what working together looks like.</p>
-  <a class="btn" href="book.html">Book a call</a>
+  <p>Every business has its own story, challenges and ambitions. Tell me about yours, and we&rsquo;ll explore how practical AI, automation and digital solutions could help you achieve what matters most to you.</p>
+  <a class="btn" href="book.html">Book your free 20-minute introductory call</a>
 </section>
 <footer class="site">
   <div class="foot-grid">
@@ -1141,6 +1164,7 @@ audio{
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1159,7 +1183,9 @@ audio{
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */

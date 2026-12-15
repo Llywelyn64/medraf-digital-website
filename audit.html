@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Front Office Audit | Medraf Digital</title>
-<meta name="description" content="A structured review of your client-facing journey, showing what is working, where friction is costing time or capacity, and what should change, connect or stay human.">
+<meta name="description" content="See where time and opportunities are being lost. A structured review of your customer journey, showing what is working, what it is costing you and what to improve first.">
 <link rel="icon" href="images/favicon.png" sizes="any">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
@@ -909,13 +909,34 @@ footer.site{ view-transition-name: site-footer; }
 .price-list .amt{color:var(--gold-pale);white-space:nowrap}
 .price-note{margin:12px 0 0;font-size:15px;line-height:1.7;color:var(--cream-muted)}
 .tile .tile-price{font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1.2;color:var(--gold-pale);margin:-4px 0 14px}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
+.founding{max-width:760px;margin:0 auto 10px;padding:0 24px}
+.founding p{background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:14px 20px;text-align:center;font-size:16px;color:var(--cream)}
+.founding b{font-family:'Cinzel',serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);margin-right:8px}
+.rai-line{max-width:760px;margin:0 auto;padding:0 24px;text-align:center;font-size:16px;line-height:1.7;color:var(--cream-muted)}
+.rai-line a{color:var(--gold-light)}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/audit.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Medraf Digital">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Front Office Audit | Medraf Digital">
-<meta property="og:description" content="A structured review of your client-facing journey, showing what is working, where friction is costing time or capacity, and what should change, connect or stay human.">
+<meta property="og:description" content="See where time and opportunities are being lost. A structured review of your customer journey, showing what is working, what it is costing you and what to improve first.">
 <meta property="og:url" content="https://medrafdigital.co.uk/audit.html">
 <meta property="og:image" content="https://medrafdigital.co.uk/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -923,7 +944,7 @@ footer.site{ view-transition-name: site-footer; }
 <meta property="og:image:alt" content="Medraf Digital. Every enquiry answered, day or night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Front Office Audit | Medraf Digital">
-<meta name="twitter:description" content="A structured review of your client-facing journey, showing what is working, where friction is costing time or capacity, and what should change, connect or stay human.">
+<meta name="twitter:description" content="See where time and opportunities are being lost. A structured review of your customer journey, showing what is working, what it is costing you and what to improve first.">
 <meta name="twitter:image" content="https://medrafdigital.co.uk/og-image.jpg">
 </head>
 <body>
@@ -938,7 +959,15 @@ footer.site{ view-transition-name: site-footer; }
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html" aria-current="page">Offers</a></li>
+      <li class="has-sub"><a href="offers.html" aria-current="page">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -950,18 +979,21 @@ footer.site{ view-transition-name: site-footer; }
 </header>
 <section class="hero">
   <p class="eyebrow">Front Office Audit</p>
-  <h1>A clear picture of <em>your front office</em>.</h1>
+  <h1>See where time and opportunities <em>are being lost.</em></h1>
   <div class="rule"></div>
-  <p class="lede">A paid, structured review of how people move through the client-facing side of your business, what is working, where friction is appearing, and what that friction is really costing you.</p>
-  <a class="btn" href="book.html">Book a call</a>
+  <p class="lede">A clear picture of your front office, and a plan for what to improve first.</p>
+  <p class="lede">Discover how your customer journey could work more effectively, where you could reclaim valuable time and which improvements could make the greatest difference to your business.</p>
+  <a class="btn" href="book.html">Book your free 20-minute introductory call</a>
 </section>
+
+<div class="founding"><p><b>Founding Client Offer</b> 25% off one core service per client, for my first three clients across Medraf Digital. Optional extras, additional services, software subscriptions and ongoing support are excluded.</p></div>
 
 <section class="tight">
   <div class="narrow">
     <div class="panel">
       <p>Your front office is more than the place enquiries arrive. It is the whole journey from somebody first finding or contacting your business, through becoming a client, being looked after, and potentially returning or recommending you.</p>
-      <p>The Front Office Audit follows that journey from end to end. We look at what is already working, where time or information is being lost, where work is repeated, where too much depends on somebody remembering, and what impact those things are having on the business.</p>
-      <p>Only then do we consider what should change. Sometimes that may involve AI or automation. Sometimes it is a better process, a better connection between systems, or simply leaving something human.</p>
+      <p>The Front Office Audit follows that journey from beginning to end, examining your processes, systems, customer interactions and the way information moves through your business.</p>
+      <p>Together, we identify what is working well, where time and opportunities are being lost and where improvements could benefit both your business and your customers.</p>
     </div>
   </div>
 </section>
@@ -969,9 +1001,9 @@ footer.site{ view-transition-name: site-footer; }
 <section class="tight">
   <div class="narrow">
     <h2>What the audit helps you see</h2>
-    <p>It is difficult to improve a front office when you can only see the individual tasks.</p>
-    <p>The audit brings the whole journey into view. That means we can see not only where friction exists, but what it is affecting: time, capacity, consistency, the client experience and opportunities the business may currently be missing or unable to measure.</p>
-    <p>Just as importantly, we identify what is already working well. The aim is not to automate everything. It is to understand what should change, what should connect, what should stay human, and what should be left alone.</p>
+    <p>Looking at your entire customer journey reveals connections and opportunities that can be difficult to identify when managing individual everyday tasks.</p>
+    <p>The audit considers the impact of your existing processes on your time, capacity, consistency, customer experience and business opportunities.</p>
+    <p>It helps establish which improvements should take priority and how better processes, connected systems, automation and AI could support your business.</p>
   </div>
 </section>
 
@@ -988,8 +1020,8 @@ footer.site{ view-transition-name: site-footer; }
         <p>A written analysis of what we found, the evidence behind it, the impact on the business and the recommendations that follow. Plainly written and yours to keep.</p>
       </article>
       <article class="tile">
-        <h3>Your two Oaks</h3>
-        <p>Two bespoke diagrams of your front office: the system you have now and a considered picture of what it could become.</p>
+        <h3>Your plan</h3>
+        <p>A clear, written plan for your front office: what to improve first, what comes next and what can wait.</p>
       </article>
       <article class="tile">
         <h3>The debrief</h3>
@@ -1001,19 +1033,19 @@ footer.site{ view-transition-name: site-footer; }
 
 <section class="tight">
   <div class="narrow">
-    <h2>The two Oaks</h2>
-    <p>The Current Oak maps the front office you have now: the routes work takes, where people and systems are involved, where friction appears, and what is already healthy and worth protecting.</p>
-    <p>The Future Oak shows what a better version could look like based on the evidence from your audit. That may include better processes, stronger connections between systems, automation, carefully placed AI and work that deliberately stays human.</p>
+    <h2>Your plan</h2>
+    <p>Your plan brings together the findings and recommendations from your audit, showing how your front office could work more effectively.</p>
+    <p>It identifies opportunities to improve processes, connect systems and introduce appropriate automation and AI, while recognising the importance of human expertise and personal customer relationships.</p>
+    <p>Your recommendations are prioritised, giving you a clear direction for what to improve first, what comes next and what can wait.</p>
   </div>
 </section>
 
 <section class="tight">
   <div class="narrow">
     <h2>What changes afterwards</h2>
-    <p>You stop looking at your front office as a collection of separate tools, inboxes and tasks and start seeing it as one client journey.</p>
-    <p>You know what is already working, where things are being repeated or missed, where too much depends on somebody remembering, and where the business is losing time, capacity or consistency.</p>
-    <p>You also know where technology could genuinely help, where a simpler change would be enough, and where the human should stay firmly in the lead.</p>
-    <p>You leave with a clear picture of the front office you have now, a considered picture of what it could become, and a written report you can act on whether or not you choose to work with Medraf Digital afterwards.</p>
+    <p>You&rsquo;ll have a clearer understanding of your entire customer journey, how your systems and processes work together and where improvements could make a meaningful difference.</p>
+    <p>You&rsquo;ll be able to make informed decisions about where to invest your time and resources, supported by a written report and prioritised action plan.</p>
+    <p>Your report and plan are yours to keep and use.</p>
   </div>
 </section>
 
@@ -1021,7 +1053,10 @@ footer.site{ view-transition-name: site-footer; }
   <div class="narrow">
     <div class="panel">
       <h2>Price</h2>
-      <p>For small and medium businesses, the Front Office Audit is &pound;2,500 plus VAT. For larger businesses, I quote after our first chat, once I understand the size of the work.</p>
+      <p>From &pound;1,995 plus VAT. The final price is agreed following our first conversation and reflects the size and complexity of the work involved.</p>
+    <p>Founding client price from &pound;1,496.25 plus VAT. The Front Office Audit and the Build are separate services. The founding discount applies to one core service per qualifying client, not automatically to both.</p>
+    <p>The scope of the audit is agreed before contract signature and payment, taking into account the processes, systems, teams and people involved.</p>
+    <p>The audit is a review of business processes and the customer journey. It is not a financial, cybersecurity or regulatory compliance audit. Where the report estimates a financial impact, it is clearly marked as an estimate rather than a verified finding.</p>
     </div>
   </div>
 </section>
@@ -1029,12 +1064,12 @@ footer.site{ view-transition-name: site-footer; }
   <div class="narrow">
     <h2>How it runs</h2>
     <ul class="steps" style="margin-top:34px">
-      <li>It begins with a first chat of fifteen minutes, simply to understand what has prompted you to look at the audit and whether it is the right piece of work for your business.</li>
+      <li>We begin with a free 20-minute introductory call to discuss your business, what you would like to understand and what you want to achieve. We establish the scope, deliverables and final price.</li>
       <li>If you decide to go ahead, the contract is signed and payment is made before the audit work begins.</li>
       <li>You receive Before We Talk, a detailed questionnaire that gives me the background before we meet. You do not need to know every answer. An honest "I don't know" is useful information too.</li>
       <li>Once Before We Talk is complete, you book the live audit session. I read your answers beforehand so we can spend the session investigating what matters rather than repeating information you have already given me.</li>
       <li>During the audit we follow the real routes through your front office, from first contact onwards, looking at what happens, who is involved, where information goes, what takes time and where the journey becomes harder than it needs to be.</li>
-      <li>Afterwards, I analyse the evidence, develop the findings and recommendations, and create your written report, Current Oak and Future Oak.</li>
+      <li>Afterwards, I analyse the evidence, develop the findings and recommendations, and create your written report and plan.</li>
       <li>We meet again for the debrief, where I take you through what I found, what it means for the business and the options I believe are worth considering.</li>
     </ul>
   </div>
@@ -1042,23 +1077,20 @@ footer.site{ view-transition-name: site-footer; }
 
 <section class="quiet centred">
   <div class="narrow">
-    <p>The Front Office Audit is a complete piece of work in its own right. Your report and Oaks are yours to use, and the recommendations are based on what the evidence supports, not on finding something else for Medraf Digital to sell you. You can act on them yourself, take them elsewhere, or talk to Medraf Digital about implementation afterwards if that is useful.</p>
+    <h2 style="text-align:center">Your plan. <em>Your choice.</em></h2>
+    <p>The Front Office Audit is a complete service in its own right. Your report and action plan are yours to keep and use.</p>
+    <p>You can implement the recommendations yourself, work with another provider or commission Medraf Digital to help you put your plan into action.</p>
+    <p>The choice is always yours.</p>
   </div>
 </section>
 
-<!-- Testimonials. Coded and hidden until the first quote arrives.
-     To switch on: delete the word hidden from the section tag below,
-     then replace the placeholder quote and attribution. -->
-<section class="testimonials" hidden id="testimonials-audit">
-  <div class="quote">
-    <blockquote>Replace this line with the client's own words.</blockquote>
-    <cite>Name, role, business</cite>
-  </div>
+<section class="tight">
+  <p class="rai-line">Every Medraf Digital service follows my <a href="responsible-ai.html">Responsible AI Commitment</a>, with privacy, security, transparency and human oversight at the heart of my work.</p>
 </section>
 <section class="closing">
-  <h2>Let's start with a conversation.</h2>
-  <p>A first chat, fifteen minutes. We talk about what has prompted you to look at your front office, what you would like to understand, and whether the audit is the right piece of work for your business. If it is, I will explain exactly what happens next.</p>
-  <a class="btn" href="book.html">Book a call</a>
+  <h2>See the bigger picture. <em>Plan your next steps.</em></h2>
+  <p>Tell me how your business currently works, what you would like to improve and what you want to achieve. Together, we&rsquo;ll explore how the Front Office Audit could give you a clearer direction for moving forward.</p>
+  <a class="btn" href="book.html">Book your free 20-minute introductory call</a>
 </section>
 <div class="back-offers">
   <a href="offers.html">&larr; Back to all offers</a>
@@ -1088,6 +1120,7 @@ footer.site{ view-transition-name: site-footer; }
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1106,7 +1139,9 @@ footer.site{ view-transition-name: site-footer; }
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */

@@ -914,6 +914,22 @@ footer.site{ view-transition-name: site-footer; }
 .fb-note:empty{display:none}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .fb-thanks[hidden],.fb-form[hidden]{display:none}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
 </style>
 </head>
 <body>
@@ -928,7 +944,15 @@ footer.site{ view-transition-name: site-footer; }
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html">Offers</a></li>
+      <li class="has-sub"><a href="offers.html">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -942,22 +966,33 @@ footer.site{ view-transition-name: site-footer; }
   <p class="eyebrow">Feedback</p>
   <h1>How did it go?</h1>
   <div class="rule"></div>
-  <p class="lede">Three short questions about something you bought from Medraf Digital. It takes a couple of minutes, and every answer is read.</p>
+  <p class="lede">If you&rsquo;ve used a Medraf Digital product or service, I&rsquo;d love to hear about your experience. Every message is read.</p>
 </section>
 
 <section class="tight">
   <div class="narrow">
     <div class="panel">
-      <form class="fb-form" id="fbForm" novalidate>
+      <div class="fb-email" id="fbEmail">
+        <h2>Your feedback matters</h2>
+        <p>Please send your feedback by email.</p>
+        <a class="btn" style="white-space:normal;max-width:100%;overflow-wrap:anywhere" href="mailto:hello@medrafdigital.co.uk?subject=Feedback%20for%20Medraf%20Digital">Email hello@medrafdigital.co.uk</a>
+      </div>
+      <!-- FEEDBACK FORM hidden until the n8n webhook is connected. To switch it back on, remove the hidden attribute from the form, and delete the fb-email block above. -->
+      <form class="fb-form" id="fbForm" novalidate hidden>
         <div class="fb-q">
           <label class="fb-label" for="fbBought">What did you buy?</label>
           <select id="fbBought" name="bought">
             <option value="">Choose one</option>
-            <option>Christmas Marketing Bundle</option>
+            <option>Medraf Marketing Studio</option>
             <option>AI Website Assistant</option>
             <option>AI Presence Audit</option>
             <option>Front Office Audit</option>
             <option>Interactive Lead Magnet</option>
+            <option>CRM and Follow-up Automation</option>
+            <option>Whole Garden</option>
+            <option>The Build</option>
+            <option>Design and Build</option>
+            <option>Agency Collaboration</option>
             <option>AI Training</option>
             <option>Something else</option>
           </select>
@@ -991,6 +1026,7 @@ footer.site{ view-transition-name: site-footer; }
         <p class="fb-note" id="fbNote" role="alert"></p>
         <button type="submit" class="btn" id="fbSend">Send my feedback</button>
       </form>
+      <p class="fb-privacy" style="font-size:15px;margin-top:22px;opacity:.85">Your feedback is used to help improve Medraf Digital&rsquo;s products and services. Please see the <a href="privacy.html">Privacy Policy</a> for information about how your personal information is handled.</p>
 
       <div class="fb-thanks" id="fbThanks" hidden>
         <h2>Thank you.</h2>
@@ -1023,6 +1059,7 @@ footer.site{ view-transition-name: site-footer; }
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1041,7 +1078,9 @@ footer.site{ view-transition-name: site-footer; }
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Offers | Medraf Digital</title>
-<meta name="description" content="Medraf Digital starts with the problem, not the technology.">
+<meta name="description" content="Find the right support for what you want to achieve: website assistants, lead magnets, customer management and follow-ups, Front Office Audits, bespoke digital tools, AI training and the AI Presence Audit. Clear pricing, with individual quotations for tailored work.">
 <link rel="icon" href="images/favicon.png" sizes="any">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
@@ -903,6 +903,8 @@ footer.site{ view-transition-name: site-footer; }
 .picker-wrap{max-width:var(--wide);margin:0 auto;padding:0 24px}
 .picker-hint{text-align:center;color:var(--cream-muted);font-size:16px;margin-bottom:18px}
 .picker{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+@media (min-width:901px){.picker{grid-template-columns:repeat(3,1fr)}}
+.closing p + p{margin-top:-18px}
 .pick{display:flex;flex-direction:column;gap:8px;text-decoration:none;background:var(--panel);border:1px solid var(--divider);border-radius:8px;padding:24px 20px;transition:border-color .2s,transform .2s;min-width:0}
 .pick:hover,.pick.on{border-color:var(--gold-light);transform:translateY(-2px)}
 .pick-name{font-family:'Cormorant Garamond',serif;font-size:24px;line-height:1.15;color:var(--cream)}
@@ -949,13 +951,50 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
 .price-list .amt{color:var(--gold-pale);white-space:nowrap}
 .price-note{margin:12px 0 0;font-size:15px;line-height:1.7;color:var(--cream-muted)}
 .tile .tile-price{font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1.2;color:var(--gold-pale);margin:-4px 0 14px}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
+
+/* ---------- doors on the offers page (Dec 2026) ---------- */
+.offer-doors{padding:40px 0 70px}
+@media (min-width:901px){.offer-doors .door-for{flex:0 0 auto;min-height:93px}}
+.section-head{text-align:center;max-width:740px;margin:0 auto 40px}
+.section-head p{color:var(--cream-muted)}
+.doors{display:grid;gap:24px;grid-template-columns:repeat(3,1fr)}
+@media (max-width:900px){.doors{grid-template-columns:1fr}}
+.door{background:var(--panel);border:1px solid var(--divider);border-radius:8px;padding:38px 32px 32px;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+.door:hover{border-color:var(--gold-light);transform:translateY(-2px)}
+.door-for{font-family:'Cinzel',serif;font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--green);margin-bottom:10px}
+.door h3{font-size:clamp(30px,3.2vw,36px);margin-bottom:12px}
+.door p{flex:1 1 auto;font-size:17px}
+.door .link-on{align-self:flex-start;margin-top:18px}
+.doors-first{padding:30px 0 40px}
+.picker-head{padding:40px 24px 24px}
+.founding{max-width:760px;margin:0 auto 10px;padding:0 24px}
+.founding p{background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:14px 20px;text-align:center;font-size:16px;color:var(--cream)}
+.founding b{font-family:'Cinzel',serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);margin-right:8px}
+.rai-line{max-width:760px;margin:0 auto;padding:0 24px;text-align:center;font-size:16px;line-height:1.7;color:var(--cream-muted)}
+.rai-line a{color:var(--gold-light)}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/offers.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Medraf Digital">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Offers | Medraf Digital">
-<meta property="og:description" content="Medraf Digital starts with the problem, not the technology.">
+<meta property="og:description" content="Find the right support for what you want to achieve: website assistants, lead magnets, customer management and follow-ups, Front Office Audits, bespoke digital tools, AI training and the AI Presence Audit. Clear pricing, with individual quotations for tailored work.">
 <meta property="og:url" content="https://medrafdigital.co.uk/offers.html">
 <meta property="og:image" content="https://medrafdigital.co.uk/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -963,7 +1002,7 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
 <meta property="og:image:alt" content="Medraf Digital. Every enquiry answered, day or night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Offers | Medraf Digital">
-<meta name="twitter:description" content="Medraf Digital starts with the problem, not the technology.">
+<meta name="twitter:description" content="Find the right support for what you want to achieve: website assistants, lead magnets, customer management and follow-ups, Front Office Audits, bespoke digital tools, AI training and the AI Presence Audit. Clear pricing, with individual quotations for tailored work.">
 <meta name="twitter:image" content="https://medrafdigital.co.uk/og-image.jpg">
 </head>
 <body>
@@ -978,7 +1017,15 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html" aria-current="page">Offers</a></li>
+      <li class="has-sub"><a href="offers.html" aria-current="page">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -991,18 +1038,60 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
 <section class="hero offers-hero">
   <p class="eyebrow">Offers</p>
   <h1>How can I help?</h1>
-  <p class="lede">Choose an offer to read more.</p>
 </section>
 
+<div class="founding"><p><b>Founding Client Offer</b> 25% off one core service per client, for my first three clients across Medraf Digital. Optional extras, additional services, software subscriptions and ongoing support are excluded.</p></div>
+
+
+<section class="offer-doors doors-first">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Find the right support for what you want to achieve</h2>
+      <p>Clear pricing for established services, with individual quotations for work tailored to your business. You&rsquo;ll know what&rsquo;s included and what it will cost before work begins.</p>
+      <p>Built within your own business accounts wherever appropriate, so you retain control of your systems and business information.</p>
+    </div>
+    <div class="doors">
+      <a class="door" href="acorn.html">
+        <p class="door-for">Make everyday business easier.</p>
+        <h3>Acorn</h3>
+        <p>Give your customers a better experience and spend less time managing enquiries and follow-ups. Choose from ready-to-commission website assistants, interactive lead magnets and customer management systems with automated follow-ups.</p>
+        <span class="link-on">Explore Acorn</span>
+      </a>
+      <a class="door" href="sapling.html">
+        <p class="door-for">Build a business that works better together.</p>
+        <h3>Sapling</h3>
+        <p>Understand where time and opportunities are being lost, then put the right improvements in place. It starts with a Front Office Audit of your whole customer journey.</p>
+        <span class="link-on">Explore Sapling</span>
+      </a>
+      <a class="door" href="the-wood.html">
+        <p class="door-for">Turn your ideas into reality.</p>
+        <h3>The Wood</h3>
+        <p>Have an idea for a digital tool, an automation or a better way of doing something? I design and build it for you, and collaborate with agencies on their client projects.</p>
+        <span class="link-on">Explore The Wood</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="picker-head">
+  <div class="section-head" style="margin-bottom:0">
+    <h2>Explore individual services</h2>
+    <p>Find the solution that matches what you want to achieve.</p>
+  </div>
+</section>
 
 <section class="offer-picker" id="all-offers">
   <div class="picker-wrap">
     <div class="picker">
       <a class="pick" href="#presence"><span class="pick-name">AI Presence Audit</span><span class="pick-line">How your business looks to people and to AI.</span><span class="pick-price">&pound;1,500 plus VAT</span></a>
-      <a class="pick" href="#front-office"><span class="pick-name">Front Office Audit</span><span class="pick-line">Your whole client journey, reviewed and mapped.</span><span class="pick-price">From &pound;2,500 plus VAT</span></a>
+      <a class="pick" href="#front-office"><span class="pick-name">Front Office Audit</span><span class="pick-line">Your whole client journey, reviewed and mapped.</span><span class="pick-price">From &pound;1,995 plus VAT</span></a>
       <a class="pick" href="#assistant"><span class="pick-name">AI Website Assistant</span><span class="pick-line">Answers for your visitors, even when you are closed.</span><span class="pick-price">From &pound;1,295 plus VAT</span></a>
-      <a class="pick" href="#training"><span class="pick-name">AI Training</span><span class="pick-line">Built around the work you actually do.</span><span class="pick-price">Price on application</span></a>
-      <a class="pick" href="#lead-magnets"><span class="pick-name">Interactive Lead Magnets</span><span class="pick-line">A useful tool for visitors before they get in touch.</span><span class="pick-price">From &pound;1,495 plus VAT</span></a>
+      <a class="pick" href="#training"><span class="pick-name">AI Training</span><span class="pick-line">Feel confident using AI in your everyday work.</span><span class="pick-price">Price on application</span></a>
+      <a class="pick" href="#lead-magnets"><span class="pick-name">Interactive Lead Magnets</span><span class="pick-line">A useful tool for visitors before they get in touch.</span><span class="pick-price">From &pound;995 plus VAT</span></a>
+      <a class="pick" href="potting-shed.html"><span class="pick-name">The Potting Shed</span><span class="pick-line">Keep track of your customers, enquiries and follow-ups in one place.</span><span class="pick-price">&pound;1,750 plus VAT</span></a>
+      <a class="pick" href="whole-garden.html"><span class="pick-name">The Whole Garden</span><span class="pick-line">Connect your website enquiries, lead generation and customer follow-ups in one integrated solution.</span><span class="pick-price">From &pound;4,995 plus VAT</span></a>
+      <a class="pick" href="the-build.html"><span class="pick-name">The Build</span><span class="pick-line">Turn your improvement plan into practical, working solutions.</span><span class="pick-price">Individually quoted</span></a>
+      <a class="pick" href="design-and-build.html"><span class="pick-name">Design and Build</span><span class="pick-line">Bring your idea for a bespoke digital tool, automation or connected system to life.</span><span class="pick-price">From &pound;750 plus VAT</span></a>
     </div>
   </div>
 </section>
@@ -1011,14 +1100,13 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
   <div class="narrow">
     <article class="panel">
       <p class="eyebrow eyebrow-left">AI Presence Audit</p>
-      <h2>You know your business is there. But can everybody else find it and understand it?</h2>
-        <p>What you see from inside your business isn't necessarily what someone else sees from the outside.</p>
-        <p>Your business may be difficult to distinguish from others. Information about you may be inconsistent across different places. Or you may simply not know what AI and potential clients can actually find and understand about you.</p>
-        <p>The AI Presence Audit investigates that outside picture, then uses what we find to shape practical AI training around what your business actually needs.</p>
+      <h2>Can potential customers find your business online?</h2>
+        <p>Understanding how your business appears across search engines and AI assistants can help you identify opportunities to improve your visibility.</p>
+        <p>The AI Presence Audit examines what people and AI assistants can find and understand about your business, identifies gaps and provides practical recommendations to help strengthen your online presence.</p>
         <ul class="price-list">
           <li><span>AI Presence Audit</span><span class="amt">&pound;1,500 plus VAT</span></li>
+          <li><span>Written fixes pack, optional</span><span class="amt">&pound;495 plus VAT</span></li>
         </ul>
-        <p class="price-note">A founding rate for the first three clients.</p>
       <div class="links">
         <a class="back-all" href="#all-offers">&larr; Back to all offers</a>
         <a class="link-on" href="presence-audit.html">Explore the AI Presence Audit</a>
@@ -1033,13 +1121,12 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
       <p class="eyebrow eyebrow-left">Front Office Audit</p>
       <h2>See the whole client journey, not just the individual pieces.</h2>
         <p>A structured review of how people find you, how enquiries become clients, and how those clients are looked after.</p>
-        <p>Two bespoke Oak diagrams show your front office as it works today and what it could look like if the right parts were improved, automated or supported by AI.</p>
-        <p>Not everything needs AI. The point is knowing the difference.</p>
+        <p>A written plan shows what to improve first, and how your front office could work better for you, your team and your clients.</p>
         <p>You leave with the findings, recommendations and a clear picture of what to do next, whether or not you choose to work with Medraf Digital afterwards.</p>
         <ul class="price-list">
-          <li><span>Small and medium businesses</span><span class="amt">&pound;2,500 plus VAT</span></li>
-          <li><span>Larger businesses</span><span class="amt">Quoted after the first chat</span></li>
+          <li><span>Front Office Audit</span><span class="amt">From &pound;1,995 plus VAT</span></li>
         </ul>
+        <p class="price-note">The final price is agreed following our first conversation and reflects the size and complexity of the work involved.</p>
       <div class="links">
         <a class="back-all" href="#all-offers">&larr; Back to all offers</a>
         <a class="link-on" href="audit.html">Explore the Front Office Audit</a>
@@ -1051,15 +1138,15 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
   <div class="narrow">
     <article class="panel">
       <p class="eyebrow eyebrow-left">AI Website Assistant</p>
-      <h2>A quick, helpful answer for every visitor, even when the office is closed.</h2>
+      <h2>A quick, helpful answer, even when the office is closed.</h2>
         <p>Someone arrives on your website with a question at nine on a Friday evening. They can wait, fill in a form and hope, or go and look elsewhere.</p>
-        <p>Instead, they get an answer drawn from your business's own knowledge, even when nobody from your team is available to respond. Add-ons let it take down an enquiry or book an appointment as well.</p>
-        <p>The system is built in the client's own Dante account and belongs to them.</p>
-        <p>After handover, clients can choose to look after it themselves with the DIY toolkit or have Medraf Digital take care of routine monitoring and maintenance.</p>
+        <p>Instead, they get an answer based on your approved business information, even when nobody from your team is available, and are directed to a person when that is the right next step. Add-ons let it take down an enquiry or book an appointment as well.</p>
+        <p>Built within your own business accounts wherever appropriate, so you retain control of your systems and business information.</p>
+        <p>After handover, clients can choose to look after it themselves or have Medraf Digital take care of routine monitoring and maintenance.</p>
         <ul class="price-list">
           <li><span>Answering</span><span class="amt">&pound;1,295 plus VAT</span></li>
-          <li><span>Capture add-on</span><span class="amt">&pound;495 plus VAT</span></li>
-          <li><span>Booking add-on</span><span class="amt">&pound;395 plus VAT</span></li>
+          <li><span>Capture add-on</span><span class="amt">&pound;395 plus VAT</span></li>
+          <li><span>Booking add-on</span><span class="amt">&pound;295 plus VAT</span></li>
           <li><span>Looked After, optional</span><span class="amt">&pound;199 plus VAT a month</span></li>
         </ul>
       <div class="links">
@@ -1074,11 +1161,11 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
   <div class="narrow">
     <article class="panel">
       <p class="eyebrow eyebrow-left">AI Training</p>
-      <h2>AI training built around the work you actually do.</h2>
-        <p>Not a generic tour of AI tools.</p>
+      <h2>Feel confident using AI in your everyday work.</h2>
+        <p>Discover how AI can help you and your team save time, develop ideas and work more effectively.</p>
         <p>Training starts with the people in the room, the work they do and the problems they actually encounter.</p>
         <p>We use relevant examples and practical exercises so people leave knowing where AI can help, how to use it and where human judgement still matters.</p>
-        <p>For an individual, a team or a whole organisation.</p>
+        <p>Personalised one-to-one and small-group training for individuals and business teams. Delivered live online in English or Welsh.</p>
         <ul class="price-list">
           <li><span>AI Training</span><span class="amt">Price on application</span></li>
         </ul>
@@ -1097,33 +1184,32 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
       <h2>Something useful for your visitors before they ever get in touch.</h2>
         <p>A short check, a calculator or a recommendation tool that someone can use in a couple of minutes and get something from straight away, whether or not they go on to contact you.</p>
         <p>The free tools on this site show the range. The AI Confidence Check gives its result on screen and collects nothing. The AI Presence Check and the Lost Enquiry Calculator send a personalised result by email. The next step adds follow-up and a booking, so an enquiry does not sit in an inbox waiting.</p>
-        <p>Each one is built around your own clients and what they are weighing up, written in your voice, and it belongs to you.</p>
+        <p>Each tool is designed around your business, your customers and the decisions they want to make, with your branding and tone of voice.</p>
         <ul class="price-list">
-          <li><span>Tier 1, Interactive Lead Magnet</span><span class="amt">&pound;1,495 plus VAT</span></li>
-          <li><span>Tier 2, Lead Magnet + Automation</span><span class="amt">&pound;2,495 plus VAT</span></li>
-          <li><span>Tier 3, Lead Generation Journey</span><span class="amt">From &pound;3,995 plus VAT</span></li>
+          <li><span>Tier 1, Interactive Lead Magnet</span><span class="amt">&pound;995 plus VAT</span></li>
+          <li><span>Tier 2, Lead Magnet + Automation</span><span class="amt">&pound;1,995 plus VAT</span></li>
+          <li><span>Tier 3, Lead Generation Journey</span><span class="amt">&pound;3,995 plus VAT</span></li>
         </ul>
+        <p class="price-note"><b>Tier 1</b> One branded interactive tool, mobile-friendly, with results on screen. Tested and handed over.</p>
+        <p class="price-note"><b>Tier 2</b> Everything in Tier 1, plus contact details captured and a personalised result sent by email.</p>
+        <p class="price-note"><b>Tier 3</b> Everything in Tier 2, plus an agreed follow-up sequence and a connection to your existing CRM and booking system, where they are compatible. If you need a CRM set up, that is The Potting Shed.</p>
       <div class="links">
         <a class="back-all" href="#all-offers">&larr; Back to all offers</a>
         <a class="link-on" href="book.html">Talk about a lead magnet</a>
-        <p class="aside-link">Try them: <a href="confidence-check.html">AI Confidence Check</a> &middot; <a href="presence-check.html">AI Presence Check</a> &middot; <a href="calculator.html">Lost Enquiry Calculator</a></p>
+        <p class="aside-link">Try them: <a href="confidence-check.html">AI Confidence Check</a> (Tier 1) &middot; <a href="presence-check.html">AI Presence Check</a> (Tier 2) &middot; <a href="calculator.html">Lost Enquiry Calculator</a> (Tier 2)</p>
       </div>
     </article>
   </div>
 </section>
 <div class="offers-end"></div>
 
-<section class="tight offers-intro">
-  <div class="narrow">
-    <div class="panel">
-      <p>You need to know where it could genuinely help, what needs fixing first, and what should stay human.</p>
-      <p>Medraf Digital starts with the problem, not the technology.</p>
-      <p>That might mean understanding how your business appears to people and AI, looking across your whole front office, building a better way to handle enquiries, helping you and your team use AI confidently in the work you already do, or giving your website a small tool that is useful on its own.</p>
-    </div>
-  </div>
+
+<section class="closing">
+  <h2>Let&rsquo;s find the right solution <em>for your business.</em></h2>
+  <p>Perhaps you want to attract more customers, simplify your everyday work, connect your systems, develop a new idea or build your AI skills. I&rsquo;m here to help you move forward.</p>
+  <p>Every Medraf Digital service follows my <a href="responsible-ai.html">Responsible AI Commitment</a>, with privacy, security, transparency and human oversight at the heart of my work.</p>
+  <a class="btn" href="book.html">Book your free 20-minute introductory call</a>
 </section>
-
-
 <footer class="site">
   <div class="foot-grid">
     <div>
@@ -1148,6 +1234,7 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1166,7 +1253,9 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */

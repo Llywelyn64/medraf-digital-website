@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Book a call | Medraf Digital</title>
-<meta name="description" content="A first chat, fifteen minutes. Talk about your business, how enquiries reach you, and whether Medraf Digital can help.">
+<meta name="description" content="A free, 20-minute introductory call to talk about your business, your ideas and what you want to achieve.">
 <link rel="icon" href="images/favicon.png" sizes="any">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
@@ -896,13 +896,29 @@ footer.site{ view-transition-name: site-footer; }
 .foot-legal a{font-size:14px;color:var(--sage);text-decoration:none}
 .foot-legal a:hover{color:var(--gold-light)}
 .nowrap{white-space:nowrap}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/book.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Medraf Digital">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Book a call | Medraf Digital">
-<meta property="og:description" content="A first chat, fifteen minutes. Talk about your business, how enquiries reach you, and whether Medraf Digital can help.">
+<meta property="og:description" content="A free, 20-minute introductory call to talk about your business, your ideas and what you want to achieve.">
 <meta property="og:url" content="https://medrafdigital.co.uk/book.html">
 <meta property="og:image" content="https://medrafdigital.co.uk/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -910,7 +926,7 @@ footer.site{ view-transition-name: site-footer; }
 <meta property="og:image:alt" content="Medraf Digital. Every enquiry answered, day or night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Book a call | Medraf Digital">
-<meta name="twitter:description" content="A first chat, fifteen minutes. Talk about your business, how enquiries reach you, and whether Medraf Digital can help.">
+<meta name="twitter:description" content="A free, 20-minute introductory call to talk about your business, your ideas and what you want to achieve.">
 <meta name="twitter:image" content="https://medrafdigital.co.uk/og-image.jpg">
 </head>
 <body>
@@ -925,7 +941,15 @@ footer.site{ view-transition-name: site-footer; }
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html">Offers</a></li>
+      <li class="has-sub"><a href="offers.html">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -939,7 +963,8 @@ footer.site{ view-transition-name: site-footer; }
   <p class="eyebrow">Book a call</p>
   <h1>Book your call.</h1>
   <div class="rule"></div>
-  <p class="lede">A first chat, fifteen minutes. We talk about your business, how enquiries reach you, and whether Medraf Digital can help. If it can, I will tell you how.</p>
+  <p class="lede">A free, 20-minute introductory call to talk about your business, your ideas and what you want to achieve.</p>
+  <p class="lede">We&rsquo;ll explore how practical AI, automation and digital solutions could help you move forward and discuss the next steps.</p>
 </section>
 
 <section class="tight">
@@ -960,23 +985,18 @@ footer.site{ view-transition-name: site-footer; }
          ============================================================ -->
     <div class="panel centred" style="padding:56px 32px">
       <p class="eyebrow" style="margin-bottom:16px">Calendar</p>
-      <p style="color:var(--sage)">Pick a time that suits you. The booking page opens in a new tab.</p>
+      <p style="color:var(--sage)">Choose a time that suits you. The booking calendar will open in a new tab.</p>
       <p style="margin-top:26px">
-        <a class="btn" href="https://calendar.app.google/negmpyQub6AfaE9T6" target="_blank" rel="noopener">Book a first chat</a>
+        <a class="btn" href="https://calendar.app.google/negmpyQub6AfaE9T6" target="_blank" rel="noopener">Book your free 20-minute introductory call</a>
       </p>
       <p style="color:var(--sage);font-size:15px;margin-top:22px">
-        If you would rather email, <a href="mailto:hello@medrafdigital.co.uk?subject=Booking%20a%20call">hello@medrafdigital.co.uk</a> reaches me directly.
+        Prefer to get in touch another way? You can email me directly at <a href="mailto:hello@medrafdigital.co.uk?subject=Booking%20a%20call">hello@medrafdigital.co.uk</a> or <a href="https://wa.me/447459093917" target="_blank" rel="noopener">send me a WhatsApp message</a>.
       </p>
     </div>
 
   </div>
 </section>
 
-<section class="tight centred">
-  <div class="narrow">
-    <p style="color:var(--sage)">If a call does not suit, <a href="mailto:hello@medrafdigital.co.uk">hello@medrafdigital.co.uk</a> reaches me directly, or you can <a href="https://wa.me/447459093917" target="_blank" rel="noopener">send me a WhatsApp message</a>.</p>
-  </div>
-</section>
 <footer class="site">
   <div class="foot-grid">
     <div>
@@ -1001,6 +1021,7 @@ footer.site{ view-transition-name: site-footer; }
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1019,7 +1040,9 @@ footer.site{ view-transition-name: site-footer; }
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */

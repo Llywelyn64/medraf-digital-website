@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Presence Audit | Medraf Digital</title>
-<meta name="description" content="You know your business is there. But can everybody else find it and understand it? An AI Presence Audit followed by AI training shaped around what it finds.">
+<meta name="description" content="Understand how your business is found, understood and represented online, by people, search engines and AI, with an independent AI Presence Audit from Medraf Digital.">
 <link rel="icon" href="images/favicon.png" sizes="any">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
@@ -923,13 +923,34 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
 .back-offers{text-align:center;padding:0 24px 60px}
 .back-offers a{font-family:'Cinzel',serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sage);text-decoration:none;border-bottom:1px solid var(--divider);padding-bottom:5px;transition:color .2s,border-color .2s}
 .back-offers a:hover{color:var(--gold-light);border-bottom-color:var(--gold-light)}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
+.founding{max-width:760px;margin:0 auto 10px;padding:0 24px}
+.founding p{background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:14px 20px;text-align:center;font-size:16px;color:var(--cream)}
+.founding b{font-family:'Cinzel',serif;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);margin-right:8px}
+.rai-line{max-width:760px;margin:0 auto;padding:0 24px;text-align:center;font-size:16px;line-height:1.7;color:var(--cream-muted)}
+.rai-line a{color:var(--gold-light)}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/presence-audit.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Medraf Digital">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="AI Presence Audit | Medraf Digital">
-<meta property="og:description" content="You know your business is there. But can everybody else find it and understand it? An AI Presence Audit followed by AI training shaped around what it finds.">
+<meta property="og:description" content="Understand how your business is found, understood and represented online, by people, search engines and AI, with an independent AI Presence Audit from Medraf Digital.">
 <meta property="og:url" content="https://medrafdigital.co.uk/presence-audit.html">
 <meta property="og:image" content="https://medrafdigital.co.uk/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -937,7 +958,7 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
 <meta property="og:image:alt" content="Medraf Digital. Every enquiry answered, day or night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="AI Presence Audit | Medraf Digital">
-<meta name="twitter:description" content="You know your business is there. But can everybody else find it and understand it? An AI Presence Audit followed by AI training shaped around what it finds.">
+<meta name="twitter:description" content="Understand how your business is found, understood and represented online, by people, search engines and AI, with an independent AI Presence Audit from Medraf Digital.">
 <meta name="twitter:image" content="https://medrafdigital.co.uk/og-image.jpg">
 </head>
 <body>
@@ -952,7 +973,15 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html" aria-current="page">Offers</a></li>
+      <li class="has-sub"><a href="offers.html" aria-current="page">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -966,21 +995,17 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
   <p class="eyebrow">AI Presence Audit</p>
   <h1>You know your business is there.<br>But can <em>everybody else</em> find it and understand it?</h1>
   <div class="rule"></div>
+  <p class="lede">Understand how your business is found, understood and represented online, by people, search engines and AI.</p>
 </section>
+
+<div class="founding"><p><b>Founding Client Offer</b> 25% off one core service per client, for my first three clients across Medraf Digital. Optional extras, additional services, software subscriptions and ongoing support are excluded.</p></div>
 
 <section class="tight">
   <div class="narrow">
     <div class="panel">
-      <p>When you look at your own business online, you know exactly what you're looking for.</p>
-      <p>You recognise your name, your website, your profiles and your services. You already know how all the pieces fit together.</p>
-      <p>Someone discovering your business for the first time doesn't.</p>
-      <p>And neither does AI.</p>
-      <p>It has to work with the information it can find.</p>
-      <p>Sometimes a business is difficult to distinguish from other people or companies with similar names.</p>
-      <p>Sometimes it can be found, but different places describe the business in different ways.</p>
-      <p>Sometimes the information is there, but it isn't clear what the business actually does, who it helps or what somebody should do next.</p>
-      <p>And sometimes everything looks perfectly clear from inside the business while the outside picture tells a different story.</p>
-      <p class="statement">That's what the AI Presence Audit is designed to uncover.</p>
+      <p>You know your business, what makes it different and why customers choose you. But how clearly does that come across to someone discovering your business for the first time?</p>
+      <p>As more people use AI alongside traditional search engines to discover businesses, compare services and make decisions, the clarity and consistency of your online information matter.</p>
+      <p>The AI Presence Audit gives you an independent view of how your business appears from the outside, identifying opportunities to strengthen your visibility, improve understanding and make it easier for potential customers to take the next step.</p>
     </div>
     <div class="cta-pair">
       <a class="btn" href="book.html">Talk to me about an AI Presence Audit</a>
@@ -994,14 +1019,9 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
     <div class="tool-card">
       <p class="eyebrow">Free</p>
       <h2>Start with the free AI Presence Check</h2>
-      <p>If you're not sure whether you need an audit, start here.</p>
-      <p>The AI Presence Check is a free 12-question self-assessment covering three areas:</p>
-      <p class="three-areas">AI Presence. Customer Journey. Control.</p>
-      <p>It helps you see what you already know about your business's presence and, just as importantly, where your answer might simply be &ldquo;I'm not sure.&rdquo;</p>
-      <p>But it doesn't investigate your business.</p>
-      <p>It doesn't verify what AI can find.</p>
-      <p>And it doesn't tell you whether what you believe is happening matches what somebody on the outside actually sees.</p>
-      <p>That's the job of the audit.</p>
+      <p>The free AI Presence Check is a 12-question self-assessment covering three areas: AI Presence, Customer Journey and Control.</p>
+      <p>It helps you identify what you already know about your online presence and which areas may deserve further investigation.</p>
+      <p>The AI Presence Audit takes this a step further by independently examining your business&rsquo;s online presence and evaluating the information available to potential customers and AI tools.</p>
       <a class="btn btn-quiet" href="presence-check.html">Take the free AI Presence Check</a>
     </div>
   </div>
@@ -1009,71 +1029,60 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
 
 <section class="band">
   <div class="narrow">
-    <h2>The check tells me what you know.<br><em>The audit looks at what is actually there.</em></h2>
-    <p>The AI Presence Audit looks at your business from the outside.</p>
-    <p>I investigate what can actually be found and how clearly your business can be identified and understood.</p>
-    <p>I look for inconsistencies, gaps and areas of uncertainty.</p>
-    <p>I look at what somebody encounters as they move from discovering your business towards deciding whether to take a next step.</p>
-    <p>And I look at what AI appears to understand from the information available to it.</p>
-    <p>The purpose isn't to find somewhere to insert AI for the sake of it.</p>
-    <p>It's to see the picture that is difficult to see when you're standing inside your own business.</p>
+    <h2>See your business <em>through fresh eyes.</em></h2>
+    <p>I investigate how your business can be found, identified and understood across relevant online sources.</p>
+    <p>The audit considers:</p>
+    <ul class="steps" style="margin:26px 0 30px">
+      <li>Your website and relevant business profiles.</li>
+      <li>The clarity and consistency of your business information.</li>
+      <li>How clearly your services, expertise and business identity are communicated.</li>
+      <li>How selected AI tools find, interpret and represent your business.</li>
+      <li>Potential gaps, inconsistencies and opportunities for improvement.</li>
+      <li>The journey from discovering your business to taking the next step.</li>
+    </ul>
+    <p>The findings reflect the sources and AI responses available at the time of the audit.</p>
   </div>
 </section>
 
 <section>
   <div class="narrow">
     <h2>Being online doesn't necessarily mean being understood</h2>
-    <p>Two businesses can have completely different presence problems.</p>
-    <ul class="steps" style="margin:30px 0 30px">
-      <li>One might appear in plenty of places, but describe itself differently in each one.</li>
-      <li>Another might know exactly what it does, but struggle to appear clearly amongst other people or businesses with similar names.</li>
-      <li>Another might be easy to find but leave somebody unsure about what it offers or what to do next.</li>
-    </ul>
-    <p>There isn't one predetermined problem I'm looking for.</p>
-    <p>The audit is there to find out what's actually happening in your business.</p>
+    <p>Every business has a different online presence.</p>
+    <p>You may already appear across several platforms but have inconsistent information. Your business may share its name with another company. Potential customers may find you easily but struggle to understand exactly what you offer.</p>
+    <p>The audit helps identify which issues are relevant to your business and where improvements could make a meaningful difference.</p>
   </div>
 </section>
 
 <section class="band">
   <div class="narrow">
-    <h2>And then we do something with what we find.</h2>
-    <p>I don't want to hand you a report full of observations and leave you wondering what to do with them.</p>
-    <p>Your findings shape the next part of the work: relevant AI training.</p>
-    <p>Not a generic introduction to AI.</p>
-    <p>Not a tour of whichever tools happen to be fashionable.</p>
-    <p>And not a demonstration where I do everything while you watch.</p>
-    <p>We work on the things that are relevant to you, your business and what the audit has uncovered.</p>
-    <p>That could include learning how to give AI better context, create clearer and more consistent information, develop useful prompts for work you repeatedly do, question and improve an AI response, or understand where AI is useful and where human judgement still belongs.</p>
-    <p>The exact training depends on what we find.</p>
+    <h2>A clearer picture. <em>A practical way forward.</em></h2>
+    <p>Your audit findings will help you understand how your business is currently represented online, where information could be clearer or more consistent and which opportunities deserve your attention.</p>
+    <p>We&rsquo;ll discuss the findings and recommended priorities, so you can make informed decisions about your next steps.</p>
   </div>
 </section>
 
 <section class="quiet centred">
   <div class="narrow">
-    <h2>You do it with me, so you can do it <em>without me</em>.</h2>
-    <p>My background is in teaching, and that shapes the way I work.</p>
-    <p>I don't want to show you something clever and send you away hoping you remember it.</p>
-    <p>Wherever possible, you do the work during the training.</p>
-    <p class="statement" style="margin:30px auto">You try it.<br>You question it.<br>You change it when it doesn't sound like you.</p>
-    <p>And you learn how to do it again when I'm not sitting beside you.</p>
-    <p>The aim is not dependence on Medraf Digital.</p>
-    <p>It's greater understanding, confidence and control.</p>
+    <h2 style="text-align:center">Support with <em>your next steps.</em></h2>
+    <p>An optional written fixes pack is available if you would like more detailed guidance on addressing the issues identified during your audit.</p>
+    <p>Practical AI training and implementation support can also be commissioned separately, depending on your requirements.</p>
+    <p>You choose how you want to move forward.</p>
   </div>
 </section>
 
 <section>
   <div class="narrow">
     <h2>What changes afterwards?</h2>
-    <ul class="steps" style="margin:30px 0 34px">
-      <li>You understand more clearly how your business appears from the outside.</li>
-      <li>You know where information is clear and consistent and where it isn't.</li>
-      <li>You have a better understanding of what AI can and cannot make sense of about your business.</li>
-      <li>You know which gaps deserve your attention rather than trying to fix everything at once.</li>
-      <li>And you've had practical AI training shaped around the things the investigation actually uncovered.</li>
+    <p style="margin-top:26px">You&rsquo;ll have:</p>
+    <ul class="steps" style="margin:26px 0 30px">
+      <li>A clearer understanding of how your business appears online.</li>
+      <li>Greater insight into how selected AI tools interpret your business information.</li>
+      <li>An understanding of relevant gaps and inconsistencies.</li>
+      <li>Recommended priorities for improving clarity and consistency.</li>
+      <li>A clearer direction for strengthening your online presence and customer journey.</li>
     </ul>
-    <div class="panel">
-      <p>So instead of leaving with a generic list of AI tools to try, you leave knowing more about your own business, what needs attention and what you can do next.</p>
-    </div>
+    <p>The audit provides findings and recommendations. It does not guarantee search engine rankings, AI recommendations or increased enquiries.</p>
+
   </div>
 </section>
 
@@ -1092,28 +1101,28 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
 <section class="band">
   <div class="narrow">
     <h2>Investment</h2>
-    <p>The AI Presence Audit is &pound;1,500 plus VAT. This is a founding rate for the first three clients.</p>
-    <p>We start with a short first chat, so we're both clear about what you need and what the work will involve before anything begins.</p>
-    <a class="link-on" href="book.html" style="margin-top:14px">Book an initial call</a>
+    <p>The AI Presence Audit is &pound;1,500 plus VAT.</p>
+    <p>An optional written fixes pack is available for &pound;495 plus VAT.</p>
+    <p>We begin with a free 20-minute introductory call to discuss your business and establish the scope of the audit. The agreed scope, deliverables and price are confirmed before the contract is signed and payment is made.</p>
+    <a class="link-on" href="book.html" style="margin-top:14px">Book your free 20-minute introductory call</a>
   </div>
 </section>
 
 <section class="quiet centred">
   <div class="narrow">
-    <h2>Not sure you're ready for an audit?</h2>
-    <p>You don't have to start there.</p>
-    <p>The free AI Presence Check gives you 12 questions to work through yourself.</p>
-    <p>It won't investigate or verify your presence, but it can show you where you're confident and where there are things you simply don't know yet.</p>
-    <p class="statement" style="margin:28px auto 34px">And sometimes &ldquo;I'm not sure&rdquo; is the most useful answer of all.</p>
+    <h2 style="text-align:center">Not sure you're ready for an audit?</h2>
+    <p style="margin-bottom:30px">Start with the free AI Presence Check to explore what you already know about your business&rsquo;s online presence and identify areas that may benefit from further investigation.</p>
     <a class="btn btn-quiet" href="presence-check.html">Take the free AI Presence Check</a>
   </div>
 </section>
 
+<section class="tight">
+  <p class="rai-line">Every Medraf Digital service follows my <a href="responsible-ai.html">Responsible AI Commitment</a>, with privacy, security, transparency and human oversight at the heart of my work.</p>
+</section>
 <section class="closing">
-  <h2>Want to know what the outside picture actually looks like?</h2>
-  <p>That's where the AI Presence Audit begins.</p>
-  <p>I'll investigate what can actually be found and understood about your business, identify the areas that deserve attention, and use those findings to shape relevant AI training with you.</p>
-  <a class="btn" href="book.html">Talk to Medraf Digital about an AI Presence Audit</a>
+  <h2>See your business <em>as others see it.</em></h2>
+  <p>Discover how your business is found and understood online, identify opportunities for improvement and gain a clearer direction for your next steps.</p>
+  <a class="btn" href="book.html">Book your free 20-minute introductory call</a>
 </section>
 
 <div class="back-offers">
@@ -1144,6 +1153,7 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1162,7 +1172,9 @@ h2.eyebrow{font-size:12px;line-height:1.6;margin-bottom:28px;color:var(--gold)}
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */

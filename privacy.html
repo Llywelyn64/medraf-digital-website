@@ -919,6 +919,22 @@ footer.site{ view-transition-name: site-footer; }
 .policy th{font-family:'Cinzel',serif;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
 .policy .table-wrap{overflow-x:auto;margin:0 0 22px}
 @media (max-width:600px){.policy table{font-size:14px}.policy th,.policy td{padding:10px 10px}}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/privacy.html">
 <meta property="og:type" content="website">
@@ -948,7 +964,15 @@ footer.site{ view-transition-name: site-footer; }
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html">Offers</a></li>
+      <li class="has-sub"><a href="offers.html">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -975,6 +999,7 @@ footer.site{ view-transition-name: site-footer; }
       </div>
     </div>
 
+    <p><em>Last updated: 15 December 2026</em></p>
     <p>Hello there!</p>
     <p>Thank you for checking out our privacy policy. At Medraf Digital Limited we take your privacy seriously. We&rsquo;re committed to protecting your privacy and handling your information in a responsible way while you use our website and services.</p>
     <p>We encourage you to read this policy alongside any other privacy notices we might provide, so you&rsquo;re fully in the loop about how and why we use your information.</p>
@@ -1053,7 +1078,7 @@ footer.site{ view-transition-name: site-footer; }
     <p>If you&rsquo;d like to know more or raise a concern, just email us at <a href="mailto:hello@medrafdigital.co.uk">hello@medrafdigital.co.uk</a>. We&rsquo;re committed to transparency and respectful data use.</p>
 
     <h2>Do we use Cookies?</h2>
-    <p>Our website does not use cookies.</p>
+    <p>While our website chat assistant is temporarily unavailable, the website does not use cookies. Please see our <a href="cookies.html">Cookie Policy</a> for further information.</p>
 
     <h2>Do we use third-party links?</h2>
     <p>Our website might link to third-party websites, tools and apps. Clicking on these links may allow third parties to collect or share your data.</p>
@@ -1105,6 +1130,7 @@ footer.site{ view-transition-name: site-footer; }
     <p>For further enquiries on our AI usage or to exercise your rights, please contact us using the details provided in this policy.</p>
 
     <h2>Our website chatbot</h2>
+    <p><strong>The website chat assistant is temporarily unavailable.</strong> While it is switched off, no information is collected through it. The information below explains how personal data is handled when the chat assistant is available, and continues to apply to any conversations that took place while it was in use.</p>
     <p>Our website has an AI chatbot provided by Dante AI, which you can use to ask questions about our services. You&rsquo;ll be chatting with an AI assistant, not a person.</p>
     <p>We collect what you type into the chat and any contact details you choose to provide. We use this information to answer your questions, respond to enquiries and help us check and improve how the chatbot works. We do this because we have a legitimate interest in responding to enquiries and running our website effectively. We&rsquo;ll only send you marketing where we have permission to do so.</p>
     <p>Dante AI processes this information on our behalf and may use third-party AI providers, including OpenAI, Anthropic and Google, to generate responses. Your information may be processed outside the UK, in which case appropriate safeguards will be used. Dante AI states that chatbot conversations and customer information are not used to train AI models.</p>
@@ -1112,15 +1138,16 @@ footer.site{ view-transition-name: site-footer; }
     <p>You can find out more about how Dante AI handles personal information in Dante AI&rsquo;s Privacy Policy here: <a href="https://www.dante-ai.com/privacy" target="_blank" rel="noopener">https://www.dante-ai.com/privacy</a></p>
 
     <h2>Buying our digital products</h2>
-    <p>When you buy a digital product from us, such as the Christmas Marketing Bundle, we collect your name, email address, billing country and postcode, and the details of your order.</p>
+    <p>When you buy a digital product from us, such as Medraf Marketing Studio, we collect your name, email address, billing address, your business name if you choose to give it, and the details of your order.</p>
     <p>Payments are taken by Stripe, which processes your card details securely on our behalf. We never see or store your full card number.</p>
     <p>We use your information to:</p>
     <ul>
-      <li>deliver your product and send the scheduled emails that come with it, such as the morning emails in December. This is necessary to fulfil our contract with you;</li>
+      <li>deliver your product, through the confirmation page shown after payment, and, where a product includes them, send the scheduled emails that come with it. This is necessary to fulfil our contract with you;</li>
       <li>keep records of the sale for tax and accounting purposes. This is a legal obligation;</li>
       <li>send you news about future products, but only if you have ticked the box to agree to this. You can unsubscribe at any time.</li>
     </ul>
-    <p>Your information is handled by service providers acting on our behalf: Stripe for payments, Google Workspace for email and file storage, and an automation service that sends your delivery and scheduled emails. Some of these providers may process information outside the UK, in which case appropriate safeguards are used.</p>
+    <p>Your information is handled by service providers acting on our behalf: Stripe for payments, Google Workspace for email and file storage, and, for products that include scheduled emails, an automation service that sends them. Some of these providers may process information outside the UK, in which case appropriate safeguards are used.</p>
+    <p>Medraf Marketing Studio stores the business profile you create in your own web browser, on your device. It is not sent to us, and we cannot see it. When you choose to copy instructions from the Studio into an AI assistant, such as ChatGPT, Claude, Gemini or Copilot, that assistant is provided by another company under its own terms and privacy policy, which we do not control.</p>
     <p>We keep sale records for six years, as the law requires. We stop sending a product&rsquo;s scheduled emails once they have finished, and we remove you from them sooner if you unsubscribe. If you agreed to marketing, we keep your email address until you unsubscribe.</p>
 
     <h2>Do we use Automated Decision-Making?</h2>
@@ -1201,6 +1228,7 @@ footer.site{ view-transition-name: site-footer; }
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html" aria-current="page">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1219,7 +1247,9 @@ footer.site{ view-transition-name: site-footer; }
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */

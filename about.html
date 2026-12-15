@@ -896,6 +896,24 @@ footer.site{ view-transition-name: site-footer; }
 .foot-legal a{font-size:14px;color:var(--sage);text-decoration:none}
 .foot-legal a:hover{color:var(--gold-light)}
 .nowrap{white-space:nowrap}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
+.rai-line{max-width:760px;margin:0 auto;padding:0 24px;text-align:center;font-size:16px;line-height:1.7;color:var(--cream-muted)}
+.rai-line a{color:var(--gold-light)}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/about.html">
 <meta property="og:type" content="website">
@@ -925,7 +943,15 @@ footer.site{ view-transition-name: site-footer; }
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html">Offers</a></li>
+      <li class="has-sub"><a href="offers.html">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -953,8 +979,10 @@ footer.site{ view-transition-name: site-footer; }
     <div class="duo">
       <div>
         <h2>My background</h2>
-        <p>I spent 25+ years in education. I was a teacher, a SENCO, an acting Headteacher, and for a time I ran the business side of a cluster of schools. That last role is where I learned what a stretched front office looks like from the inside. Enquiries arriving faster than anyone can answer them, follow-ups slipping, good people drowning in admin that matters but never ends.</p>
-        <p>Schools run on the same quiet machinery as businesses do. I worked inside it for 25+ years, and as a business manager I ran it, with never quite enough hands. That is what I bring to your business.</p>
+        <p>I spent more than 25 years in education. I was a teacher, a SENCO, an acting Headteacher and, for a time, I ran the business side of a cluster of schools.</p>
+        <p>Alongside teaching, I developed extensive experience in IT, leadership, business administration and operational management.</p>
+        <p>My career taught me how to understand complex problems, improve the way people work, explain unfamiliar technology in straightforward language and help others develop their skills and confidence.</p>
+        <p>That is what I bring to your business.</p>
       </div>
       <img src="images/llinos-haf-owen-about.jpg" alt="Llinos Haf Owen">
     </div>
@@ -964,22 +992,30 @@ footer.site{ view-transition-name: site-footer; }
 <section class="tight">
   <div class="narrow">
     <h2>The path here</h2>
-    <p>In 2025 I decided to leave teaching, and I committed to learning AI properly, training with people whose work I respect. I live on a working farm in Conwy, and I run a small holiday let of my own, so I know what it is to be the person every enquiry lands on. Medraf Digital is what I built from it, the education career, the farm, the holiday let, and everything I have learned since.</p>
+    <p>In 2025, I decided to leave teaching and committed to developing my expertise in AI, automation and digital technology, training with specialists whose work I respect.</p>
+    <p>I live on a working farm in Conwy and run a small holiday let of my own, so I understand the responsibilities, challenges and ambitions that come with running a business.</p>
+    <p>Medraf Digital brings together my professional experience, technical expertise, creativity and passion for helping people make the most of technology.</p>
   </div>
 </section>
 
 <section class="band">
   <div class="narrow">
     <h2>How I work</h2>
-    <p style="margin-bottom:30px">Small, deliberately. A few clients at a time, systems built carefully in your own accounts, and everything explained in plain language. That is the teacher in me, and it is staying. In the Oak, the person tending the system is called The Gardener. That could be me, so it does not have to be you.</p>
+    <p>I take the time to understand your business, how you work and what you want to achieve.</p>
+    <p>I work with a small number of clients at a time, designing and implementing solutions carefully, explaining things in plain language and keeping you involved throughout the process.</p>
+    <p>Built within your own business accounts wherever appropriate, so you retain control of your systems and business information.</p>
+    <p style="margin-bottom:30px">In the Oak, the person tending the system is called The Gardener. That could be me, so it does not have to be you.</p>
     <a class="btn btn-quiet" href="oak.html">See the Oak</a>
   </div>
 </section>
 
+<section class="tight">
+  <p class="rai-line">Every Medraf Digital service follows my <a href="responsible-ai.html">Responsible AI Commitment</a>, with privacy, security, transparency and human oversight at the heart of my work.</p>
+</section>
 <section class="closing">
   <h2>Let's start with a conversation.</h2>
-  <p>A first chat, fifteen minutes. We talk about how your business runs, where the time goes, and whether any of this would genuinely help. If it would, I will tell you what working together looks like.</p>
-  <a class="btn" href="book.html">Book a call</a>
+  <p>Tell me about your business, what you want to achieve and what you would love to make possible. Together, we&rsquo;ll explore how practical AI, automation and digital solutions could help you get there.</p>
+  <a class="btn" href="book.html">Book your free 20-minute introductory call</a>
 </section>
 <footer class="site">
   <div class="foot-grid">
@@ -1005,6 +1041,7 @@ footer.site{ view-transition-name: site-footer; }
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1023,7 +1060,9 @@ footer.site{ view-transition-name: site-footer; }
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Oak | Medraf Digital</title>
-<meta name="description" content="The Oak is how Medraf Digital designs, builds and explains its work. Soil, roots, sap, trunk, branches, leaves and the gardener.">
+<meta name="description" content="The Oak helps you understand how the different parts of your business can work together, without the technical jargon.">
 <link rel="icon" href="images/favicon.png" sizes="any">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
@@ -906,13 +906,29 @@ footer.site{ view-transition-name: site-footer; }
 .foot-legal a{font-size:14px;color:var(--sage);text-decoration:none}
 .foot-legal a:hover{color:var(--gold-light)}
 .nowrap{white-space:nowrap}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/oak.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Medraf Digital">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="The Oak | Medraf Digital">
-<meta property="og:description" content="The Oak is how Medraf Digital designs, builds and explains its work. Soil, roots, sap, trunk, branches, leaves and the gardener.">
+<meta property="og:description" content="The Oak helps you understand how the different parts of your business can work together, without the technical jargon.">
 <meta property="og:url" content="https://medrafdigital.co.uk/oak.html">
 <meta property="og:image" content="https://medrafdigital.co.uk/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -920,7 +936,7 @@ footer.site{ view-transition-name: site-footer; }
 <meta property="og:image:alt" content="Medraf Digital. Every enquiry answered, day or night.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Oak | Medraf Digital">
-<meta name="twitter:description" content="The Oak is how Medraf Digital designs, builds and explains its work. Soil, roots, sap, trunk, branches, leaves and the gardener.">
+<meta name="twitter:description" content="The Oak helps you understand how the different parts of your business can work together, without the technical jargon.">
 <meta name="twitter:image" content="https://medrafdigital.co.uk/og-image.jpg">
 </head>
 <body>
@@ -935,7 +951,15 @@ footer.site{ view-transition-name: site-footer; }
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html" aria-current="page">The Oak</a></li>
-      <li><a href="offers.html">Offers</a></li>
+      <li class="has-sub"><a href="offers.html">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -1038,11 +1062,11 @@ footer.site{ view-transition-name: site-footer; }
     <ul class="legend legend-fly">
       <li>
         <span class="swatch fly"></span>
-        <span class="text"><b>The Firefly</b>The Medraf Digital mark, and the AI at work. The trunk is where it lives. The firefly is what it looks like when it is working, carrying what is needed up from the soil, out along a branch, and back again for the next job.</span>
+        <span class="text"><b>The Firefly</b>The Medraf Digital symbol represents AI at work, helping information flow between your systems and supporting the tasks that keep your business running.</span>
       </li>
     </ul>
 
-    <p class="oak-lede">The Oak is how Medraf Digital designs, builds and explains its work. If you can read the tree, you can understand your system, and nobody needs to learn a word of jargon to do it.</p>
+    <p class="oak-lede">The Oak helps you understand how the different parts of your business can work together. From the tools you already use to the systems that support your everyday work, it shows how everything connects, without the technical jargon.</p>
 
     <ul class="legend">
     <li data-layer="soil">
@@ -1055,11 +1079,11 @@ footer.site{ view-transition-name: site-footer; }
     </li>
     <li data-layer="sap">
       <span class="swatch"></span>
-      <span class="text"><b>Sap</b>The context flowing through it all, so every part of the system knows what the rest is doing.</span>
+      <span class="text"><b>Sap</b>The information and context that flow between connected systems, helping each part work with the information it needs.</span>
     </li>
     <li data-layer="trunk">
       <span class="swatch"></span>
-      <span class="text"><b>Trunk</b>The centre of the front office, where everything meets and decisions get made. In most businesses today, the trunk is a person. In a Medraf Digital build, it is the AI, doing the quiet work so the person does not have to hold it all.</span>
+      <span class="text"><b>Trunk</b>The centre of your connected business systems, where information comes together and everyday tasks are coordinated. AI and automation can take care of repetitive work, leaving you in control of the important decisions.</span>
     </li>
     <li data-layer="branches">
       <span class="swatch"></span>
@@ -1071,7 +1095,7 @@ footer.site{ view-transition-name: site-footer; }
     </li>
     <li data-layer="gardener">
       <span class="swatch"></span>
-      <span class="text"><b>The Gardener</b>Llinos. The person tending the whole tree for her client, so it keeps doing its work and the client can keep doing theirs.</span>
+      <span class="text"><b>The Gardener</b>Llinos. The person who helps you design, build and develop the systems that support your business, with ongoing care available when you need it.</span>
     </li>
     </ul>
   </div>
@@ -1084,17 +1108,9 @@ footer.site{ view-transition-name: site-footer; }
   </div>
 </section>
 
-<section class="centred">
-  <div class="narrow">
-    <h2>The two Oaks</h2>
-    <p style="margin-bottom:30px">Every Front Office Audit ends with two Oaks drawn for your business. One shows how your front office currently works, with people holding the branches. The other shows how it could work in the future.</p>
-    <a class="btn btn-quiet" href="audit.html">About the audit</a>
-  </div>
-</section>
-
 <section class="closing">
   <h2>Let's start with a conversation.</h2>
-  <p>A first chat, fifteen minutes. We talk about how your business runs, where the time goes, and whether any of this would genuinely help. If it would, I will tell you what working together looks like.</p>
+  <p>In our free 20-minute introductory call, we&rsquo;ll talk about your business, what you want to achieve and how I can help you move forward.</p>
   <a class="btn" href="book.html">Book a call</a>
 </section>
 <footer class="site">
@@ -1121,6 +1137,7 @@ footer.site{ view-transition-name: site-footer; }
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1139,7 +1156,9 @@ footer.site{ view-transition-name: site-footer; }
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */
@@ -1159,11 +1178,11 @@ footer.site{ view-transition-name: site-footer; }
 var layerText = {
     soil: { label: "Soil", text: "The platforms your business already stands on. The ground everything grows from." },
     roots: { label: "Roots", text: "The connectors, drawing in what the system needs from the tools you already use, such as your inbox, your calendar, and wherever you keep your client records." },
-    sap: { label: "Sap", text: "The context flowing through it all, so every part of the system knows what the rest is doing." },
-    trunk: { label: "Trunk", text: "The centre of the front office, where everything meets and decisions get made. In most businesses today, the trunk is a person. In a Medraf Digital build, it is the AI, doing the quiet work so the person does not have to hold it all." },
+    sap: { label: "Sap", text: "The information and context that flow between connected systems, helping each part work with the information it needs." },
+    trunk: { label: "Trunk", text: "The centre of your connected business systems, where information comes together and everyday tasks are coordinated. AI and automation can take care of repetitive work, leaving you in control of the important decisions." },
     branches: { label: "Branches", text: "The workflows. Each one a job the system carries out, such as answering an enquiry or booking an appointment." },
     leaves: { label: "Leaves", text: "The outputs. The part you and your clients actually see." },
-    gardener: { label: "The Gardener", text: "Llinos. The person tending the whole tree for her client, so it keeps doing its work and the client can keep doing theirs." }
+    gardener: { label: "The Gardener", text: "Llinos. The person who helps you design, build and develop the systems that support your business, with ongoing care available when you need it." }
 };
 </script>
 <script>

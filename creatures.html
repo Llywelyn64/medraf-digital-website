@@ -925,6 +925,22 @@ footer.site{ view-transition-name: site-footer; }
 .foot-legal a{font-size:14px;color:var(--sage);text-decoration:none}
 .foot-legal a:hover{color:var(--gold-light)}
 .nowrap{white-space:nowrap}
+
+/* ---------- offers menu: doors (Dec 2026) ---------- */
+nav.site li.has-sub{position:relative}
+nav.site .sub{display:none;position:absolute;top:100%;left:-20px;padding-top:14px;min-width:270px;z-index:60}
+nav.site .sub ul{display:block;background:var(--panel);border:1px solid var(--divider-hover);border-radius:6px;padding:10px 0;box-shadow:0 14px 40px rgba(0,0,0,.55)}
+nav.site .sub li{display:block}
+nav.site .sub a{display:block;padding:10px 20px;border-bottom:0;line-height:1.35}
+nav.site .sub a:hover{background:var(--tertiary)}
+nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
+nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
+@media (max-width:720px){
+  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
+  nav.site .sub a{padding:6px 0}
+  nav.site .sub a:hover{background:none}
+}
 </style>
 <link rel="canonical" href="https://medrafdigital.co.uk/creatures.html">
 <meta property="og:type" content="website">
@@ -954,7 +970,15 @@ footer.site{ view-transition-name: site-footer; }
       <ul>
       <li><a href="index.html">Home</a></li>
       <li><a href="oak.html">The Oak</a></li>
-      <li><a href="offers.html">Offers</a></li>
+      <li class="has-sub"><a href="offers.html">Offers</a>
+        <div class="sub"><ul>
+          <li><a href="acorn.html">Acorn<small>Make everyday business easier</small></a></li>
+          <li><a href="sapling.html">Sapling<small>Build a business that works better together</small></a></li>
+          <li><a href="the-wood.html">The Wood<small>For bespoke projects and agency collaborations</small></a></li>
+          <li><a href="training.html">AI Training<small>One-to-one and small groups</small></a></li>
+          <li><a href="offers.html">All offers</a></li>
+        </ul></div>
+      </li>
       <li><a href="digital-products.html">Digital Products</a></li>
       <li><a href="creatures.html" aria-current="page">Smart Creatures</a></li>
       <li><a href="nook.html">The Nook</a></li>
@@ -973,9 +997,10 @@ footer.site{ view-transition-name: site-footer; }
 <section class="tight">
   <div class="narrow">
     <div class="panel">
-      <p>Smart Creatures is a Medraf Digital story series. Each one follows a different creature running a different kind of business, and the everyday pressures that quietly build up behind the scenes.</p>
-      <p>They are not real, but the problems they face are ones many businesses will recognise. The enquiry nobody answers. The message that gets buried. The same piece of admin, done again and again.</p>
-      <p>The first is Ambrose.</p>
+      <p>Smart Creatures is a Medraf Digital story series. Each story follows a different creature running a different kind of business, exploring the everyday challenges, ambitions and opportunities that come with running a business.</p>
+      <p>The characters are fictional, but their experiences are ones many business owners will recognise.</p>
+      <p>The enquiry that arrives after closing time. The growing list of everyday tasks. The idea you&rsquo;ve never quite found the time to explore.</p>
+      <p>Meet our first Smart Creature, Ambrose Owl.</p>
     </div>
   </div>
 </section>
@@ -996,23 +1021,22 @@ footer.site{ view-transition-name: site-footer; }
     </div>
     <div class="soon-note">
       <h2>More Smart Creatures are on their way.</h2>
-      <p>Ambrose is the first story from the Smart Creatures world. More characters, businesses and stories will appear here over time.</p>
+      <p>Ambrose is the first character from the Smart Creatures world. More characters, businesses and stories will appear here over time.</p>
     </div>
   </div>
 </section>
 
 <section class="quiet centred">
   <div class="narrow">
-    <p>Smart Creatures explore the kinds of problems Medraf Digital looks at: where people get stuck, where work is repeated or missed, and where technology could genuinely help.</p>
-    <p class="story-line" style="margin-bottom:30px">Sometimes the answer is AI. Sometimes it isn&rsquo;t.</p>
+    <p style="margin-bottom:30px">Through their stories, discover how practical AI, automation and digital solutions could help businesses work differently, create new opportunities and give their owners more time to do what they love.</p>
     <a class="btn btn-quiet" href="oak.html">See the Oak</a>
   </div>
 </section>
 
 <section class="closing">
-  <h2>Let's start with a conversation.</h2>
-  <p>A first chat, fifteen minutes. We talk about how your business runs, where the time goes, and whether any of this would genuinely help. If it would, I will tell you what working together looks like.</p>
-  <a class="btn" href="book.html">Book a call</a>
+  <h2>Every business has a story. <em>What&rsquo;s yours?</em></h2>
+  <p>Tell me about your business, your ambitions and what you would love to make possible.</p>
+  <a class="btn" href="book.html">Book your free 20-minute introductory call</a>
 </section>
 <footer class="site">
   <div class="foot-grid">
@@ -1038,6 +1062,7 @@ footer.site{ view-transition-name: site-footer; }
     </div>
   </div>
   <ul class="foot-legal">
+    <li><a href="responsible-ai.html">Responsible AI Commitment</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="terms.html">Website Terms</a></li>
     <li><a href="cookies.html">Cookie Policy</a></li>
@@ -1056,7 +1081,9 @@ footer.site{ view-transition-name: site-footer; }
      below this comment, on every page. Nothing else changes.
      ============================================================ -->
 
+<!-- DANTE DISABLED before launch (Dec 2026). To switch the chatbot back on, remove the comment markers around the line below.
 <script src="https://www.dante-ai.com/embed.js" data-agent-id="1309cd90-9c0c-4668-8aa8-96bf3d8f520c" data-widget-key="wk_pIWOKcWcsJ07bxpToPsKrM2qinNfYR5O" crossorigin="anonymous" async></script>
+-->
 
 <script>
 /* Mobile navigation toggle. Shared by every page. */
