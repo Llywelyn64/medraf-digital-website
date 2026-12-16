@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Christmas Cracker Machine | Christmas Mischief | Medraf Digital</title>
-<meta name="description" content="Part of Christmas Mischief from Medraf Digital. Pull a Christmas cracker with a friend for a paper crown, a terrible joke, a fortune for 2027 and a business extra.">
+<meta name="description" content="Part of Christmas Mischief from Medraf Digital. Pull a Christmas cracker for a paper crown, a terrible joke, a fortune for 2027 and a business extra.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Christmas Cracker Machine">
-<meta property="og:description" content="Part of Christmas Mischief from Medraf Digital. Grab an end each and pull.">
+<meta property="og:description" content="Part of Christmas Mischief from Medraf Digital. Grab an end and pull.">
 <meta property="og:url" content="https://medrafdigital.co.uk/mischief/day-1.html">
 <meta property="og:image" content="https://medrafdigital.co.uk/mischief/day-1.png">
 <meta property="og:image:width" content="1200">
@@ -77,9 +77,12 @@ input:focus-visible,button:focus-visible{outline:2px solid var(--md-champagne);o
 .md-btn--ghost::after{background:linear-gradient(100deg,transparent,rgba(224,196,106,.25),transparent)}
 .md-btn--ghost:hover{box-shadow:0 0 18px rgba(224,196,106,.18);filter:none}
 .md-btn[hidden]{display:none}
+.md-controls--one{display:flex;justify-content:center}
+.md-controls--one .md-btn{width:100%;max-width:340px}
 
 .md-reveals{margin:clamp(30px,5vw,48px) auto 0;max-width:900px}
 .md-reveals[hidden]{display:none}
+#resHead:focus{outline:none}
 .md-script{font:400 clamp(34px,5vw,46px)/1.1 var(--md-hand);color:var(--md-champagne);text-align:center;margin:0}
 .md-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
 .md-card{position:relative;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:22px 22px 26px;background:linear-gradient(180deg,rgba(30,40,32,.94),rgba(13,18,14,.96));border:1px solid rgba(201,169,110,.55);box-shadow:inset 0 0 0 5px rgba(14,19,15,.92),inset 0 0 0 6px rgba(201,169,110,.22),0 14px 34px rgba(0,0,0,.4)}
@@ -156,7 +159,7 @@ body{font-size:17px}
 <h1 class="md-collection">Christmas Mischief</h1>
 <svg class="md-rule" viewBox="0 0 240 16" aria-hidden="true"><defs><linearGradient id="rl" x1="0" x2="1"><stop offset="0" stop-color="#C9A96E" stop-opacity="0"/><stop offset=".5" stop-color="#E0C46A"/><stop offset="1" stop-color="#C9A96E" stop-opacity="0"/></linearGradient></defs><path d="M0 8 H104 M136 8 H240" stroke="url(#rl)" stroke-width="1"/><path d="M120 1 L127 8 L120 15 L113 8Z" fill="#E0C46A"/><circle cx="106" cy="8" r="1.8" fill="#C9A96E"/><circle cx="134" cy="8" r="1.8" fill="#C9A96E"/></svg>
 <p class="md-day">The Christmas Cracker Machine</p>
-<p class="md-lead">Two of you on a phone or tablet? Each put a finger on your own end and pull outwards together. On your own? Drag one end, or press the button.</p>
+<p class="md-lead">Drag either end of the cracker, or press the button.</p>
 </header>
 
 <div class="md-stage">
@@ -244,17 +247,14 @@ body{font-size:17px}
 <div class="md-meter" aria-hidden="true"><i id="meter"></i></div>
 </div>
 
-<div class="md-controls">
-<div class="md-field"><label for="n1">Left end</label><input id="n1" placeholder="Your name" autocomplete="off" maxlength="30"></div>
+<div class="md-controls md-controls--one">
 <div class="mid"><button class="md-btn" id="pullBtn" type="button">Pull the cracker</button></div>
-<div class="md-field right"><label for="n2">Right end</label><input id="n2" placeholder="Their name" autocomplete="off" maxlength="30"></div>
 </div>
 
 <section class="md-reveals" id="result" hidden aria-live="polite">
 <h2 class="md-script" id="resHead" tabindex="-1">Inside your cracker</h2>
 <svg class="md-rule" viewBox="0 0 240 16" aria-hidden="true"><path d="M0 8 H104 M136 8 H240" stroke="url(#rl)" stroke-width="1"/><path d="M120 1 L127 8 L120 15 L113 8Z" fill="#E0C46A"/><circle cx="106" cy="8" r="1.8" fill="#C9A96E"/><circle cx="134" cy="8" r="1.8" fill="#C9A96E"/></svg>
 <div class="md-cards">
-<article class="md-card"><p class="md-card__label">The winner</p><p class="win" id="winner"></p></article>
 <article class="md-card"><p class="md-card__label">Your paper crown</p>
 <svg class="crown" viewBox="0 0 220 132" aria-hidden="true">
 <defs><linearGradient id="crownG" x1="0" y1="0" x2="0" y2="1"><stop id="cg1" offset="0" stop-color="#e0525e"/><stop id="cg2" offset="1" stop-color="#7a1220"/></linearGradient>
@@ -270,14 +270,14 @@ body{font-size:17px}
 <p class="crown-name" id="crownName">Crimson paper crown</p>
 <p class="note-label">A little note inside</p><p class="note" id="gift"></p></article>
 <article class="md-card"><p class="md-card__label">The joke</p><p class="q" id="q"></p><p class="a" id="a"></p><button class="md-btn md-btn--ghost" id="revealBtn" type="button">Reveal the answer</button></article>
-<article class="md-card"><p class="md-card__label">Your fortune for 2027</p><p class="fortune" id="fortune"></p></article>
+<article class="md-card md-card--wide"><p class="md-card__label">Your fortune for 2027</p><p class="fortune" id="fortune"></p></article>
 <article class="md-card md-card--wide"><p class="md-card__label">Your business extra</p><p class="biz-title" id="bizT"></p><p class="biz-body" id="bizB"></p><p class="biz-copy" id="bizC" hidden></p><button class="md-btn md-btn--ghost" id="bizCopy" type="button" hidden>Copy this wording</button></article>
 </div>
 <div class="md-row"><button class="md-btn" id="againBtn" type="button">Pull another</button><button class="md-btn md-btn--ghost" id="copyBtn" type="button">Copy the joke</button><span class="md-status" id="status" role="status"></span></div>
 </section>
 
 <footer class="md-sign">
-<a class="md-back" href="index.html">&larr; Back to Christmas Mischief</a>
+<a class="md-back" href="../">&larr; Back to the homepage</a>
 <span>Christmas Mischief, courtesy of <a href="https://medrafdigital.co.uk">Medraf Digital</a></span>
 <button class="md-mute" id="muteBtn" type="button" aria-pressed="false">Sound on</button>
 </footer>
@@ -446,7 +446,6 @@ if(t<life)requestAnimationFrame(step);else{cx.clearRect(0,0,W,H);fxRun++}
 requestAnimationFrame(step);
 }
 
-function names(){return[$("#n1").value.trim()||"The left end",$("#n2").value.trim()||"The right end"]}
 function pop(){
 if(popped)return;
 popped=true;busy=false;pullBtn.textContent="Pull another";svg.classList.remove("idle");
@@ -455,11 +454,10 @@ const win=Math.random()<.5?0:1;
 tweenHalves({dl:30,yl:win===0?0:8,rl:win===0?3:7,dr:30,yr:win===1?0:8,rr:win===1?3:7},700,true);
 meter.style.width="100%";
 bang.classList.remove("on");void bang.getBBox();bang.classList.add("on");
-const j=pick("j",jokes),fo=pick("f",fortunes),gi=pick("g",gifts),cr=pick("c",crowns),nm=names();
+const j=pick("j",jokes),fo=pick("f",fortunes),gi=pick("g",gifts),cr=pick("c",crowns);
 current={q:j[0],a:j[1],f:fo};
 $("#cg1").setAttribute("stop-color",cr[0]);$("#cg2").setAttribute("stop-color",cr[1]);
 $("#crownName").textContent=cr[2]+" paper crown";
-$("#winner").textContent=nm[win]+" gets the bigger end, so the crown goes on "+(nm[win].startsWith("The ")?"that head":nm[win]+"'s head")+".";
 $("#q").textContent=j[0];
 const a=$("#a");a.textContent="";a.classList.remove("in");
 $("#revealBtn").hidden=false;
@@ -497,7 +495,7 @@ requestAnimationFrame(go);
 });
 const ptrs=new Map();
 svg.addEventListener("pointerdown",e=>{
-if(popped||busy)return;
+if(popped||busy||ptrs.size)return;
 try{svg.setPointerCapture(e.pointerId)}catch(err){}
 const r=svg.getBoundingClientRect();
 ptrs.set(e.pointerId,{x:e.clientX,side:e.clientX-r.left<r.width/2?-1:1});
@@ -508,7 +506,7 @@ if(popped||!ptrs.has(e.pointerId))return;
 ptrs.get(e.pointerId).now=e.clientX;
 const r=svg.getBoundingClientRect();let tot=0;
 for(const p of ptrs.values()){if(p.now!=null)tot+=Math.max(0,(p.now-p.x)*p.side)}
-place(tot/Math.max(90,r.width*.26));
+place(tot/Math.max(70,r.width*.2));
 if(pull>=1)pop();
 });
 const release=e=>{
