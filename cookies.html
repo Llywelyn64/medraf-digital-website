@@ -931,7 +931,11 @@ nav.site .sub a:hover{background:var(--tertiary)}
 nav.site .sub small{display:block;font-size:13px;color:var(--sage);margin-top:2px}
 nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:block}
 @media (max-width:720px){
-  nav.site .sub{display:block;position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site .sub{position:static;padding:8px 0 0 16px;min-width:0}
+  nav.site li.has-sub .sub,nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:none}
+  nav.site li.has-sub.open .sub{display:block}
+  nav.site li.has-sub > a::after{content:"";display:inline-block;width:7px;height:7px;margin-left:10px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+  nav.site li.has-sub.open > a::after{transform:translateY(1px) rotate(-135deg)}
   nav.site .sub ul{background:none;border:0;box-shadow:none;padding:0}
   nav.site .sub a{padding:6px 0}
   nav.site .sub a:hover{background:none}
@@ -1141,6 +1145,20 @@ nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:blo
   });
 })();
 
+</script>
+<script>
+/* Phone menu: Offers folds away and opens when tapped */
+(function(){
+  var li=document.querySelector('nav.site li.has-sub'); if(!li) return;
+  var a=li.querySelector(':scope > a'), mq=window.matchMedia('(max-width:720px)');
+  a.setAttribute('aria-expanded','false');
+  a.addEventListener('click',function(e){
+    if(!mq.matches) return;
+    e.preventDefault();
+    var open=li.classList.toggle('open');
+    a.setAttribute('aria-expanded',open?'true':'false');
+  });
+})();
 </script>
 </body>
 </html>
