@@ -959,12 +959,15 @@ nav.site li.has-sub:hover .sub,nav.site li.has-sub:focus-within .sub{display:blo
 <meta name="twitter:image" content="https://medrafdigital.co.uk/mischief/day-1.png">
 <style>
 /* ---------- Christmas Mischief (temporary campaign page) ---------- */
+/* No page cross-fade here: on iPhones it can leave this page half faded and overlapping when you come back from the cracker */
+@view-transition{navigation:none}
 body{position:relative}
 .mx-lights{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
 .mx-lights span{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(240,214,140,.5) 0%,rgba(224,196,106,.18) 38%,rgba(224,196,106,0) 70%);animation:mx-twinkle var(--d,6s) ease-in-out infinite;animation-delay:var(--dl,0s);opacity:.4}
 .mx-lights i{position:absolute;width:3px;height:3px;border-radius:50%;background:#f3dfaf;box-shadow:0 0 6px rgba(243,223,175,.9);animation:mx-twinkle var(--d,4s) ease-in-out infinite;animation-delay:var(--dl,0s)}
 @keyframes mx-twinkle{0%,100%{opacity:.15}50%{opacity:.85}}
 header.site,section,footer.site{position:relative;z-index:1}
+header.site{position:sticky;top:0;z-index:50}
 .mx-hero{text-align:center;background:radial-gradient(ellipse 60% 70% at 50% 40%,rgba(74,16,37,.32),transparent 70%)}
 .mx-holly{display:block;width:96px;height:auto;margin:0 auto 18px}
 .mx-tagline{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(21px,2.6vw,26px);color:var(--gold-pale)}
