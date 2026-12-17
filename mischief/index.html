@@ -981,6 +981,7 @@ header.site{position:sticky;top:0;z-index:50}
 .mx-card{position:relative;border:1px solid rgba(201,169,110,.55);background:linear-gradient(180deg,rgba(74,16,37,.38),rgba(20,8,14,.55) 55%,rgba(14,19,15,.9));box-shadow:inset 0 0 0 6px rgba(14,19,15,.85),inset 0 0 0 7px rgba(201,169,110,.25),0 24px 60px rgba(0,0,0,.45);padding:34px 30px 38px;text-align:center}
 .mx-card::before{content:"";position:absolute;left:50%;top:-6px;width:11px;height:11px;background:var(--gold-light);transform:translateX(-50%) rotate(45deg);box-shadow:0 0 12px rgba(224,196,106,.7)}
 .mx-card--feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;text-align:left;padding:44px 44px 46px}
+.mx-card--flip .mx-card-pic{order:2}
 .mx-card-pic{display:block;background:radial-gradient(ellipse 60% 55% at 50% 50%,rgba(224,196,106,.18),transparent 72%)}
 .mx-card-pic img{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 18px rgba(0,0,0,.5));transition:transform .5s ease}
 .mx-card-pic:hover img{transform:rotate(-1.5deg) scale(1.02)}
@@ -1002,6 +1003,7 @@ header.site{position:sticky;top:0;z-index:50}
 .back-offers a:hover{color:var(--gold-light);border-bottom-color:var(--gold-light)}
 @media (max-width:760px){
 .mx-card--feature{grid-template-columns:minmax(0,1fr);text-align:center;padding:34px 22px 36px;gap:22px}
+.mx-card--flip .mx-card-pic{order:0}
 }
 @media (prefers-reduced-motion:reduce){.mx-lights span,.mx-lights i{animation:none}.mx-card-pic img{transition:none}}
 </style>
@@ -1077,6 +1079,18 @@ header.site{position:sticky;top:0;z-index:50}
           <p class="mx-ask">What&rsquo;s Christmas without a cracker?</p>
           <p>Give yours a pull and discover what&rsquo;s hiding inside. No paper hats to lose, no mess to clear up, just a little festive fun at the click of a button.</p>
           <a class="btn" href="day-1.html">Pull a Christmas cracker</a>
+        </div>
+      </article>
+      <article class="mx-card mx-card--feature mx-card--flip">
+        <a class="mx-card-pic" href="day-2.html" tabindex="-1" aria-hidden="true">
+          <img src="recruitment-card.jpg" alt="" width="900" height="507" loading="lazy">
+        </a>
+        <div class="mx-card-text">
+          <p class="mx-day">Day 2</p>
+          <h2>The North Pole <em>Recruitment Office</em></h2>
+          <p class="mx-ask">Santa isn&rsquo;t the only one who could do with a little extra help!</p>
+          <p>Discover your Christmas elf name in two taps. Or recruit an elf for your business, and take away a ready-to-copy prompt for your own AI assistant, with three first jobs to try and a short job description.</p>
+          <a class="btn" href="day-2.html">Visit the Recruitment Office</a>
         </div>
       </article>
     </div>
