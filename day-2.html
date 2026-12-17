@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The North Pole Recruitment Office | Christmas Mischief | Medraf Digital</title>
+<meta name="description" content="Part of Christmas Mischief from Medraf Digital. Discover your Christmas elf name, or recruit an elf for your business and take away a ready-to-copy prompt for your own AI assistant.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The North Pole Recruitment Office">
+<meta property="og:description" content="Part of Christmas Mischief from Medraf Digital. Find your Christmas elf, or recruit your own for your business.">
+<meta property="og:url" content="https://medrafdigital.co.uk/mischief/day-2.html">
+<meta property="og:image" content="https://medrafdigital.co.uk/mischief/day-2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:"Pinyon Script";font-weight:400;font-display:swap;src:url(fonts/pinyon-script-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:700;font-display:swap;src:url(fonts/cormorant-garamond-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:500;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-weight:600;font-style:italic;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-italic.woff2) format("woff2")}
+:root{color-scheme:dark;--md-night:#0E130F;--md-gold:#C9A96E;--md-champagne:#E0C46A;--md-cream:#F5F0E8;--md-soft:#cdc6b6;--md-read:#ded8c9;--md-line:rgba(201,169,110,.6);--md-serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--md-hand:"Pinyon Script","Cormorant Garamond",cursive}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;min-height:100%}
+body{background:radial-gradient(ellipse 90% 70% at 50% 28%,#1f2c21 0%,#121a14 45%,var(--md-night) 75%);background-color:var(--md-night);color:var(--md-cream);font:500 18px/1.55 var(--md-serif);overflow-x:clip;padding:0 max(10px,2.5vw)}
+#md-lights,#md-snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+#md-snow{width:100%;height:100%}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+.md-light{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(240,214,140,.55) 0%,rgba(224,196,106,.22) 35%,rgba(224,196,106,0) 70%);animation:md-twinkle var(--d,6s) ease-in-out infinite;animation-delay:var(--dl,0s);opacity:.5}
+@keyframes md-twinkle{0%,100%{opacity:.25}50%{opacity:.9}}
+[hidden]{display:none!important}
+
+.md-frame{position:relative;z-index:2;max-width:1080px;margin:clamp(12px,3vw,36px) auto;padding:clamp(16px,3vw,34px) clamp(12px,3vw,34px) 22px;border:1px solid var(--md-line);background:rgba(8,12,9,.62);box-shadow:inset 0 0 0 6px rgba(14,19,15,.92),inset 0 0 0 7px rgba(201,169,110,.32),0 30px 90px rgba(0,0,0,.55)}
+.md-corner{position:absolute;width:clamp(40px,6vw,72px);height:clamp(40px,6vw,72px);pointer-events:none;z-index:3}
+.md-corner.tl{top:-1px;left:-1px}.md-corner.tr{top:-1px;right:-1px;transform:scaleX(-1)}.md-corner.bl{bottom:-1px;left:-1px;transform:scaleY(-1)}.md-corner.br{bottom:-1px;right:-1px;transform:scale(-1,-1)}
+
+/* the office scene */
+.office-head{display:none;text-align:center;margin:8px 0 14px}
+.office-head .pole{font:600 13px/1 var(--md-serif);letter-spacing:.14em;color:var(--md-gold);margin:0 0 6px}
+.office-head .title{font:500 clamp(32px,8.6vw,42px)/1.05 var(--md-serif);color:var(--md-cream);margin:0}
+.office-head .sub{font:italic 500 18px/1.4 var(--md-serif);color:var(--md-soft);margin:8px auto 0;max-width:32ch}
+.scene{position:relative;container-type:inline-size;aspect-ratio:1672/941;border:1px solid rgba(201,169,110,.45);box-shadow:0 18px 50px rgba(0,0,0,.5);overflow:hidden;background:#1c2a1f}
+.scene>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.wall{position:absolute;left:25%;width:58.2%;top:11%;text-align:center;color:#f3ead8;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+.wall .pole{font:600 2.3cqw/1 var(--md-serif);letter-spacing:.14em;color:#ecdcb4;margin:0}
+.wall h1{font:500 6.2cqw/1.02 var(--md-serif);margin:.9cqw 0 0;color:#f6eedd}
+.wall .line{display:block;width:44%;height:.8cqw;margin:1.6cqw auto 1.4cqw}
+.wall .sub{font:italic 500 2.5cqw/1.35 var(--md-serif);margin:0 auto;max-width:34em;color:#efe5cf}
+.sign{position:absolute;left:20.2%;top:66.6%;width:17.4%;height:12.2%;display:flex;align-items:center;justify-content:center;text-align:center;font:italic 600 2.15cqw/1.1 var(--md-serif);color:#e8d29a;text-shadow:0 1px 2px rgba(0,0,0,.6);transform:rotate(-1.4deg)}
+.glow{position:absolute;left:52%;top:72%;width:14%;height:17%;border-radius:50%;background:radial-gradient(circle,rgba(255,226,150,.38),rgba(255,226,150,0) 65%);opacity:0;pointer-events:none;mix-blend-mode:screen}
+.glow.on{animation:md-pulse 2.4s ease-in-out infinite}
+@keyframes md-pulse{0%,100%{opacity:.15}50%{opacity:.85}}
+
+.choose{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:clamp(18px,3vw,28px) auto 0}
+.choose .md-btn[aria-pressed="true"]{box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -3px 0 rgba(90,60,20,.4),0 0 0 3px rgba(14,19,15,.9),0 0 0 5px var(--md-champagne)}
+
+.md-rule{display:block;width:min(240px,60%);height:16px;margin:10px auto 12px}
+.md-panel{max-width:900px;margin:clamp(26px,4vw,40px) auto 0;scroll-margin-top:14px}
+.md-panel>h2{font:400 clamp(34px,5vw,46px)/1.1 var(--md-hand);color:var(--md-champagne);text-align:center;margin:0}
+.md-intro{font:italic 500 19px/1.5 var(--md-serif);color:var(--md-soft);text-align:center;max-width:54ch;margin:6px auto 0}
+.q{margin:24px 0 0;padding:18px clamp(14px,2.6vw,24px) 20px;border:1px solid rgba(201,169,110,.4);background:linear-gradient(180deg,rgba(30,40,32,.72),rgba(13,18,14,.82));box-shadow:inset 0 0 0 4px rgba(14,19,15,.9),inset 0 0 0 5px rgba(201,169,110,.16)}
+.q legend{font:600 21px/1.3 var(--md-serif);color:var(--md-cream);margin:0 0 4px;padding:0}
+.q .hint{font:italic 500 16px var(--md-serif);color:var(--md-soft);margin:0 0 12px}
+fieldset.q{min-inline-size:0}
+.opts{display:flex;flex-wrap:wrap;gap:9px}
+.opts.letters{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:7px}
+.opt{font:600 17px/1.2 var(--md-serif);color:var(--md-cream);background:rgba(14,19,15,.85);border:1px solid rgba(201,169,110,.45);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
+.letters .opt{border-radius:3px;padding:8px 0;font-size:19px}
+.opt:hover{border-color:var(--md-champagne)}
+.opt[aria-pressed="true"]{background:linear-gradient(180deg,#faecbd 0%,#E0C46A 45%,#b08d4c 100%);color:#2b1c07;border-color:#f2dfa2}
+.go{display:flex;flex-direction:column;align-items:center;margin-top:22px;gap:8px}
+.md-msg{font:italic 500 17px var(--md-serif);color:var(--md-champagne);text-align:center;margin:0;min-height:1.4em}
+.md-note{font:italic 500 16px/1.45 var(--md-serif);color:var(--md-soft);text-align:center;max-width:58ch;margin:14px auto 0}
+
+.md-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;text-align:center;font:700 19px/1.15 var(--md-serif);letter-spacing:.02em;color:#2b1c07;padding:14px 30px;min-height:50px;border-radius:999px;border:1px solid #f2dfa2;cursor:pointer;text-decoration:none;background:linear-gradient(180deg,#faecbd 0%,#E0C46A 36%,#C9A96E 64%,#8f6c33 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -3px 0 rgba(90,60,20,.4),0 6px 18px rgba(0,0,0,.5),0 0 0 4px rgba(201,169,110,.12);transition:transform .15s ease,filter .2s ease}
+.md-btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);transition:left .7s ease}
+.md-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+.md-btn:hover::after{left:120%}
+.md-btn:active{transform:translateY(2px)}
+.md-btn--ghost{background:rgba(14,19,15,.6);color:var(--md-champagne);border:1px solid var(--md-line);box-shadow:none;font:600 17px/1.15 var(--md-serif);padding:12px 22px;min-height:46px}
+.md-btn--ghost::after{background:linear-gradient(100deg,transparent,rgba(224,196,106,.25),transparent)}
+.md-btn--small{font:600 15px/1.1 var(--md-serif);padding:8px 16px;min-height:38px}
+button:focus-visible,a:focus-visible,pre:focus-visible{outline:2px solid var(--md-champagne);outline-offset:3px}
+.md-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin-top:20px}
+.md-status{font:italic 500 16px var(--md-serif);color:var(--md-soft);flex-basis:100%;text-align:center;min-height:1.4em}
+.show .rise{animation:md-rise .8s cubic-bezier(.2,.8,.2,1) both}
+.show .rise:nth-child(3){animation-delay:.12s}.show .rise:nth-child(4){animation-delay:.24s}.show .rise:nth-child(5){animation-delay:.36s}
+@keyframes md-rise{0%{opacity:0;transform:translateY(16px)}100%{opacity:1;transform:none}}
+
+/* elf name result */
+.name-card{max-width:620px;margin:20px auto 0;text-align:center;padding:30px 24px 28px;background:linear-gradient(180deg,#fbf5e7,#efe3c8);border:1px solid #c9a96e;box-shadow:inset 0 0 0 6px #f6eedb,inset 0 0 0 7px rgba(169,135,63,.55),0 24px 60px rgba(0,0,0,.55)}
+.name-card .is{font:italic 500 22px var(--md-serif);color:#6e5c43;margin:0}
+.name-card .nm{font:400 clamp(46px,8vw,72px)/1.15 var(--md-hand);color:#5e1630;margin:8px 0 0;overflow-wrap:anywhere}
+
+/* business result: plain, calm reading surfaces */
+.biz h2.plain{font:600 clamp(28px,4vw,38px)/1.2 var(--md-serif);color:var(--md-cream);text-align:center;margin:0}
+.biz .kicker{font:600 13px/1 var(--md-serif);letter-spacing:.14em;color:var(--md-gold);text-align:center;margin:0 0 8px}
+.box{margin-top:24px;padding:clamp(20px,3.4vw,32px);background:#1a231c;border:1px solid rgba(201,169,110,.45);box-shadow:inset 0 0 0 5px #141b15,inset 0 0 0 6px rgba(201,169,110,.18)}
+.box>h3{font:600 25px/1.25 var(--md-serif);color:var(--md-champagne);margin:0 0 10px}
+.box p,.box li{font:500 19px/1.6 var(--md-serif);color:var(--md-read)}
+.box p{margin:0 0 8px}
+.box ul,.box ol{margin:0;padding-left:1.3em}
+.box li{margin:4px 0}
+.box h4{font:700 19px/1.3 var(--md-serif);color:var(--md-cream);margin:18px 0 4px}
+.box .small{font:italic 500 17px/1.5 var(--md-serif);color:var(--md-soft);margin:12px 0 0}
+pre.prompt{white-space:pre-wrap;word-wrap:break-word;font:500 17px/1.55 var(--md-serif);color:#ece6d8;background:#141b15;border:1px dashed rgba(201,169,110,.5);padding:16px 18px;margin:0;max-height:440px;overflow:auto}
+.jobs{list-style:none;padding:0!important;counter-reset:j}
+.jobs li{counter-increment:j;position:relative;padding:14px 16px 14px 52px;margin:12px 0!important;background:#141b15;border:1px solid rgba(201,169,110,.3)}
+.jobs li::before{content:counter(j);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:50%;background:#C9A96E;color:#1a231c;font:700 16px/26px var(--md-serif);text-align:center}
+.jobs .job-t{display:block;font:italic 500 19px/1.55 var(--md-serif);color:#ece6d8;margin:0 0 8px}
+.jobs .md-btn{margin-top:2px}
+
+/* the envelope reveal */
+#reveal{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(8,12,9,.9);opacity:0;transition:opacity .45s ease;cursor:pointer}
+#reveal.on{opacity:1}
+#env{width:min(560px,92vw);height:auto;overflow:visible;transform:translateY(30px) scale(.82);opacity:0;transition:transform .7s cubic-bezier(.2,1.3,.4,1),opacity .5s ease}
+#reveal.on #env{transform:none;opacity:1}
+#env .sealL,#env .sealR{transform-box:fill-box;transition:transform .6s ease-in,opacity .6s ease-in}
+#env.crack .sealL{transform:translate(-26px,18px) rotate(-28deg);opacity:0}
+#env.crack .sealR{transform:translate(26px,18px) rotate(28deg);opacity:0}
+#env .flapC{transform-box:view-box;transform-origin:200px 140px;transition:transform .45s ease-in}
+#env.open .flapC{transform:scaleY(0)}
+#env .flapO{transform-box:view-box;transform-origin:200px 140px;transform:scaleY(0);transition:transform .4s ease-out}
+#env.opened .flapO{transform:scaleY(1)}
+#env .letter{transition:transform .9s cubic-bezier(.2,.9,.3,1)}
+#env.rise .letter{transform:translateY(-118px)}
+.skip{font:italic 500 15px var(--md-serif);color:rgba(245,240,232,.6);margin:18px 0 0}
+
+.md-sign{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 16px;margin-top:clamp(28px,4vw,42px);padding-top:14px;border-top:1px solid rgba(201,169,110,.2);font:500 14px var(--md-serif);color:rgba(245,240,232,.6)}
+.md-sign a{color:var(--md-gold);text-decoration:none;border-bottom:1px solid rgba(201,169,110,.4)}
+.md-mute{background:none;border:0;color:rgba(245,240,232,.7);font:italic 500 15px var(--md-serif);padding:10px 4px;cursor:pointer}
+.md-mute:hover{color:var(--md-champagne)}
+.md-sign a.md-back{font:600 15px var(--md-serif);letter-spacing:.04em;color:var(--md-champagne);border-bottom:1px solid rgba(201,169,110,.5);padding-bottom:2px}
+
+@media(max-width:700px){
+.office-head{display:block}
+.wall{display:none}
+.opts.letters{grid-template-columns:repeat(7,minmax(0,1fr))}
+.choose .md-btn{width:100%;max-width:380px}
+.jobs li{padding-left:46px}
+.md-sign{justify-content:center;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){
+.md-light,.glow.on,.show .rise{animation:none}
+.glow.on{opacity:.5}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dfaf"/><stop offset=".5" stop-color="#C9A96E"/><stop offset="1" stop-color="#8c6c35"/></linearGradient>
+<linearGradient id="rl" x1="0" x2="1"><stop offset="0" stop-color="#C9A96E" stop-opacity="0"/><stop offset=".5" stop-color="#E0C46A"/><stop offset="1" stop-color="#C9A96E" stop-opacity="0"/></linearGradient>
+<symbol id="md-flourish" viewBox="0 0 84 84">
+<path d="M1 83 V24 C1 11 11 1 24 1 H83" fill="none" stroke="url(#gl)" stroke-width="1.6"/>
+<path d="M9 83 V31 C9 19 19 9 31 9 H83" fill="none" stroke="url(#gl)" stroke-width=".8" opacity=".65"/>
+<path d="M20 48 C20 31 31 20 48 20 C37 24 31 30 31 38 C31 44 37 46 40 42 C42 39 39 36 37 38" fill="none" stroke="url(#gl)" stroke-width="1.1"/>
+<path d="M48 20 C54 13 63 13 68 17 C61 20 54 22 48 20Z M20 48 C13 54 13 63 17 68 C20 61 22 54 20 48Z" fill="url(#gl)"/>
+<circle cx="17" cy="17" r="2.4" fill="url(#gl)"/>
+</symbol>
+<symbol id="md-rulesym" viewBox="0 0 240 16"><path d="M0 8 H104 M136 8 H240" stroke="url(#rl)" stroke-width="1"/><path d="M120 1 L127 8 L120 15 L113 8Z" fill="#E0C46A"/><circle cx="106" cy="8" r="1.8" fill="#C9A96E"/><circle cx="134" cy="8" r="1.8" fill="#C9A96E"/></symbol>
+</defs>
+</svg>
+<div id="md-lights" aria-hidden="true"></div>
+<canvas id="md-snow" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<main class="md-frame">
+<svg class="md-corner tl" aria-hidden="true"><use href="#md-flourish"/></svg>
+<svg class="md-corner tr" aria-hidden="true"><use href="#md-flourish"/></svg>
+<svg class="md-corner bl" aria-hidden="true"><use href="#md-flourish"/></svg>
+<svg class="md-corner br" aria-hidden="true"><use href="#md-flourish"/></svg>
+
+<header class="office-head" aria-hidden="true">
+<p class="pole">THE NORTH POLE</p>
+<p class="title">Recruitment Office</p>
+<p class="sub">Santa isn&rsquo;t the only one who could do with a little extra help!</p>
+</header>
+
+<div class="scene" id="scene">
+<img src="office.jpg" alt="A cosy Victorian office desk with a brass lamp, old books, a steaming mug, a lantern, a quill and a sealed envelope waiting on the desk" width="1672" height="941">
+<div class="wall">
+<p class="pole">THE NORTH POLE</p>
+<h1>Recruitment Office</h1>
+<svg class="line" aria-hidden="true"><use href="#md-rulesym"/></svg>
+<p class="sub">Santa isn&rsquo;t the only one who could do with a little extra help!</p>
+</div>
+<div class="sign" aria-hidden="true">Elf<br>Recruitment</div>
+<div class="glow" id="glow" aria-hidden="true"></div>
+</div>
+
+<nav class="choose" aria-label="Choose your visit">
+<button class="md-btn" id="pickId" type="button" aria-pressed="false" aria-controls="idQ">Discover my Christmas elf identity</button>
+<button class="md-btn" id="pickBz" type="button" aria-pressed="false" aria-controls="bzQ">Recruit an elf for my business</button>
+</nav>
+
+<!-- ================= ELF NAME ================= -->
+<section class="md-panel" id="idQ" hidden aria-labelledby="idQh">
+<h2 id="idQh" tabindex="-1">Your Christmas elf identity</h2>
+<svg class="md-rule" aria-hidden="true"><use href="#md-rulesym"/></svg>
+<p class="md-intro">Two quick questions, and the Recruitment Office will open your envelope.</p>
+<fieldset class="q"><legend>1. What is the first letter of your first name?</legend><div class="opts letters" id="optLetter"></div></fieldset>
+<fieldset class="q"><legend>2. What month were you born?</legend><div class="opts" id="optMonth"></div></fieldset>
+<div class="go"><button class="md-btn" id="idGo" type="button">Open my envelope</button><p class="md-msg" id="idMsg" role="alert"></p></div>
+</section>
+
+<section class="md-panel" id="idRes" hidden aria-live="polite">
+<div class="name-card rise"><p class="is">Your elf name is</p><p class="nm" id="elfName" tabindex="-1"></p></div>
+<div class="md-row"><button class="md-btn" id="idShare" type="button">Share my elf name</button><button class="md-btn md-btn--ghost" id="idAgain" type="button">Try another</button><span class="md-status" id="idStatus" role="status"></span></div>
+</section>
+
+<!-- ================= BUSINESS ================= -->
+<section class="md-panel" id="bzQ" hidden aria-labelledby="bzQh">
+<h2 id="bzQh" tabindex="-1">Recruit an elf for your business</h2>
+<svg class="md-rule" aria-hidden="true"><use href="#md-rulesym"/></svg>
+<p class="md-intro">Answer four quick questions, and you&rsquo;ll get a ready-to-copy prompt for your own AI assistant, three first jobs to try and a short job description.</p>
+<fieldset class="q"><legend>1. What kind of business do you run?</legend><p class="hint">Choose one.</p><div class="opts" id="optType"></div></fieldset>
+<fieldset class="q"><legend>2. What takes up too much of your time?</legend><p class="hint">Choose up to three.</p><div class="opts" id="optTime"></div></fieldset>
+<fieldset class="q"><legend>3. What do you forget, or keep putting off?</legend><p class="hint">Choose up to three.</p><div class="opts" id="optForget"></div></fieldset>
+<fieldset class="q"><legend>4. What would you rather be spending your time on?</legend><p class="hint">Choose one.</p><div class="opts" id="optRather"></div></fieldset>
+<div class="go"><button class="md-btn" id="bzGo" type="button">Show my AI assistant</button><p class="md-msg" id="bzMsg" role="alert"></p></div>
+<p class="md-note">Everything here is chosen from the options, so there&rsquo;s nothing to type. Your answers stay on this page and aren&rsquo;t stored or sent anywhere.</p>
+</section>
+
+<section class="md-panel biz" id="bzRes" hidden aria-live="polite">
+<p class="kicker rise">YOUR AI ASSISTANT</p>
+<h2 class="plain rise" id="bzResH" tabindex="-1"></h2>
+
+<article class="box rise" aria-labelledby="prH">
+<h3 id="prH">Your prompt</h3>
+<pre class="prompt" id="prompt" tabindex="0"></pre>
+<div class="md-row"><button class="md-btn" id="prCopy" type="button">Copy the prompt</button><span class="md-status" id="prStatus" role="status"></span></div>
+</article>
+
+<article class="box rise" aria-labelledby="howH">
+<h3 id="howH">How to use it</h3>
+<ol>
+<li>Open a new chat in ChatGPT, Claude, Copilot or the AI assistant you use.</li>
+<li>Paste in the prompt and send it. It will ask you a few questions about your business, one at a time.</li>
+<li>Once it has your answers, try one of the first jobs below.</li>
+</ol>
+<p class="small">If your AI tool lets you save instructions, such as a project in ChatGPT or Claude, you can save the prompt there so you don&rsquo;t need to paste it in each time. This sets up a helpful assistant in a chat. It can&rsquo;t send emails, post for you or see your systems, and you stay in charge of everything it drafts. Please don&rsquo;t paste customers&rsquo; personal details into an AI chat.</p>
+</article>
+
+<article class="box rise" aria-labelledby="jobsH">
+<h3 id="jobsH">Three first jobs to try</h3>
+<p>Once your assistant has asked its questions, copy one of these into the same chat. Fill in the parts in square brackets first.</p>
+<ol class="jobs" id="jobs"></ol>
+<p class="md-status" id="jobStatus" role="status"></p>
+</article>
+
+<article class="box rise" aria-labelledby="jdH">
+<h3 id="jdH">Job description</h3>
+<h4>What it&rsquo;s for</h4><p id="jdRole"></p>
+<h4>What it helps with</h4><ul id="jdResp"></ul>
+<h4>What it needs from you</h4><ul id="jdNeeds"></ul>
+<h4>What always needs your approval</h4><ul id="jdApprove"></ul>
+<div class="md-row"><button class="md-btn md-btn--ghost" id="jdCopy" type="button">Copy the job description</button><span class="md-status" id="jdStatus" role="status"></span></div>
+</article>
+
+<div class="md-row"><button class="md-btn md-btn--ghost" id="bzAgain" type="button">Start again</button></div>
+</section>
+
+<footer class="md-sign">
+<a class="md-back" href="index.html">&larr; Back to Christmas Mischief</a>
+<span>Christmas Mischief, courtesy of <a href="https://medrafdigital.co.uk">Medraf Digital</a></span>
+<button class="md-mute" id="muteBtn" type="button" aria-pressed="false">Sound on</button>
+</footer>
+</main>
+
+<div id="reveal" hidden aria-hidden="true">
+<svg id="env" viewBox="0 0 400 400">
+<defs>
+<linearGradient id="pB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9c39a"/><stop offset="1" stop-color="#b89a68"/></linearGradient>
+<linearGradient id="pF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efdfbd"/><stop offset="1" stop-color="#d8c094"/></linearGradient>
+<linearGradient id="pL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf8ec"/><stop offset="1" stop-color="#efe3c8"/></linearGradient>
+<radialGradient id="wax" cx=".38" cy=".35"><stop offset="0" stop-color="#c0485f"/><stop offset=".55" stop-color="#8e1f33"/><stop offset="1" stop-color="#5a0f1e"/></radialGradient>
+</defs>
+<ellipse cx="200" cy="392" rx="180" ry="8" fill="#000" opacity=".45"/>
+<rect x="0" y="140" width="400" height="240" rx="4" fill="url(#pB)"/>
+<path class="flapO" d="M0 141 L200 18 L400 141 Z" fill="#cdb489" stroke="#a88a57" stroke-width=".8"/>
+<g class="letter">
+<rect x="22" y="150" width="356" height="220" fill="url(#pL)" stroke="#c9a96e" stroke-width="1"/>
+<rect x="32" y="160" width="336" height="200" fill="none" stroke="#c9a96e" stroke-width=".7"/>
+<text x="200" y="184" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-weight="600" font-size="11" letter-spacing="2.2" fill="#a9873f">THE NORTH POLE RECRUITMENT OFFICE</text>
+<path d="M150 194 H250" stroke="#c9a96e" stroke-width=".8"/>
+<text x="200" y="214" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="15" fill="#6e5c43">Your elf name is</text>
+<text id="envName" x="200" y="252" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="36" fill="#5e1630"></text>
+</g>
+<path d="M0 140 L200 268 L400 140 L400 380 L0 380 Z" fill="url(#pF)"/>
+<path d="M0 380 L178 256 M400 380 L222 256" stroke="#c4aa79" stroke-width="1"/>
+<path class="flapC" d="M0 140 L200 278 L400 140 Z" fill="#e6d3ab" stroke="#bfa26f" stroke-width=".8"/>
+<g class="sealL"><path d="M200 252 C186 250 174 258 172 272 C170 288 184 300 200 298 L196 288 L203 280 L195 270 L202 262 Z" fill="url(#wax)"/><path d="M200 262 L192 276 H200 Z M200 270 L188 286 H200 Z" fill="#6e1426" opacity=".7"/></g>
+<g class="sealR"><path d="M200 252 C214 250 226 258 228 272 C230 288 216 300 200 298 L196 288 L203 280 L195 270 L202 262 Z" fill="url(#wax)"/><path d="M200 262 L208 276 H200 Z M200 270 L212 286 H200 Z" fill="#6e1426" opacity=".7"/></g>
+</svg>
+<p class="skip">Tap to continue</p>
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const dpr=Math.min(window.devicePixelRatio||1,2);
+let muted=false,actx=null;
+const pageUrl="https://medrafdigital.co.uk/mischief/day-2.html";
+
+/* ---------- elf names ---------- */
+const months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const names=["Elfis Presley","Michael Bauble","Spruce Springsteen","Merry Berry","Tom Jingles","Kylie Mistletoe","Bling Crosby","Elfton John","Tinsel Turner","Elf Sheeran","Frosty Mercury","Lionel Rich Tea","Snoop Nog","Sleighonc\u00e9","Rod Stuffing","Gordon Ramsleigh","Charlotte Church Bells"];
+
+/* ---------- business assistant ---------- */
+const types=[
+{label:"Shop or retail",phrase:"shop",cust:"customers",one:"customer"},
+{label:"Florist, maker or gifts",phrase:"florist, maker or gift business",cust:"customers",one:"customer"},
+{label:"Beauty, hair or wellbeing",phrase:"beauty, hair or wellbeing business",cust:"clients",one:"client",pb:"Do not give medical, health or treatment advice. Anything about allergies, reactions or health must come straight to me."},
+{label:"Caf\u00e9, hospitality or holiday let",phrase:"caf\u00e9, hospitality or holiday let business",cust:"guests",one:"guest",pb:"Never confirm a booking, date, price or availability unless I have checked it first."},
+{label:"Trades and home services",phrase:"trade or home services business",cust:"customers",one:"customer",pb:"Never confirm prices, dates or safety advice that I haven't checked."},
+{label:"Professional services, such as accountants, solicitors or consultants",phrase:"professional services business",cust:"clients",one:"client",pb:"Do not give legal, tax, financial or other regulated advice. Anything of that kind must come to me."},
+{label:"Creative or design",phrase:"creative or design business",cust:"clients",one:"client"},
+{label:"Coach, trainer or tutor",phrase:"coaching, training or tutoring business",cust:"clients",one:"client",pb:"Do not give medical, mental health or financial advice. Anything of that kind must come to me."},
+{label:"Charity or community group",phrase:"charity or community group",cust:"supporters",one:"supporter",pb:"Take special care with information about vulnerable people. Anything to do with safeguarding must come straight to me."},
+{label:"Something else",phrase:"business",cust:"customers",one:"customer"}
+];
+const D={
+E:{name:"Enquiries and Follow-ups",needs:["The questions you're asked most often, and your answers","Your prices and what's included","Your opening hours and how quickly you usually reply","How you like to sound in emails and messages"]},
+M:{name:"Marketing and Creativity",needs:["What you offer, and who it's for","How you like to sound, with a few past posts you're proud of","Any dates, seasons or events coming up","Anything you never want said about your business"]},
+C:{name:"Customer Care",needs:["How you like to speak to your {cust}","Your review link and any thank-you traditions","What you'd like your {cust} to hear from you through the year","Anything sensitive that must always come to you"]},
+A:{name:"Administration",needs:["The documents and letters you write most often","Any templates or wording you already use","Your business details exactly as you want them shown","What must always be checked by you"]},
+O:{name:"Business Organisation",needs:["Your usual working hours and commitments","Your main priorities for the next few months","The jobs that come round every week or month","How you like your plans laid out"]},
+R:{name:"Research and Planning",needs:["What you'd like to find out, and why","Your area, your {cust} and your busiest times of year","What you've already tried","How you'd like findings summarised"]},
+P:{name:"Business Operations",needs:["Your prices, packages and terms","How an order or booking normally runs, step by step","The details you always need from your {cust}","Any wording you already use for quotes"]}
+};
+/* [label, department, what it helps with, first job to try] */
+const timeOpts=[
+["Answering enquiries and emails","E","Drafting clear, friendly replies to enquiries and emails for you to check and send.","Here are the questions I'm asked most often, with my answers: [paste them]. Draft a friendly reply to each one, using only what I've told you."],
+["Writing social media posts","M","Suggesting ideas and drafting social media posts in your own voice.","Here's something I made or did this week: [describe it]. Give me three short post ideas in my own voice."],
+["Writing website or product descriptions","M","Drafting and improving website wording and descriptions of what you offer.","Here's how I describe one of my products or services: [paste it]. Make it clearer and warmer for my {cust}, without adding anything that isn't true."],
+["Chasing and following up","E","Drafting polite follow-up messages, and helping you keep track of who needs one.","Write a short, polite follow-up for someone who asked about my services but hasn't replied. Leave a space for their name."],
+["Admin and paperwork","A","Helping you draft, tidy and organise everyday paperwork.","Here are my rough notes: [paste them, leaving out any personal details]. Turn them into a tidy, clear letter I can check and send."],
+["Planning my week","O","Helping you plan your week and decide what matters most.","Here's everything on my plate this week: [list it]. Help me turn it into a realistic plan, with the most important things first."],
+["Research, such as ideas, suppliers or competitors","R","Helping you research ideas, suppliers and what others in your field are doing, and pointing out what you need to check for yourself.","I'm thinking about [an idea or a supplier]. What questions should I ask, and what should I check, before I decide? Tell me what I'd need to verify myself."],
+["Preparing quotes and proposals","P","Drafting quotes and proposals from your own prices and wording.","Here are my notes about a job and my prices: [paste them]. Draft a clear, friendly quote I can check before sending."],
+["Keeping track of orders and bookings","P","Helping you create simple checklists and trackers for orders and bookings.","Here's how an order or booking usually runs for me: [describe it]. Turn it into a simple checklist I can follow every time."],
+["Writing newsletters","C","Drafting newsletters and updates for your {cust}.","Draft a short, warm new year newsletter for my {cust}. Ask me three questions first so it sounds like me."],
+["Meeting notes and actions","A","Turning meeting notes into clear summaries and action lists.","Here are my notes from a meeting: [paste them, leaving out any personal details]. Turn them into a short summary and a list of actions."]
+];
+const forgetOpts=[
+["Following up enquiries","E","Helping you keep track of which enquiries need following up, and drafting the follow-ups.","Write a short, friendly follow-up for an enquiry that hasn't heard back from me yet. Leave spaces for their name and what they asked about."],
+["Asking for reviews","C","Drafting friendly review requests for your {cust}.","Write a short, warm message I could send to a happy {one} asking for a review. Leave a space for my review link."],
+["Keeping in touch with past customers","C","Suggesting ways, and words, to keep in touch with past {cust}.","Write a friendly new year message I could send to past {cust}, just to stay in touch, with no hard sell."],
+["Posting regularly","M","Helping you plan a simple, regular posting rhythm.","Help me plan a month of posts I could prepare in one sitting. Ask me what I'd like to talk about first."],
+["Updating the website","M","Spotting what needs updating on your website and drafting the new wording.","Here's the wording on one page of my website: [paste it]. Tell me what's unclear or out of date, and suggest new wording."],
+["Planning for busy seasons","R","Helping you plan ahead for your busiest times of year.","My busiest time of year is [month]. Help me make a checklist to get ready for it, starting six weeks before."],
+["Tidying files and inbox","O","Suggesting simple ways to organise your files and inbox.","Suggest a simple set of folder names and a few inbox rules I could set up myself for my {phrase}."],
+["Sending thank-you messages","C","Drafting thank-you messages for your {cust}, suppliers and helpers.","Write a short thank-you note to a supplier who has helped me this year. Leave a space for their name."]
+];
+const ratherOpts=[["The work I love","the work you love"],["Talking with my customers","talking with your {cust}"],["New ideas for my business","new ideas for your business"],["Time with family and friends","family and friends"],["Learning something new","learning something new"],["Having a proper break","rest and proper breaks"]];
+const spareJob="Ask me five questions about my business, then suggest three small jobs you could help me with this week.";
+
+/* ---------- helpers ---------- */
+function hash(s){let h=2166136261;for(const c of s){h^=c.codePointAt(0);h=Math.imul(h,16777619)}h^=h>>>13;h=Math.imul(h,2246822507);h^=h>>>16;return h>>>0}
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function fill(s,t){return s.replace(/\{cust\}/g,t.cust).replace(/\{one\}/g,t.one).replace(/\{phrase\}/g,t.phrase)}
+function toMe(s,subj){s=s.replace(/thank-you/g,"THANKYOU").replace(/\b(by|to|for|with|from) you\b/g,"$1 me").replace(/\bYour\b/g,"My").replace(/\byour\b/g,"my").replace(/\byou're\b/g,"I'm").replace(/\byou've\b/g,"I've").replace(/\byou'd\b/g,"I'd");return s.replace(/\byou\b/g,subj?"I":"me").replace(/THANKYOU/g,"thank-you")}
+function makeOpts(el,list,multi,max){
+el.innerHTML=list.map((o,i)=>`<button type="button" class="opt" aria-pressed="false" data-i="${i}">${esc(o)}</button>`).join("");
+el.addEventListener("click",e=>{
+const b=e.target.closest(".opt");if(!b)return;
+const on=b.getAttribute("aria-pressed")==="true";
+if(!multi){el.querySelectorAll(".opt").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");return}
+if(!on&&el.querySelectorAll('.opt[aria-pressed="true"]').length>=max){const m=el.closest("section").querySelector(".md-msg");m.textContent="You can choose up to three. Untick one to swap it.";setTimeout(()=>{if(m.textContent.startsWith("You can choose"))m.textContent=""},3200);return}
+b.setAttribute("aria-pressed",String(!on));
+});
+}
+const chosen=el=>[...el.querySelectorAll('.opt[aria-pressed="true"]')].map(b=>+b.dataset.i);
+function clearOpts(...els){els.forEach(el=>el.querySelectorAll(".opt").forEach(b=>b.setAttribute("aria-pressed","false")))}
+makeOpts($("#optLetter"),"ABCDEFGHIJKLMNOPQRSTUVWXYZ".split(""),false);
+makeOpts($("#optMonth"),months,false);
+makeOpts($("#optType"),types.map(t=>t.label),false);
+makeOpts($("#optTime"),timeOpts.map(t=>t[0]),true,3);
+makeOpts($("#optForget"),forgetOpts.map(t=>t[0]),true,3);
+makeOpts($("#optRather"),ratherOpts.map(t=>t[0]),false);
+async function copy(txt,st,ok){try{await navigator.clipboard.writeText(txt);st.textContent=ok}catch(e){st.textContent="Copying isn't allowed here, but you can select the text and copy it yourself."}}
+
+/* ---------- scenery ---------- */
+const lights=$("#md-lights");let seed=21;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+lights.innerHTML=Array.from({length:16},()=>{const s=30+rnd()*110;return `<span class="md-light" style="left:${(rnd()*100).toFixed(1)}%;top:${(rnd()*100).toFixed(1)}%;width:${s.toFixed(0)}px;height:${s.toFixed(0)}px;--d:${(4+rnd()*6).toFixed(1)}s;--dl:${(-rnd()*8).toFixed(1)}s"></span>`}).join("");
+const sn=$("#md-snow"),sx=sn.getContext("2d");let SW=0,SH=0,flakes=[];
+function sizeSnow(){SW=innerWidth;SH=innerHeight;sn.width=SW*dpr;sn.height=SH*dpr;sx.setTransform(dpr,0,0,dpr,0,0);const n=Math.round(Math.min(80,SW/15));flakes=Array.from({length:n},()=>({x:Math.random()*SW,y:Math.random()*SH,r:.6+Math.random()*1.8,v:.25+Math.random()*.6,p:Math.random()*6,a:.25+Math.random()*.45}))}
+function drawSnow(move){sx.clearRect(0,0,SW,SH);for(const f of flakes){if(move){f.y+=f.v;f.p+=.01;f.x+=Math.sin(f.p)*.3;if(f.y>SH+4){f.y=-4;f.x=Math.random()*SW}}sx.globalAlpha=f.a;sx.fillStyle="#F5F0E8";sx.beginPath();sx.arc(f.x,f.y,f.r,0,6.283);sx.fill()}sx.globalAlpha=1}
+sizeSnow();addEventListener("resize",()=>{sizeSnow();if(reduce)drawSnow(false)});
+if(reduce)drawSnow(false);else{const loop=()=>{if(!document.hidden)drawSnow(true);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+
+
+/* ---------- sound ---------- */
+function ac(){if(muted)return null;try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();if(actx.state==="suspended")actx.resume();return actx}catch(e){return null}}
+function crack(){const a=ac();if(!a)return;const t=a.currentTime,len=Math.floor(a.sampleRate*.18),buf=a.createBuffer(1,len,a.sampleRate),ch=buf.getChannelData(0);for(let i=0;i<len;i++)ch[i]=(Math.random()*2-1)*Math.pow(1-i/len,6);const n=a.createBufferSource();n.buffer=buf;const f=a.createBiquadFilter();f.type="bandpass";f.frequency.value=1800;f.Q.value=.8;const g=a.createGain();g.gain.value=.7;n.connect(f);f.connect(g);g.connect(a.destination);n.start(t)}
+function rustle(){const a=ac();if(!a)return;const t=a.currentTime,len=Math.floor(a.sampleRate*.5),buf=a.createBuffer(1,len,a.sampleRate),ch=buf.getChannelData(0);for(let i=0;i<len;i++)ch[i]=(Math.random()*2-1)*Math.sin(Math.PI*i/len)*.5;const n=a.createBufferSource();n.buffer=buf;const f=a.createBiquadFilter();f.type="highpass";f.frequency.value=2500;const g=a.createGain();g.gain.value=.25;n.connect(f);f.connect(g);g.connect(a.destination);n.start(t)}
+function chime(){const a=ac();if(!a)return;const t=a.currentTime;[1568,2093,2637,3136].forEach((fq,i)=>{const s=t+i*.09;[1,2.76].forEach((m,k)=>{const o=a.createOscillator(),g=a.createGain();o.frequency.value=fq*m;g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(k?.025:.08,s+.005);g.gain.exponentialRampToValueAtTime(.0005,s+(k?.3:.9));o.connect(g);g.connect(a.destination);o.start(s);o.stop(s+1)})})}
+
+/* ---------- sparkles ---------- */
+const fx=$("#fx"),fc=fx.getContext("2d");
+function sparkle(el){
+if(reduce)return;
+const W=innerWidth,H=innerHeight;fx.width=W*dpr;fx.height=H*dpr;fc.setTransform(dpr,0,0,dpr,0,0);
+const r=el.getBoundingClientRect(),ps=[];
+for(let i=0;i<46;i++)ps.push({x:r.left+Math.random()*r.width,y:r.top+Math.random()*r.height*.7,vx:(Math.random()-.5)*1.4,vy:-Math.random()*1.2-.2,s:2+Math.random()*4,ph:Math.random()*6});
+const t0=performance.now(),life=2200;
+const step=now=>{const t=now-t0,fade=t>life-700?Math.max(0,(life-t)/700):1;fc.clearRect(0,0,W,H);fc.globalCompositeOperation="lighter";
+for(const p of ps){p.x+=p.vx;p.y+=p.vy;p.ph+=.22;const s=p.s*(.55+.45*Math.sin(p.ph));fc.save();fc.translate(p.x,p.y);fc.globalAlpha=fade;fc.fillStyle="#fff3cf";fc.beginPath();fc.moveTo(0,-s*2.4);fc.quadraticCurveTo(0,0,s*2.4,0);fc.quadraticCurveTo(0,0,0,s*2.4);fc.quadraticCurveTo(0,0,-s*2.4,0);fc.quadraticCurveTo(0,0,0,-s*2.4);fc.fill();fc.restore()}
+fc.globalCompositeOperation="source-over";if(t<life)requestAnimationFrame(step);else fc.clearRect(0,0,W,H)};
+requestAnimationFrame(step)}
+
+/* ---------- the envelope ---------- */
+const rv=$("#reveal"),env=$("#env");let revealDone=null,timers=[];
+function openEnvelope(after){
+if(reduce){after();return}
+rv.hidden=false;env.setAttribute("class","");void rv.offsetWidth;rv.classList.add("on");
+revealDone=()=>{timers.forEach(clearTimeout);timers=[];rv.classList.remove("on");setTimeout(()=>{rv.hidden=true},450);revealDone=null;after()};
+const at=(ms,fn)=>timers.push(setTimeout(fn,ms));
+at(800,()=>{env.classList.add("crack");crack()});
+at(1350,()=>{env.classList.add("open");rustle()});
+at(1800,()=>env.classList.add("opened"));
+at(2150,()=>{env.classList.add("rise");chime();sparkle(env)});
+at(5200,()=>revealDone&&revealDone());
+}
+rv.addEventListener("click",()=>{if(revealDone)revealDone()});
+addEventListener("keydown",e=>{if(e.key==="Escape"&&revealDone)revealDone()});
+
+/* ---------- switching between the two visits ---------- */
+const panels={idQ:$("#idQ"),idRes:$("#idRes"),bzQ:$("#bzQ"),bzRes:$("#bzRes")};
+function showOnly(...ids){Object.entries(panels).forEach(([k,el])=>{el.hidden=!ids.includes(k)})}
+function go(el,focus,block){el.scrollIntoView({behavior:reduce?"auto":"smooth",block:block||"start"});if(focus)setTimeout(()=>focus.focus({preventScroll:true}),reduce?0:450)}
+function reveal(id,focus,block){const p=panels[id];p.hidden=false;p.classList.remove("show");void p.offsetWidth;p.classList.add("show");go(p,focus,block)}
+function startId(){$("#pickId").setAttribute("aria-pressed","true");$("#pickBz").setAttribute("aria-pressed","false");$("#glow").classList.add("on");showOnly("idQ");go(panels.idQ,$("#idQh"))}
+function startBz(){$("#pickBz").setAttribute("aria-pressed","true");$("#pickId").setAttribute("aria-pressed","false");$("#glow").classList.remove("on");showOnly("bzQ");go(panels.bzQ,$("#bzQh"))}
+$("#pickId").addEventListener("click",startId);
+$("#pickBz").addEventListener("click",startBz);
+$("#idAgain").addEventListener("click",()=>{clearOpts($("#optLetter"),$("#optMonth"));startId()});
+$("#bzAgain").addEventListener("click",()=>{clearOpts($("#optType"),$("#optTime"),$("#optForget"),$("#optRather"));startBz()});
+
+/* ---------- elf name ---------- */
+let elf=null;
+$("#idGo").addEventListener("click",async()=>{
+const L=chosen($("#optLetter")),M=chosen($("#optMonth")),msg=$("#idMsg");
+if(!L.length){msg.textContent="Choose the first letter of your name.";return}
+if(!M.length){msg.textContent="Now choose the month you were born.";return}
+msg.textContent="";ac();
+elf=names[hash("ABCDEFGHIJKLMNOPQRSTUVWXYZ"[L[0]]+"|"+M[0])%names.length];
+$("#elfName").textContent=elf;$("#idStatus").textContent="";
+const t=$("#envName");t.textContent=elf;t.setAttribute("font-size","36");
+try{await document.fonts.load('400 36px "Pinyon Script"')}catch(e){}
+try{let fs=36;while(t.getComputedTextLength()>320&&fs>20){fs-=2;t.setAttribute("font-size",fs)}}catch(e){}
+showOnly("idQ");
+openEnvelope(()=>{$("#glow").classList.remove("on");reveal("idRes",$("#elfName"),"center")});
+});
+$("#idShare").addEventListener("click",async()=>{
+if(!elf)return;const st=$("#idStatus"),text="My North Pole elf name is "+elf+". Find yours at the North Pole Recruitment Office:";
+if(navigator.share){try{await navigator.share({title:"My elf name",text,url:pageUrl});return}catch(e){if(e&&e.name==="AbortError")return}}
+copy(text+" "+pageUrl,st,"Copied, ready to paste wherever you'd like to share it.");
+});
+
+/* ---------- business assistant ---------- */
+let bz=null;
+const li=(el,arr)=>{el.innerHTML=arr.map(x=>"<li>"+esc(x)+"</li>").join("")};
+$("#bzGo").addEventListener("click",()=>{
+const T=chosen($("#optType")),A=chosen($("#optTime")),F=chosen($("#optForget")),R=chosen($("#optRather")),msg=$("#bzMsg");
+if(!T.length){msg.textContent="Choose the kind of business you run.";return}
+if(!A.length&&!F.length){msg.textContent="Choose at least one thing that takes up your time, or that you keep putting off.";return}
+if(!R.length){msg.textContent="Last one: what would you rather be spending your time on?";return}
+msg.textContent="";
+const t=types[T[0]],picks=[...A.map(i=>[timeOpts[i],2]),...F.map(i=>[forgetOpts[i],1])];
+const score={},order=[];
+picks.forEach(([o,w])=>{if(!(o[1] in score)){score[o[1]]=0;order.push(o[1])}score[o[1]]+=w});
+const ranked=order.slice().sort((a,b)=>score[b]-score[a]||order.indexOf(a)-order.indexOf(b));
+const d1=D[ranked[0]],d2=ranked[1]?D[ranked[1]]:null;
+const rather=fill(ratherOpts[R[0]][1],t);
+const resp=[...new Set(picks.map(p=>fill(p[0][2],t)))];
+const n1=d1.needs.map(n=>fill(n,t)),key=n=>(n.match(/prices|questions|sound|priorities|templates/)||[n])[0];
+const needs=[...n1,...(d2?d2.needs.map(n=>fill(n,t)).filter(n=>!n1.some(m=>key(m)===key(n))).slice(0,2):[])];
+const jobs=[...new Set(picks.map(p=>fill(p[0][3],t)))].slice(0,3);
+while(jobs.length<3&&!jobs.includes(spareJob))jobs.push(spareJob);
+const tl=picks.map(p=>p[0][0].replace(/, such as.*$/,"").toLowerCase());
+const taskList=tl.length>1?tl.slice(0,-1).join(", ")+" and "+tl[tl.length-1]:tl[0];
+const approve=["Anything sent to your "+t.cust+", suppliers or anyone else","Anything published on social media or your website","Prices, discounts, refunds and payments","Complaints and difficult conversations","Contracts, terms and anything legal"];
+const dn=d1.name.toLowerCase(),role=(/^[aeiou]/.test(dn)?"An ":"A ")+dn+" assistant for your "+t.phrase+". It helps with "+taskList.replace(/\bmy\b/g,"your")+", so you can focus more on "+rather+". It drafts and suggests. You check everything and decide what happens.";
+/* the prompt */
+const P=[];
+P.push("You are my "+d1.name.toLowerCase()+" assistant for my "+t.phrase+".");
+P.push("");
+P.push("YOUR PURPOSE");
+P.push("Help me with "+taskList+", so I can focus more on "+toMe(rather,false)+".");
+P.push("");
+P.push("WHAT I'D LIKE HELP WITH");
+resp.forEach(r=>P.push("- "+toMe(r,false)));
+P.push("");
+P.push("HOW TO WORK");
+P.push("- Work only from information I give you and approve. If something you need is missing, ask me rather than guessing.");
+P.push("- Never invent prices, policies, dates, availability, reviews or facts about my business.");
+P.push("- Draft things for me to check. I decide what is sent, published or agreed.");
+P.push("- Ask for my approval before suggesting any step that affects my "+t.cust+", money, bookings or commitments.");
+P.push("- Protect personal and confidential information. If I start to share a "+t.one+"'s personal details, remind me to leave them out.");
+P.push("- If something is sensitive, complex, legal, financial or upsetting, tell me it needs my own judgement, and help me prepare rather than decide.");
+P.push("- You cannot send emails, post, book, or see my systems. Never say you have done anything outside this chat.");
+if(t.pb)P.push("- "+t.pb);
+P.push("- Write in British English, in a warm, clear and natural voice. Keep things short and simple unless I ask for more.");
+P.push("");
+P.push("TO GET STARTED");
+P.push("Please ask me for these, one question at a time:");
+needs.forEach(n=>P.push("- "+toMe(n,true)));
+P.push("Then tell me you're ready, and I'll give you your first job.");
+bz={d1,t,role,resp,needs,approve,jobs,prompt:P.join("\n")};
+$("#bzResH").textContent=d1.name;
+$("#prompt").textContent=bz.prompt;
+$("#jobs").innerHTML=jobs.map((j,i)=>`<li><span class="job-t">&ldquo;${esc(j)}&rdquo;</span><button class="md-btn md-btn--ghost md-btn--small" type="button" data-j="${i}">Copy this job</button></li>`).join("");
+$("#jdRole").textContent=role;li($("#jdResp"),resp);li($("#jdNeeds"),needs);li($("#jdApprove"),approve);
+["#prStatus","#jobStatus","#jdStatus"].forEach(s=>$(s).textContent="");
+showOnly("bzQ","bzRes");
+reveal("bzRes",$("#bzResH"));
+});
+$("#jobs").addEventListener("click",e=>{const b=e.target.closest("button[data-j]");if(!b||!bz)return;copy(bz.jobs[+b.dataset.j],$("#jobStatus"),"Copied. Fill in the square brackets, then paste it into your chat.")});
+$("#prCopy").addEventListener("click",()=>bz&&copy(bz.prompt,$("#prStatus"),"Prompt copied. Paste it into a new chat to get started."));
+$("#jdCopy").addEventListener("click",()=>{if(!bz)return;
+const T=["AI ASSISTANT JOB DESCRIPTION: "+bz.d1.name,"","What it's for",bz.role,"","What it helps with",...bz.resp.map(x=>"- "+x),"","What it needs from you",...bz.needs.map(x=>"- "+x),"","What always needs your approval",...bz.approve.map(x=>"- "+x),"","From the North Pole Recruitment Office, Christmas Mischief by Medraf Digital"];
+copy(T.join("\n"),$("#jdStatus"),"Job description copied.")});
+$("#muteBtn").addEventListener("click",e=>{muted=!muted;e.target.textContent=muted?"Sound off":"Sound on";e.target.setAttribute("aria-pressed",String(muted))});
+}
+</script>
+</body>
+</html>
