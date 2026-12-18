@@ -735,6 +735,94 @@ if(si<2){chime(false);goStage(si+1)}else reveal();
 }
 });
 
+/* ---------- January steps: several versions of each, one picked at random ---------- */
+const J={
+s1:{ /* step 1, from the strength in Question 3 */
+knowledge:["List the three questions customers ask you most often, and write a short, reusable answer to one of them.","Choose one thing you explain to customers again and again, and turn it into a short guide you can send.","Write down the advice you give most often, and decide where customers could find it before they ask."],
+relationships:["Write down how you currently follow up with customers, and choose one personal touch to make a regular habit.","Think of three customers you enjoyed working with in 2026, and send each of them a short note in January.","Note the moments when customers thank you most, and decide how to make those moments happen more often."],
+quality:["Write down the three things your customers most often praise, and note how you could communicate them more clearly.","Write a short list of the standards you never compromise on, and keep it where you will see it.","Choose one example of your best work from 2026 and write a few lines on what made it so good."],
+creativity:["Gather your ideas into one list and mark the one or two most worth developing in 2027.","Choose your most promising idea and write one paragraph on who it would help and why.","Set aside a quiet hour in January to sort your ideas into now, later and not for me."],
+reputation:["Collect your best testimonials and examples of work in one place, ready to share.","Ask two happy customers whether they would be willing to write a short review.","Check that your best reviews are easy to find on your website or profile, and move one higher up if not."],
+team:["Have a short conversation with your team or collaborators about what worked in 2026 and who will lead on what next.","Write down who you rely on most, and thank each of them in January.","Agree one shared priority for January with the people you work with most."],
+systems:["List the systems you use and mark which ones genuinely help you.","Write down the one routine that keeps your business running smoothly, so you can protect it in a busy month.","Choose one system that works well and check whether it could help in another part of your business."],
+adapt:["Choose one skill to focus on in January and one real task to practise it on.","Write down the biggest thing you learned in 2026, and one way to use it in January.","Pick one change you made in 2026 that worked, and decide where else it could help."],
+discovering:["Look back through 2026 and note three pieces of positive feedback and the work you most enjoyed.","Ask two people you trust what they think you do best, and write down their answers.","List the tasks people most often ask for your help with. Your strengths are often found there."]},
+s1b:{ /* step 1, from what worked in Question 1 */
+rel:["Choose one personal touch your customers appreciate and make it part of how you work every week.","Write down what made your best customer relationships in 2026 work so well."],
+quality:["Write down what made your best piece of work in 2026 stand out.","Pick one piece of work you are proud of from 2026 and add it to your website or portfolio."],
+repeat:["Contact two past customers to thank them, and ask whether they would be happy to share feedback.","Write down how most of your repeat customers first found you."],
+learn:["Choose one thing you learned in 2026 and one real task to apply it to in January.","Write a short note to yourself about the most useful thing you learned this year."],
+improve:["Write down the change to your way of working that helped most, and look for one other place to use it.","List the small improvements you made in 2026, so they don\u2019t slip away in a busy January."],
+ideas:["List your ideas from 2026 and mark the one that received the strongest response.","Choose the idea that got the best reaction this year and decide on its next small step."],
+marketing:["Look back at your marketing and note the one post or channel that brought the most interest.","Choose your best-received post of 2026 and plan a fresh version of it for January."],
+team:["Have a short conversation with your collaborators about what worked in 2026 and what to keep.","Thank the people who supported your business this year, and tell them what made the difference."],
+started:["Write one sentence describing who your business is for, and test it on someone in that group.","List what you have put in place since starting, so you can see how far you have come."],
+kept:["Write down what helped you most during the hardest weeks of 2026, so you can return to it.","Name one thing you will do differently if a difficult spell comes again."]},
+s2:{ /* step 2, from the challenge in Question 4 */
+attract:["Write one sentence describing who your business is for and how you help them, then check your website or profile says the same.","Ask your last three customers how they first heard about you, and note any pattern.","Read your website or profile as if you were a new customer, and note one thing that could be clearer."],
+convert:["Follow a recent enquiry from first contact to outcome, and note one delay or unanswered question.","Write down the questions people usually ask before they book or buy, and check your website answers them.","Note how long it takes you to reply to your next few enquiries, and what slows you down."],
+time:["Keep a simple note of your tasks for one week, then mark one to remove or simplify.","Choose one task you do every week that nobody would miss, and stop doing it for a month.","Block out one morning a week in January for focused work, and protect it."],
+admin:["List your recurring admin tasks and choose one to simplify or group together.","Choose a regular time each week for admin, so it stops spilling into the rest of your days.","Pick the admin task you dislike most and write down its steps, ready to simplify."],
+marketing:["Choose one regular time each week for marketing, and plan your first four posts.","Write down five questions customers often ask. Each one can become a post.","Choose the one place your customers are most likely to see you, and focus there for January."],
+info:["Choose one central place for your business information and move your most-used documents there.","Pick the five documents you look for most often and give them one home, with clear names.","Decide how your folders should be named, then tidy one folder to match."],
+ai:["Choose one low-risk task, such as drafting a reply, and try it with an AI assistant, checking everything before you use it.","Write down three tasks you would like help with, and choose the safest one to try with AI first.","Set aside half an hour to try an AI assistant on a task you know well, so you can judge the result."],
+costs:["List every subscription with its monthly cost and mark any you rarely use.","Check your bank statements for subscriptions you have forgotten about.","Choose one regular cost to review in January, and decide whether it still earns its place."],
+priorities:["Write down no more than three priorities for 2027, and one thing you are happy to let wait.","List everything on your mind for 2027, then circle the three that matter most.","Choose one priority for January alone, and let the rest wait until February."],
+none:["Put a short business review in your diary for the end of March, to check that things are still working well.","Write down what is working well right now, so you know what to protect.","Choose one small thing you would enjoy improving, with no pressure to change anything else."]},
+s2b:{ /* step 2, from Question 2 when Question 4 has no match */
+admin:"admin",marketing:"marketing",scattered:"info",tools:"costs",priorities:"priorities",customers:"attract",
+enquiries:["List every place enquiries arrive, and note who responds to each.","Choose one place where all new enquiries will be recorded from January.","Write a short, friendly reply you can adapt for your most common enquiry."],
+manual:["Choose one task you repeat every week and write down its steps.","Make a template for the message or document you write most often.","List the tasks you do the same way every time. They are often the easiest to simplify."],
+hours:["Write down the working hours you intend to keep in January, and put them where customers will see them.","Choose a finishing time for your working day, and set a reminder for it.","Decide which day of the week you will finish early in January."]},
+s3:{ /* step 3, from the time wanted in Question 6. true = a slot of time that a 2027 goal can use */
+customers:[["Block out regular time in your diary for customer conversations, and treat it as fixed.",0],["Choose two customers to check in with in January, just to see how they are getting on.",0],["Set aside a regular slot to follow up with customers, before other work fills it.",0]],
+ideas:[["Book a regular slot for new ideas, with notifications switched off.",1],["Keep a note on your phone just for ideas, and look through it once a week.",0],["Set aside one afternoon a month for creative thinking, away from your usual desk.",1]],
+growing:[["Reserve a regular weekly session to review opportunities and contact potential customers.",0],["Choose three people or businesses you would like to work with, and plan how to reach them.",0],["Put an hour a week in your diary for business development, and guard it like a client meeting.",1]],
+learning:[["Choose one learning priority for January and put a regular practice session in your diary.",0],["Pick one course, book or video series and decide how much you will do each week.",0],["Book a short weekly learning slot, and use it on something you can apply straight away.",0]],
+planning:[["Put a monthly business review session in your diary for the whole of 2027.",1],["Book a short planning session for the first week of each month.",1],["Set aside an hour in January to plan the year ahead.",1]],
+enjoy:[["Write down the work you enjoy most, and one task you could simplify to make more room for it.",0],["Notice which tasks lift your mood in January, and look for ways to do more of them.",0],["Plan one piece of work you will really enjoy in January, and put it in your diary.",0]],
+family:[["Agree the personal time you will protect each week, and put it in your diary first.",0],["Choose one evening a week that stays free of work, and tell the people who matter.",0],["Put the important dates of family and friends for 2027 in your diary before work fills it.",0]],
+rest:[["Decide your finishing time for January working days, and plan your week around it.",0],["Put a proper day off in your diary each week in January, and keep it.",0],["Choose one thing that helps you rest, and give it a regular place in your week.",0]],
+away:[["Choose dates for proper time away in 2027, and decide how customers will be looked after while you are away.",0],["Book your first break of 2027 now, before the diary fills up.",0],["Write a short note for customers explaining how things work when you are away, ready to use.",0]]},
+use:{ /* what a slot of time could be used for, from Question 5 */
+attract:["look at how your ideal customers find you","think about who you would most like to work with"],
+cx:["look at your customers\u2019 experience from first contact to aftercare","walk through what it feels like to be your customer"],
+newprod:["shape the new idea you would like to test","plan how to test your new idea with a potential customer"],
+organised:["tidy one area of your business information","organise one part of the way you work"],
+tech:["look at one task that technology could genuinely help with","explore one practical way to use technology or AI"],
+costs:["review one regular cost","check that one subscription is still worth keeping"],
+marketing:["plan your content for the weeks ahead","prepare a few posts in advance"],
+balance:["check that your working hours still feel manageable","choose one task to simplify or let go"],
+confidence:["practise the skill you most want to grow","notice how far you have already come"],
+sustainable:["check that your workload still feels manageable","choose one commitment to reduce"]}
+};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+function janSteps(q1,q2,q3,q4,q5,q6){
+/* step 1: protects or builds on a strength */
+const poolS=J.s1[q3]||[],poolA=[];
+q1.forEach(k=>{if(J.s1b[k])poolA.push(...J.s1b[k])});
+const pool1=[...poolS,...poolA];
+let st1=pool1.length?pick(poolS.length&&(!poolA.length||Math.random()<.6)?poolS:poolA):(quoteOther("q3")?`Write down why ${quoteOther("q3")} is a strength, and one way to use it more in January.`:"Write down three things your business already does well.");
+/* step 2: the most important challenge */
+let pool2=J.s2[q4]&&q4!=="none"?J.s2[q4]:null;
+if(!pool2&&q4!=="none"&&!(q4==="other"&&quoteOther("q4"))){const b=q2.find(k=>J.s2b[k]);if(b)pool2=typeof J.s2b[b]==="string"?J.s2[J.s2b[b]]:J.s2b[b]}
+let st2=pool2?pick(pool2):(q4==="other"?(quoteOther("q4")?`Write down one small change you could make to ${quoteOther("q4")} in January, and when you will try it.`:"Write down one small change you could make to your biggest challenge in January."):pick(J.s2.none));
+/* step 3: the time they want, shaped by a 2027 goal */
+const base6=q6.find(k=>J.s3[k]&&!L.protect[k])||q6.find(k=>J.s3[k]);
+let st3;
+if(base6){
+const [txt,slot]=pick(J.s3[base6]);st3=txt;
+const prot=!L.protect[base6]&&q6.find(k=>L.protect[k]);
+const g=q5.find(k=>J.use[k]);
+if(prot)st3=st3.replace(/\.$/,`, while protecting ${L.protect[prot]}.`);
+else if(slot&&g)st3+=` Use part of it to ${pick(J.use[g])}.`;
+}else{const k=q5.find(k=>L.step3b[k]);st3=k?L.step3b[k]:(quoteOther("q6")?`Put time in your diary for ${quoteOther("q6")}, and protect it.`:"Put a regular planning session in your diary for your 2027 priorities.")}
+/* never show the same step twice */
+if(st2===st1){const alt=pool1.filter(s=>s!==st2);st1=alt.length?pick(alt):"Write down three things your business already does well."}
+if(st3===st1||st3===st2)st3="Put a monthly business review session in your diary for the whole of 2027.";
+return[st1,st2,st3];
+}
+
 /* ---------- making the roadmap ---------- */
 function makeRoadmap(){
 const q1=A.q1,q2=A.q2,q3=A.q3[0],q4=A.q4[0],q5=A.q5,q6=A.q6;
@@ -796,18 +884,7 @@ if(!exp.length)exp.push("Leave a little space in your plans for new ideas, learn
 R.explore=exp;
 
 /* three January steps */
-let st1=L.step1[q3]||(q1.find(k=>L.step1b[k])&&L.step1b[q1.find(k=>L.step1b[k])])||(quoteOther("q3")?`Write down why ${quoteOther("q3")} is a strength, and one way to use it more in January.`:"Write down three things your business already does well.");
-let st2=L.step2[q4];
-if(!st2||q4==="none"){const b=q2.find(k=>L.step2b[k]);if(b&&q4!=="none")st2=L.step2b[b];}
-if(!st2&&q4==="other")st2=quoteOther("q4")?`Write down one small change you could make to ${quoteOther("q4")} in January, and when you will try it.`:"Write down one small change you could make to your biggest challenge in January.";
-if(!st2)st2=L.step2.none;
-let base6=q6.find(k=>L.step3[k]&&!L.protect[k])||q6.find(k=>L.step3[k]);
-let st3=base6?L.step3[base6]:(q5.find(k=>L.step3b[k])?L.step3b[q5.find(k=>L.step3b[k])]:(quoteOther("q6")?`Put time in your diary for ${quoteOther("q6")}, and protect it.`:"Put a regular planning session in your diary for your 2027 priorities."));
-const prot=!L.protect[base6]&&q6.find(k=>L.protect[k]&&k!==base6);
-if(base6&&prot)st3=st3.replace(/\.$/,`, while protecting ${L.protect[prot]}.`);
-/* never show the same step twice */
-if(st3===st2||st3===st1){const alt=q5.find(k=>L.step3b[k]&&L.step3b[k]!==st2&&L.step3b[k]!==st1);st3=alt?L.step3b[alt]:"Put a monthly business review session in your diary for the whole of 2027."}
-if(st1===st2)st1="Write down three things your business already does well.";
+const [st1,st2,st3]=janSteps(q1,q2,q3,q4,q5,q6);
 
 /* one matching service, or none */
 let svc=L.service[q4]||null;
