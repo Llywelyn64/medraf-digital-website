@@ -534,6 +534,7 @@ focusTo(el.querySelector("h2"));
 }
 document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>openTool(b.dataset.open)));
 function backToBox(){TOOLS.forEach(t=>document.getElementById(t).hidden=true);document.querySelectorAll(".tb-card").forEach(c=>c.dataset.open="false");focusTo($("#boxH"))}
+document.querySelectorAll("[data-back]").forEach(b=>b.addEventListener("click",backToBox));
 
 /* required fields */
 function check(ids,msgEl,msg){
